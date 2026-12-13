@@ -9,6 +9,7 @@
   "description": "TNet Live Translator: free live speech translation with ALO, from Transformaiton.net. Based on Sokuji by Kizuna AI Lab.",
   "author": {
     "name": "Transformaiton",
+    "email": "356053155+transformaiton-ai@users.noreply.github.com",
     "url": "https://www.transformaiton.net"
   },
   "build": {

@@ -77,7 +77,9 @@ jobs:
           npx electron-forge make --arch=x64
           VERSION=$(node -p "require('./package.json').version")
           mkdir -p out/installers
-          cp "out/make/squirrel.windows/x64/TNetLiveTranslator-${VERSION} Setup.exe" "out/installers/TNetLiveTranslator-${VERSION}.Setup.exe"
+          ls -la out/make/squirrel.windows/x64
+          SETUP="$(ls out/make/squirrel.windows/x64/*Setup.exe | head -n 1)"
+          cp "$SETUP" "out/installers/TNetLiveTranslator-${VERSION}.Setup.exe"
           cp out/make/squirrel.windows/x64/*.nupkg out/make/squirrel.windows/x64/RELEASES out/installers/ 2>/dev/null || true
           ls -la out/installers
         env:
