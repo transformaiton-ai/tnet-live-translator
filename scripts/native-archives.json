@@ -1,0 +1,10 @@
+{
+  "version": "1.8.0",
+  "sha256": {
+    "linux-arm64": "a3f971661c66e1439ce2d14ebc39de61729dbab6098d14d4b948e50c86ceaec7",
+    "linux-x64": "44b6afd44d647c4981f8888b7253d18789eb5c23f9d29e2b0fdb28588f2c0be9",
+    "mac-arm64": "7f7c39e1b62a140f3c781e81cd49629c1d73a984dc6237544f7618707db63d6f",
+    "mac-x64": "a7a4675bddf70a9e987c46d9973e3108a248d9a3ce3e14de379d8c74bf1f2db9",
+    "win-x64": "9ccfa16baaf6ff33b54aa80cbf5a706fc5dcea0cb480cb2b659fd0b0ae44b09e"
+  }
+}
