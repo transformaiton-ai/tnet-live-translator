@@ -61,12 +61,12 @@
     },
     "echoCancellation": "Echo Cancellation",
     "echoCancellationTooltip": {
-      "app": "Sokuji only — Removes Sokuji's translated speech if the microphone picks it up. Choose this when the microphone is a virtual cable such as BlackHole.",
+      "app": "TNet Live Translator only — Removes TNet Live Translator's translated speech if the microphone picks it up. Choose this when the microphone is a virtual cable such as BlackHole.",
       "browser": "Browser only — Removes what this browser plays, meeting tabs included, if the microphone picks it up. Choose this when the microphone is a virtual cable such as BlackHole carrying another app's sound.",
       "all": "All sounds — Also removes what other apps play through the speakers, such as a meeting app. A virtual cable used as the microphone carries exactly that sound, so it would go silent."
     },
     "echoCancellationMode": {
-      "app": "Sokuji only",
+      "app": "TNet Live Translator only",
       "browser": "Browser only",
       "all": "All sounds"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "Diagnostic logs",
     "diagnosticLogsTooltip": "Record what the app does, so you can attach it to a bug report. Off by default. While on, a “Logs” button appears in the title bar, and the setting stays on after a restart.",
     "shareUsageData": "Share usage data",
-    "shareUsageDataLine": "Help us improve Sokuji: records which pages and features you use, never messages or other content.",
+    "shareUsageDataLine": "Help us improve TNet Live Translator: records which pages and features you use, never messages or other content.",
     "appearance": "Appearance",
     "appearanceTooltip": "How the app looks. System follows the operating system's light or dark setting.",
     "appearanceMode": {
@@ -368,12 +368,12 @@
     "virtualMicrophone": "Virtual microphone",
     "virtualMicrophoneNotice": "Virtual Microphone Notice",
     "iUnderstand": "I understand",
-    "virtualMicWarningTitle": "This is a virtual microphone created by Sokuji.",
+    "virtualMicWarningTitle": "This is a virtual microphone created by TNet Live Translator.",
     "virtualMicWarningText1": "Please do not select this device here. Instead, use this virtual microphone in your video conferencing applications (like Google Meet, Zoom, Microsoft Teams, etc.) to receive the live speech translation output.",
-    "virtualMicWarningText2": "For Sokuji to work properly, please select your actual physical microphone from the list.",
+    "virtualMicWarningText2": "For TNet Live Translator to work properly, please select your actual physical microphone from the list.",
     "loopbackMicNotice": "Loopback Input Notice",
     "loopbackMicWarningTitle": "This input re-captures what this computer is playing.",
-    "loopbackMicWarningText1": "Loopback inputs like \"Stereo Mix\" or a \"Monitor of ...\" device record the system's own audio output. During a session that includes Sokuji's translated speech, Sokuji would hear and translate itself in a loop.",
+    "loopbackMicWarningText1": "Loopback inputs like \"Stereo Mix\" or a \"Monitor of ...\" device record the system's own audio output. During a session that includes TNet Live Translator's translated speech, TNet Live Translator would hear and translate itself in a loop.",
     "loopbackMicWarningText2": "The device stays selected in case this routing is intentional, but for normal use please pick a physical microphone instead.",
     "realVoicePassthrough": "Passthrough",
     "passthroughManagedByPushToTranslate": "In Push-to-Translate mode, passthrough is automatic — it plays at 100% volume when you're not holding the key, and stops (audio goes to translation) while you hold it.",
@@ -417,7 +417,7 @@
     "screenRecordingDeniedNotice": "Permission Required",
     "screenRecordingDeniedTitle": "Screen Recording Permission Denied",
     "screenRecordingDeniedText1": "Other's audio requires Screen Recording permission to capture system audio.",
-    "screenRecordingDeniedText2": "Please go to System Preferences > Privacy & Security > Screen Recording and enable Sokuji.",
+    "screenRecordingDeniedText2": "Please go to System Preferences > Privacy & Security > Screen Recording and enable TNet Live Translator.",
     "screenRecordingDeniedText3": "After enabling the permission, please restart the app.",
     "turnOnMicrophone": "Turn on microphone",
     "turnOffMicrophone": "Turn off microphone",
@@ -427,7 +427,7 @@
     "participantSource": "Other's Audio Source",
     "participantSourceDesc": "Choose which application to translate. System Audio captures everything you hear, including games and music.",
     "turnOffParticipant": "Turn off Other's audio",
-    "participantNoAudioYet": "No audio has come through from the selected source yet. If it is playing and nothing is translated, allow Sokuji under System Settings > Privacy & Security > System Audio Recording Only (macOS), then start the session again.",
+    "participantNoAudioYet": "No audio has come through from the selected source yet. If it is playing and nothing is translated, allow TNet Live Translator under System Settings > Privacy & Security > System Audio Recording Only (macOS), then start the session again.",
     "audioCaptureUnprovenNotice": "Nothing captured yet",
     "audioCaptureUnprovenTitle": "No audio has come through from the selected source yet",
     "audioCaptureUnprovenText1": "If the source is playing and nothing is translated, macOS is probably delivering silence: capturing an application needs the \"System Audio Recording Only\" permission, and without it there is no error, only silence.",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "Failed to send verification email. Please try again",
     "alreadyVerified": "Your email is already verified!",
     "cooldownMessage": "Please wait {{seconds}} seconds",
-    "checkYourEmail": "Verification e-mail sent. Finish it in your inbox and come back — Sokuji picks it up automatically.",
+    "checkYourEmail": "Verification e-mail sent. Finish it in your inbox and come back — TNet Live Translator picks it up automatically.",
     "emailVerifiedToast": "E-mail verified",
     "sessionExpired": "Your session has expired. Please sign in again.",
     "forgotPassword": "Forgot Password?",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "Interface Language",
-    "interfaceLanguageDesc": "This changes the language of Sokuji's menus and buttons. It does NOT affect which languages you can translate between.",
+    "interfaceLanguageDesc": "This changes the language of TNet Live Translator's menus and buttons. It does NOT affect which languages you can translate between.",
     "translationLanguages": "Translation Languages",
     "translationLanguagesDesc": "Choose which language you speak (My language) and which language you want to hear the translation in (Other's language). Select \"Auto Detect\" if you're unsure which language you'll be speaking.",
     "yourLanguage": "My Language",
     "userAccount": "User Account",
     "userAccountTooltip": "For users with technical knowledge and their own API keys, you can use your own API key whether logged in or not. User Account is designed for new users who prefer a simplified setup without complex configuration.",
-    "signInRequired": "Sign up to use Sokuji's built-in translation service — no API key needed. You can also keep using your own provider and key.",
+    "signInRequired": "Sign up to use TNet Live Translator's built-in translation service — no API key needed. You can also keep using your own provider and key.",
     "targetLanguage": "Other's Language",
     "microphone": "Microphone",
-    "microphoneDesc": "Select the microphone to capture your speech. Speak your language into this microphone, and Sokuji will translate everything it hears in real-time.",
+    "microphoneDesc": "Select the microphone to capture your speech. Speak your language into this microphone, and TNet Live Translator will translate everything it hears in real-time.",
     "swapLanguages": "Swap languages",
     "swapNotSpoken": "The speech service does not read these languages the other way round.",
     "textOnly": "Text Only",
@@ -639,8 +639,8 @@
       "description": "Translates any language pair with your Gemini key"
     },
     "openai_compatible": {
-      "name": "OpenAI-Compatible Service",
-      "description": "OpenRouter, DeepSeek, Ollama and others, at the address you enter"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "One-stop · no key"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "Include",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "Nothing selected",
-      "headerTitle": "Sokuji conversation export",
+      "headerTitle": "TNet Live Translator conversation export",
       "headerSessionStarted": "Session started",
       "headerExported": "Exported",
       "headerProvider": "Provider",
@@ -889,7 +889,7 @@
     "reconnectingAttempt": "Reconnecting... (attempt {{attempt}}, {{seconds}} s)"
   },
   "setup": {
-    "title": "Set up Sokuji",
+    "title": "Set up TNet Live Translator",
     "stepOf": "Step {{current}} of {{total}}",
     "back": "Back",
     "next": "Next",
@@ -899,7 +899,7 @@
     "rerun": "Run setup again",
     "steps": {
       "language": {
-        "title": "Which language should Sokuji speak to you in?",
+        "title": "Which language should TNet Live Translator speak to you in?",
         "desc": "This is the language of menus and buttons. You choose the languages to translate between later.",
         "label": "Interface language"
       },
@@ -983,7 +983,7 @@
       },
       "offline": {
         "title": "No key needed",
-        "desc": "Free. Recognition runs on this computer; translation uses Bing and speech uses Edge, which go online as Microsoft services.",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "Recognition needs a model downloaded to disk first. Runs well with a GPU; noticeably slower on CPU only.",
         "native": "Native engine — faster, uses your GPU where available.",
         "wasm": "In-app engine — works everywhere, slower."
@@ -1013,10 +1013,10 @@
       "signedIn": "Signed in. You can continue.",
       "managedDesc": "Sign up with your email address and verify it from your inbox; verified accounts get a trial credit. After that you top up your balance and pay only for what you use.",
       "verifyEmail": "Signed in. Open the link we emailed you to verify your address — the trial credit lands once you do.",
-      "offlineNotice": "The recognition model is downloaded after setup, from Settings → Local models and storage. Translation uses Bing and speech uses Edge: nothing to download and no account; the text to translate and the translation to speak are sent to Microsoft.",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "You can add the key later in Settings → Accounts and keys. Start stays locked until it validates.",
       "pendingSignIn": "You can sign in later from the account button. Start stays locked until then.",
-      "offlineHardware": "Sokuji runs well with a GPU and enough VRAM; on CPU alone it is noticeably slower.",
+      "offlineHardware": "TNet Live Translator runs well with a GPU and enough VRAM; on CPU alone it is noticeably slower.",
       "openaiOneKey": "This one key serves OpenAI Realtime, Translate and Live.",
       "baseUrl": "Address",
       "baseUrlPlaceholder": "Address, such as https://openrouter.ai/api/v1",
@@ -1047,7 +1047,7 @@
     "steps": {
       "welcome": {
         "title": "You're set up",
-        "content": "Sokuji is configured for your scenario. Here is a short look around — it takes under a minute."
+        "content": "TNet Live Translator is configured for your scenario. Here is a short look around — it takes under a minute."
       },
       "mode-picker": {
         "title": "Translation mode",
@@ -1058,7 +1058,7 @@
       },
       "microphone": {
         "title": "Your microphone",
-        "content": "Your speech comes in here. The system default is already selected. Do not pick the Sokuji virtual microphone — that one is for your meeting app."
+        "content": "Your speech comes in here. The system default is already selected. Do not pick the TNet Live Translator virtual microphone — that one is for your meeting app."
       },
       "monitor": {
         "title": "Hear yourself translated",
@@ -1067,15 +1067,15 @@
       "output-routing": {
         "title": "How the other side hears you",
         "content": "Your translated voice goes to a virtual microphone; pick it as the mic in your meeting app.",
-        "content_extension": "In Google Meet, Zoom or Teams, choose \"Sokuji Virtual Microphone\" as your microphone. Sokuji adds it to supported meeting sites automatically.",
-        "content_electronLinux": "Sokuji created a virtual microphone on this system: Sokuji_Virtual_Mic. In your meeting app, such as Teams, Zoom or Google Meet, choose it as the microphone.",
-        "content_electronOther": "Sokuji speaks your translation into its virtual microphone: CABLE Output (VB-Audio Virtual Cable) on Windows, SokujiVirtualAudio on macOS. In your meeting app, such as Teams, Zoom or Google Meet, choose it as the microphone."
+        "content_extension": "In Google Meet, Zoom or Teams, choose \"TNet Live Translator Virtual Microphone\" as your microphone. TNet Live Translator adds it to supported meeting sites automatically.",
+        "content_electronLinux": "TNet Live Translator created a virtual microphone on this system: TNet Live Translator_Virtual_Mic. In your meeting app, such as Teams, Zoom or Google Meet, choose it as the microphone.",
+        "content_electronOther": "TNet Live Translator speaks your translation into its virtual microphone: CABLE Output (VB-Audio Virtual Cable) on Windows, TNet Live TranslatorVirtualAudio on macOS. In your meeting app, such as Teams, Zoom or Google Meet, choose it as the microphone."
       },
       "participant-source": {
         "title": "The other side's voice",
-        "content": "Sokuji listens to the other side here.",
+        "content": "TNet Live Translator listens to the other side here.",
         "content_electron": "Choose the app to translate, or all system audio. Their original voice keeps playing as usual.",
-        "content_extension": "Sokuji translates the audio of the current tab. Their original voice keeps playing as usual."
+        "content_extension": "TNet Live Translator translates the audio of the current tab. Their original voice keeps playing as usual."
       },
       "subtitle": {
         "title": "Subtitle mode",
@@ -1299,7 +1299,7 @@
     "gpuSoftwareOnly": "GPU acceleration unavailable — running on the CPU",
     "gpuUnavailable": "GPU acceleration unavailable",
     "gpuSlowWarning": "Local models will still work, but transcription and translation will be noticeably slower.",
-    "gpuWaylandRemedy": "On a Wayland session, Chromium cannot use the GPU for this. Starting Sokuji with --ozone-platform=x11 restores acceleration.",
+    "gpuWaylandRemedy": "On a Wayland session, Chromium cannot use the GPU for this. Starting TNet Live Translator with --ozone-platform=x11 restores acceleration.",
     "othersGroup": "Other models",
     "requiresGpu": "Requires a GPU",
     "licenseConsent": {
@@ -1310,7 +1310,7 @@
       "viewLicense": "View the full license text",
       "nonCommercial": "This license permits non-commercial use only — do not use this model in any commercial product or service.",
       "restrictedTerms": "This is not an open-source license. It sets conditions on how the model and its output may be used — read the full text before you rely on it.",
-      "disclaimer": "Sokuji is not affiliated with the model authors and has no relationship with them. This integration is unofficial and provided as-is, without warranty of any kind.",
+      "disclaimer": "TNet Live Translator is not affiliated with the model authors and has no relationship with them. This integration is unofficial and provided as-is, without warranty of any kind.",
       "attribution": "Attribution: {{attribution}}",
       "cancel": "Cancel",
       "accept": "I understand — non-commercial only",
@@ -1407,30 +1407,30 @@
     "linuxMigrateTitle": "New version v{{version}} available"
   },
   "audioSystem": {
-    "pactlMissingBody": "pactl (PulseAudio command-line tools) was not found, so Sokuji couldn't set up its virtual microphone/speaker. Install it, then retry:",
+    "pactlMissingBody": "pactl (PulseAudio command-line tools) was not found, so TNet Live Translator couldn't set up its virtual microphone/speaker. Install it, then retry:",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Sokuji couldn't set up its virtual microphone/speaker. Make sure PulseAudio or PipeWire is running.",
+    "unavailableBody": "TNet Live Translator couldn't set up its virtual microphone/speaker. Make sure PulseAudio or PipeWire is running.",
     "retry": "Retry",
     "retrying": "Retrying...",
-    "macDriverNotLoadedBody": "Sokuji's virtual microphone is installed, but macOS hasn't loaded it, so meeting apps can't hear your translation. Repair it; macOS will ask for your administrator password.",
-    "macRepairFailedBody": "The repair didn't bring the virtual microphone back. Restart your Mac, or reinstall Sokuji from the .pkg installer.",
+    "macDriverNotLoadedBody": "TNet Live Translator's virtual microphone is installed, but macOS hasn't loaded it, so meeting apps can't hear your translation. Repair it; macOS will ask for your administrator password.",
+    "macRepairFailedBody": "The repair didn't bring the virtual microphone back. Restart your Mac, or reinstall TNet Live Translator from the .pkg installer.",
     "repair": "Repair",
     "repairing": "Repairing...",
-    "macRepairPrompt": "Sokuji wants to repair its virtual microphone.",
-    "macDriverUpdateBody": "A new version of Sokuji's virtual microphone is available. It lets apps such as WhatsApp use it in calls. Quit your meeting apps, then update; macOS will ask for your administrator password.",
-    "macDriverUpdateFailedBody": "The virtual microphone update didn't complete. Try again, or reinstall Sokuji from the .pkg installer.",
+    "macRepairPrompt": "TNet Live Translator wants to repair its virtual microphone.",
+    "macDriverUpdateBody": "A new version of TNet Live Translator's virtual microphone is available. It lets apps such as WhatsApp use it in calls. Quit your meeting apps, then update; macOS will ask for your administrator password.",
+    "macDriverUpdateFailedBody": "The virtual microphone update didn't complete. Try again, or reinstall TNet Live Translator from the .pkg installer.",
     "updateDriver": "Update",
     "updatingDriver": "Updating...",
-    "macDriverUpdatePrompt": "Sokuji wants to update its virtual microphone."
+    "macDriverUpdatePrompt": "TNet Live Translator wants to update its virtual microphone."
   },
   "vbCable": {
     "title": "Let the other side hear the translation",
-    "body": "Meeting apps take the spoken translation through a virtual microphone. On Windows that is VB-CABLE, a free driver from VB-Audio. Everything else in Sokuji works without it.",
+    "body": "Meeting apps take the spoken translation through a virtual microphone. On Windows that is VB-CABLE, a free driver from VB-Audio. Everything else in TNet Live Translator works without it.",
     "install": "Install VB-CABLE",
     "about": "About VB-CABLE",
     "adminOnce": "Windows asks for administrator permission once.",
     "installingTitle": "Installing VB-CABLE…",
-    "installingBody": "Approve the Windows prompt, then click \"Install Driver\" in the VB-CABLE window. Sokuji picks it up as soon as it is installed.",
+    "installingBody": "Approve the Windows prompt, then click \"Install Driver\" in the VB-CABLE window. TNet Live Translator picks it up as soon as it is installed.",
     "installingBusy": "Installing…",
     "failedTitle": "VB-CABLE wasn't installed",
     "failedBody": "The installation was cancelled or didn't finish. Try again, or install it yourself from VB-Audio's website.",
@@ -1443,7 +1443,7 @@
     "storeStep3": "Click \"Install Driver\", then restart your PC.",
     "openWebsite": "Open VB-Audio website",
     "checkAgain": "Check again",
-    "picksUp": "Sokuji picks it up automatically once it is installed.",
+    "picksUp": "TNet Live Translator picks it up automatically once it is installed.",
     "notNow": "Not now"
   },
   "subtitle": {
@@ -1630,7 +1630,7 @@
     "previewChargedToBalance": "Previewing synthesizes a short sample and is charged to your account balance.",
     "previewFailed": "Could not synthesize a preview for this voice.",
     "renameFailed": "Could not rename this voice.",
-    "recordStartFailed": "Could not start recording. Check that a microphone is connected and that Sokuji may use it.",
+    "recordStartFailed": "Could not start recording. Check that a microphone is connected and that TNet Live Translator may use it.",
     "previewLanguageUnsupported": "This model has no sample sentence in a language it speaks.",
     "previewNeedsBalance": "Top up your balance to preview this voice.",
     "previewNeedsSessionStopped": "Stop the session to preview this voice.",
@@ -1650,10 +1650,10 @@
     "refreshList": "Refresh voice list"
   },
   "echoNotice": {
-    "ttsEcho": "Your speakers are feeding Sokuji's translated speech back into the microphone.",
+    "ttsEcho": "Your speakers are feeding TNet Live Translator's translated speech back into the microphone.",
     "meetingEcho": "Meeting audio from your speakers is reaching the microphone.",
     "farEndEcho": "A participant's device is echoing your translation back into the meeting.",
-    "selfCapture": "Other's audio source is capturing Sokuji's own audio.",
+    "selfCapture": "Other's audio source is capturing TNet Live Translator's own audio.",
     "routingLoop": "The selected input device is capturing this computer's playback directly.",
     "actionHeadphones": "Using headphones will break the loop.",
     "actionAskRemote": "Ask that participant to use headphones.",
@@ -1704,7 +1704,7 @@
     "lineup_face_to_face_apart": "Face-to-face needs one service to transcribe and translate. Choose {{provider}} for translation too, or set “Other side” to “In a meeting”.",
     "lineup_not_transcribing_alone": "Translate is off (transcribe only), and {{provider}} cannot transcribe on its own. Choose another service for transcription, or turn Translate back on.",
     "lineup_face_to_face_transcribing_only": "Transcribe only is not available face to face. Turn Translate back on, or have the other side join from a meeting.",
-    "session_in_use": "Another window or device is using this account. Stop the session there, or if Sokuji just closed unexpectedly, try again in a minute.",
+    "session_in_use": "Another window or device is using this account. Stop the session there, or if TNet Live Translator just closed unexpectedly, try again in a minute.",
     "previous_session_ending": "Your previous session is still ending. Please try again in a minute.",
     "app_capture_lost_using_system_audio": "The app capture stopped, so all system audio is being translated instead.",
     "app_capture_monitor_missing": "The app capture didn't start, so all system audio is being translated instead.",
@@ -1729,14 +1729,14 @@
     "turn_detection_unavailable": "Turn detection could not start: {{detail}}",
     "local_models_missing": "Please download the required models in Settings to start.",
     "no_microphone": "Configure devices for this mode to start.",
-    "silent_no_permission": "No audio has come through from the selected source yet. If it is playing and nothing is translated, allow Sokuji under System Settings > Privacy & Security > System Audio Recording Only (macOS), then start the session again.",
+    "silent_no_permission": "No audio has come through from the selected source yet. If it is playing and nothing is translated, allow TNet Live Translator under System Settings > Privacy & Security > System Audio Recording Only (macOS), then start the session again.",
     "loopback_denied": "Other's audio requires Screen Recording permission to capture system audio.",
     "mic_lost_using_other": "The microphone “{{lost}}” went away, so “{{device}}” is being used instead.",
     "mic_lost_waiting": "The microphone went away. Translation of your speech resumes when a microphone is connected.",
     "mic_now_using": "Now using the microphone “{{device}}”.",
     "mic_in_use": "The microphone “{{device}}” is in use by {{apps}}. Close {{apps}} and start again, or choose another microphone.",
     "mic_unreadable": "Windows could not open the microphone “{{device}}”. Another app may be holding it, or its driver stopped responding. Close apps that use it or reconnect it, then start again.",
-    "mic_blocked": "Windows is not letting Sokuji use the microphone. Turn on microphone access for desktop apps in Settings › Privacy & security › Microphone, then start again.",
+    "mic_blocked": "Windows is not letting TNet Live Translator use the microphone. Turn on microphone access for desktop apps in Settings › Privacy & security › Microphone, then start again.",
     "speaker_tts_missing": "Translation the other side hears is text only: no speech model speaks {{target}}.",
     "participant_tts_missing": "Translation I hear is text only: no speech model speaks {{target}}.",
     "participant_tts_over_budget": "Translation I hear is text only: not enough memory to load the other side's speech model too.",
@@ -1752,8 +1752,8 @@
     "not_org_member_unnamed": "You're no longer in your organization.",
     "org_wallet_frozen": "{{organization}}'s account is paused. Contact its owner, or use your own balance.",
     "org_wallet_frozen_unnamed": "The organization's account is paused. Contact its owner, or use your own balance.",
-    "org_wallet_frozen_owner": "{{organization}}'s account is paused. Contact Sokuji support, or use your own balance.",
-    "org_wallet_frozen_owner_unnamed": "The organization's account is paused. Contact Sokuji support, or use your own balance.",
+    "org_wallet_frozen_owner": "{{organization}}'s account is paused. Contact TNet Live Translator support, or use your own balance.",
+    "org_wallet_frozen_owner_unnamed": "The organization's account is paused. Contact TNet Live Translator support, or use your own balance.",
     "model_missing": "The service does not offer this model: {{detail}}",
     "quota": "The service account has no credit left: {{detail}}",
     "text_model_unset": "Choose a model for the translation, or type its name, in “Session and audio”.",
@@ -1767,7 +1767,7 @@
     "buttonActive": "Sharing captions: {{count}} watching",
     "intro": "Let people on the same network read the captions and translations here on their phones or computers.",
     "enable": "Share captions",
-    "firewallNote": "Windows may ask whether Sokuji can use the network. Choose Private networks.",
+    "firewallNote": "Windows may ask whether TNet Live Translator can use the network. Choose Private networks.",
     "address": "Address",
     "copy": "Copy",
     "copied": "Copied",
@@ -1790,13 +1790,13 @@
     "openPresent": "Open projector page",
     "stop": "Stop sharing",
     "stopNote": "Viewers' pages will show that sharing has ended.",
-    "warnNoViewers": "Two minutes in and no device has connected. This network may keep devices from reaching each other (guest Wi‑Fi and some company networks do), or a firewall may be blocking Sokuji. Check that everyone is on the same network as this computer, allow Sokuji on private networks in Windows, or use a phone hotspot or your own router.",
+    "warnNoViewers": "Two minutes in and no device has connected. This network may keep devices from reaching each other (guest Wi‑Fi and some company networks do), or a firewall may be blocking TNet Live Translator. Check that everyone is on the same network as this computer, allow TNet Live Translator on private networks in Windows, or use a phone hotspot or your own router.",
     "warnAddressChanged": "The network changed. The address is now {{address}}: send the link again or reopen the projector page.",
     "errorPortsBusy": "Could not start sharing: ports 7788–7797 are all in use.",
     "errorListen": "Could not start sharing: {{reason}}"
   },
   "viewer": {
-    "title": "Sokuji captions",
+    "title": "TNet Live Translator captions",
     "connecting": "Connecting…",
     "original": "Original",
     "enter": {
@@ -1854,7 +1854,7 @@
     },
     "shortcuts": "+ − text size · B both languages · F full screen · End back to live",
     "transcript": {
-      "header": "Sokuji captions, saved {{time}}"
+      "header": "TNet Live Translator captions, saved {{time}}"
     },
     "present": {
       "title": "Read the captions on your phone or computer",
@@ -1867,7 +1867,7 @@
       "androidChrome": "Android Chrome won't open it? Allow it in Settings → Apps → Chrome → Permissions → Nearby devices.",
       "watching": "Watching: {{count}}",
       "fullscreen": "Full screen",
-      "windowTitle": "Sokuji projector page",
+      "windowTitle": "TNet Live Translator projector page",
       "ended": "Sharing has ended"
     }
   },
@@ -1903,11 +1903,11 @@
       "none": "No window or screen to share was found.",
       "minimizedHint": "A minimized window can't be shared: restore it, then Refresh.",
       "deniedTitle": "Screen Recording permission needed",
-      "deniedText": "macOS is not letting Sokuji see the screen. This also happens when Sokuji is switched on in System Settings, if that permission was given to an older version.",
+      "deniedText": "macOS is not letting TNet Live Translator see the screen. This also happens when TNet Live Translator is switched on in System Settings, if that permission was given to an older version.",
       "openSettings": "Open System Settings",
       "reask": "Ask macOS again",
-      "askedText": "Allow Sokuji when macOS asks, or switch it on in System Settings. macOS applies the permission only after Sokuji restarts.",
-      "restart": "Restart Sokuji",
+      "askedText": "Allow TNet Live Translator when macOS asks, or switch it on in System Settings. macOS applies the permission only after TNet Live Translator restarts.",
+      "restart": "Restart TNet Live Translator",
       "refresh": "Refresh",
       "cancel": "Start without screen context",
       "nothingVisible": "The area you chose shows nothing right now. Pick another, or start without screen context.",
@@ -2042,8 +2042,8 @@
         "key": "Key",
         "held": "While held",
         "notHeld": "While not held",
-        "talkHeld": "Sokuji listens; when you let go, that stretch is translated and the other side hears the translation. With Passthrough on, the other side also hears your own voice, quietly.",
-        "talkNotHeld": "Sokuji does not listen; nothing you say is translated or reaches the other side.",
+        "talkHeld": "TNet Live Translator listens; when you let go, that stretch is translated and the other side hears the translation. With Passthrough on, the other side also hears your own voice, quietly.",
+        "talkNotHeld": "TNet Live Translator does not listen; nothing you say is translated or reaches the other side.",
         "translateHeld": "What you say is translated; the other side hears only the translation, not your own voice.",
         "translateNotHeld": "Your own voice goes straight to the other side, untranslated.",
         "change": "Change",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "Found in the notes",
     "foundInTitle": "Found in the title",
     "unavailable": "History could not be opened.",
-    "unavailableNewer": "This History was written by a newer version of Sokuji. Update Sokuji to open it.",
+    "unavailableNewer": "This History was written by a newer version of TNet Live Translator. Update TNet Live Translator to open it.",
     "failed": "That did not work. Try again.",
     "me": "Me",
     "other": "Other",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "Your Kizuna AI wallet is frozen.",
       "not-member": "You are no longer a member of the organization that pays for Kizuna AI.",
       "too-large": "This record is too long for Kizuna AI to write notes from.",
-      "update-required": "Update Sokuji to write notes with Kizuna AI.",
+      "update-required": "Update TNet Live Translator to write notes with Kizuna AI.",
       "other": "The notes service refused the request."
     },
     "notesLatestFailed": "The latest attempt could not be written: {{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "Try these features",
-      "subtitle": "Reopen any time in Settings → General · Sokuji {{version}}",
+      "subtitle": "Reopen any time in Settings → General · TNet Live Translator {{version}}",
       "liveNotes": "Live notes. While you meet, the right side notes the key points, decisions and to-dos.",
       "setUpLiveNotes": "Set up live notes",
       "import": "Import a recording. Turn a recording or video you already have into text, then write notes.",
       "seeAll": "See all updates",
-      "beta": "Sokuji on your phone (beta). Open on {{platforms}}. Kizuna AI hosted service only."
+      "beta": "TNet Live Translator on your phone (beta). Open on {{platforms}}. Kizuna AI hosted service only."
     },
     "reopen": {
       "name": "Feature introductions",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "How to join",
-      "title": "Sokuji on your phone (beta)",
+      "title": "TNet Live Translator on your phone (beta)",
       "line": "Scan with your phone to open the join page. Kizuna AI hosted service only; sign in with the same account.",
       "qr": "QR code of the join page",
       "iosSteps": "1. Install TestFlight from the App Store. 2. Open the invite link and follow the prompts.",
@@ -2582,7 +2582,7 @@
       "copy": "Copy link",
       "copied": "Copied"
     },
-    "betaHint": "Sokuji for {{platforms}} is open for testing (Kizuna AI hosted service only).",
+    "betaHint": "TNet Live Translator for {{platforms}} is open for testing (Kizuna AI hosted service only).",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

@@ -25,7 +25,7 @@ export const localNativeProvider: Provider<LocalNativeSettings, LocalNativeCrede
   kind: 'local',
   platforms: ['electron'],
   icon: KizunaAIIcon,
-  guideUrl: 'https://sokuji.kizuna.ai/docs/tutorials/local-native-setup',
+  guideUrl: 'https://www.transformaiton.net/tools/tnet-live-translator',
 
   settings: { key: 'localNative', defaults: LOCAL_NATIVE_DEFAULTS, migrate: migrateLocalNativeSettings },
   Settings: LocalNativeSettingsView,

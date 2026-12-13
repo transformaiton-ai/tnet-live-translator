@@ -117,8 +117,12 @@ export function stageIdsFor(lineUp: Pick<LineUp, RunStage | 'transcriptionOnly'>
   return { transcription, translation, speech };
 }
 
-/** This device's line-up: its recognition, Bing's translation and Edge's voice, free and with no account. */
-const ON_THIS_DEVICE: Pick<LineUp, RunStage> = { transcription: 'local_inference', translation: 'bing', speech: 'edge' };
+/**
+ * This device's line-up: free and with no account. Transformaiton: everything on this computer with the native
+ * engine (recognition, translation and voice), never Bing or Edge (unofficial free web endpoints that TNet Live
+ * Translator does not offer).
+ */
+const ON_THIS_DEVICE: Pick<LineUp, RunStage> = { transcription: 'local_native', translation: 'local_native', speech: 'local_native' };
 
 /** The engines that recognise on this computer: the WASM/WebGPU one and the native one. */
 type LocalEngine = 'local_inference' | 'local_native';
@@ -131,7 +135,8 @@ const isLocalEngine = (id: string): id is LocalEngine => id === 'local_inference
  * brings its own defaults (`hostDefaults`).
  */
 export function freeLineUp(engine: LocalEngine): Pick<LineUp, RunStage> {
-  return { ...ON_THIS_DEVICE, transcription: engine };
+  // Transformaiton: the engine does every stage itself.
+  return allStagesBy(engine);
 }
 
 /**
@@ -140,7 +145,8 @@ export function freeLineUp(engine: LocalEngine): Pick<LineUp, RunStage> {
  * sign-in, so choosing such a host where another provider must give up its stages leaves a line-up that runs.
  */
 export function hostDefaults(host: string, catalog: readonly ProviderCaps[] = allCaps()): Pick<LineUp, RunStage> {
-  if (host === 'local_inference') return ON_THIS_DEVICE;
+  if (host === 'local_inference') return allStagesBy('local_inference');
+  if (host === 'local_native') return ON_THIS_DEVICE;
   const own = caps(host, catalog);
   if (!own || own.host !== host || own.stages.length === RUN_STAGES.length) return { transcription: host, translation: host, speech: host };
   return { transcription: own.stages.includes('transcription') ? host : ON_THIS_DEVICE.transcription, translation: own.stages.includes('translation') ? host : ON_THIS_DEVICE.translation, speech: own.stages.includes('speech') ? host : ON_THIS_DEVICE.speech };
@@ -148,5 +154,5 @@ export function hostDefaults(host: string, catalog: readonly ProviderCaps[] = al
 
 /** Today's default for a new user: Kizuna AI where the build offers it, otherwise the free set. */
 export function defaultLineUp(o: { managedOffered: boolean }): LineUp {
-  return { ...hostDefaults(o.managedOffered ? 'kizunaai_soniox' : 'local_inference'), summarisation: null };
+  return { ...hostDefaults(o.managedOffered ? 'kizunaai_soniox' : 'local_native'), summarisation: null };
 }

@@ -1,10 +1,12 @@
 // src/components/TitleBar/TitleBar.tsx
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Minus, Square, X, Settings, Terminal } from 'lucide-react';
+import { Minus, Square, X, Settings, Terminal, Bot, HelpCircle } from 'lucide-react';
 import { isElectron, isMacOS } from '../../utils/environment';
 import SubtitleEnterButton from '../Subtitle/SubtitleEnterButton';
-import AccountButton from './AccountButton';
+import { useAloStore } from '../../stores/aloStore';
+import { openExternalUrl } from '../../utils/openExternalUrl';
+import tnetLogo from '../../assets/tnet/logo.png';
 import HistoryButton from './HistoryButton';
 import { nextFit, overflowOf, type Fit } from './titleBarFit';
 import './TitleBar.scss';
@@ -28,6 +30,8 @@ const TitleBar: React.FC<TitleBarProps> = ({
   onToggleLogs,
 }) => {
   const { t, i18n } = useTranslation();
+  const aloOpen = useAloStore((s) => s.open);
+  const toggleAlo = useAloStore((s) => s.toggleOpen);
 
   // How much the bar spells out: everything while it fits, then who pays as an icon, then icons alone (owner,
   // 2026-11-17; titleBarFit.ts). Checked after each change of step, before the screen is painted, and whenever the bar
@@ -110,9 +114,33 @@ const TitleBar: React.FC<TitleBarProps> = ({
       role="banner"
       data-fit={fitLevel}
     >
-      <span className="title-bar__title">Sokuji</span>
+      <span className="title-bar__title">
+        {/* Transformaiton: the brand's mark and the tool's name. */}
+        <img className="title-bar__logo" src={tnetLogo} alt="" aria-hidden="true" />
+        TNet Live Translator
+      </span>
       <div className="title-bar__actions">
-        <AccountButton />
+        {/* Transformaiton: no account here (upstream's Kizuna AI sign-in); ALO and the help page instead. */}
+        <button
+          type="button"
+          className={`title-bar__action ${aloOpen ? 'is-active' : ''}`}
+          onClick={toggleAlo}
+          title={aloOpen ? 'Hide ALO' : 'Show ALO'}
+          aria-label={aloOpen ? 'Hide ALO' : 'Show ALO'}
+        >
+          <Bot size={14} />
+          <span className="title-bar__action-label">ALO</span>
+        </button>
+        <button
+          type="button"
+          className="title-bar__action"
+          onClick={() => openExternalUrl('https://www.transformaiton.net/tools/tnet-live-translator')}
+          title="Help"
+          aria-label="Help"
+        >
+          <HelpCircle size={14} />
+          <span className="title-bar__action-label">Help</span>
+        </button>
         <SubtitleEnterButton />
         <HistoryButton />
         <button

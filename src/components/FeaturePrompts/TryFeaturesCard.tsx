@@ -30,7 +30,7 @@ import { platformsText } from './platformsText';
 import './TryFeaturesCard.scss';
 
 /** The release notes of a version: where "See all updates" leads. */
-export const releaseNotesUrl = (version: string) => `https://github.com/kizuna-ai-lab/sokuji/releases/tag/v${version}`;
+export const releaseNotesUrl = (version: string) => `https://github.com/transformaiton-ai/tnet-live-translator/releases/tag/v${version}`;
 
 /** What an item's button does with the card: counts the press, and closes it (storing its batch). */
 interface CardActions {

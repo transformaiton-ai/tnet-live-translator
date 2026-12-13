@@ -61,12 +61,12 @@
     },
     "echoCancellation": "回声消除",
     "echoCancellationTooltip": {
-      "app": "仅 Sokuji — 麦克风收进 Sokuji 播放的翻译语音时将其消除。麦克风是 BlackHole 等虚拟声卡时请选择此项。",
+      "app": "仅 TNet Live Translator — 麦克风收进 TNet Live Translator 播放的翻译语音时将其消除。麦克风是 BlackHole 等虚拟声卡时请选择此项。",
       "browser": "仅浏览器 — 麦克风收进本浏览器播放的声音（包括会议标签页）时将其消除。麦克风是传送其他应用声音的 BlackHole 等虚拟声卡时请选择此项。",
       "all": "全部声音 — 连其他应用从扬声器播放的声音（例如会议软件）也一并消除。用作麦克风的虚拟声卡传送的正是这些声音，因此会变成静音。"
     },
     "echoCancellationMode": {
-      "app": "仅 Sokuji",
+      "app": "仅 TNet Live Translator",
       "browser": "仅浏览器",
       "all": "全部声音"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "诊断日志",
     "diagnosticLogsTooltip": "记录应用的运行情况，方便附在问题反馈里。默认关闭；打开后标题栏会出现“日志”按钮，重启后仍保持打开。",
     "shareUsageData": "共享使用数据",
-    "shareUsageDataLine": "帮助我们改进 Sokuji：记录你使用了哪些页面和功能，不包含消息或其他内容。",
+    "shareUsageDataLine": "帮助我们改进 TNet Live Translator：记录你使用了哪些页面和功能，不包含消息或其他内容。",
     "appearance": "外观",
     "appearanceTooltip": "应用的配色。「跟随系统」采用操作系统的浅色或深色设置。",
     "appearanceMode": {
@@ -368,9 +368,9 @@
     "virtualMicrophone": "虚拟麦克风",
     "virtualMicrophoneNotice": "虚拟麦克风说明",
     "iUnderstand": "我明白了",
-    "virtualMicWarningTitle": "这是由Sokuji创建的虚拟麦克风。",
+    "virtualMicWarningTitle": "这是由TNet Live Translator创建的虚拟麦克风。",
     "virtualMicWarningText1": "请不要在此处选择此设备。相反，请在你的视频会议应用程序（如Google Meet、Zoom、Microsoft Teams等）中使用此虚拟麦克风来接收实时语音翻译输出。",
-    "virtualMicWarningText2": "为了让Sokuji正常工作，请从列表中选择你的实际物理麦克风。",
+    "virtualMicWarningText2": "为了让TNet Live Translator正常工作，请从列表中选择你的实际物理麦克风。",
     "realVoicePassthrough": "原声直通",
     "passthroughManagedByPushToTranslate": "按住翻译模式下原声直通自动管理：未按住按键时以 100% 音量直通，按住时进行录音翻译、不直通。",
     "speechTitle": "语音",
@@ -413,7 +413,7 @@
     "screenRecordingDeniedNotice": "需要权限",
     "screenRecordingDeniedTitle": "屏幕录制权限被拒绝",
     "screenRecordingDeniedText1": "对方音频需要屏幕录制权限才能捕获系统音频。",
-    "screenRecordingDeniedText2": "请前往 系统偏好设置 > 隐私与安全性 > 屏幕录制，启用 Sokuji。",
+    "screenRecordingDeniedText2": "请前往 系统偏好设置 > 隐私与安全性 > 屏幕录制，启用 TNet Live Translator。",
     "screenRecordingDeniedText3": "启用权限后，请重新启动应用。",
     "turnOnMicrophone": "打开麦克风",
     "turnOffMicrophone": "关闭麦克风",
@@ -430,9 +430,9 @@
     "participantFellBackToSystemAudio": "所选应用的采集已停止，现在改为翻译整个系统的声音。请重新选择该应用以缩小范围。",
     "loopbackMicNotice": "环回输入提示",
     "loopbackMicWarningTitle": "该输入设备会重新采集本机正在播放的声音。",
-    "loopbackMicWarningText1": "「立体声混音」或「Monitor of ...」这类环回输入录制的是系统自身的音频输出。在包含 Sokuji 翻译语音的会话中，Sokuji 会听到并循环翻译自己。",
+    "loopbackMicWarningText1": "「立体声混音」或「Monitor of ...」这类环回输入录制的是系统自身的音频输出。在包含 TNet Live Translator 翻译语音的会话中，TNet Live Translator 会听到并循环翻译自己。",
     "loopbackMicWarningText2": "如果这种路由是有意为之，设备会保持选中；正常使用请改选真实麦克风。",
-    "participantNoAudioYet": "所选来源尚未传来任何音频。如果它正在播放却没有译文，请在 系统设置 > 隐私与安全性 > 仅系统录音 中允许 Sokuji（macOS），然后重新开始会话。",
+    "participantNoAudioYet": "所选来源尚未传来任何音频。如果它正在播放却没有译文，请在 系统设置 > 隐私与安全性 > 仅系统录音 中允许 TNet Live Translator（macOS），然后重新开始会话。",
     "audioCaptureUnprovenNotice": "尚未捕获到音频",
     "audioCaptureUnprovenTitle": "所选来源尚未传来任何音频",
     "audioCaptureUnprovenText1": "如果来源正在播放却没有译文，很可能是 macOS 只给出了静音：捕获某个应用的音频需要“仅系统录音”权限，没有该权限时不会报错，只会是静音。",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "发送验证邮件失败。请重试",
     "alreadyVerified": "你的邮箱已经验证！",
     "cooldownMessage": "请等待 {{seconds}} 秒",
-    "checkYourEmail": "验证邮件已发送。请在收件箱中完成验证后返回，Sokuji 会自动识别。",
+    "checkYourEmail": "验证邮件已发送。请在收件箱中完成验证后返回，TNet Live Translator 会自动识别。",
     "emailVerifiedToast": "邮箱已验证",
     "sessionExpired": "登录状态已失效，请重新登录。",
     "forgotPassword": "忘记密码？",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "界面语言",
-    "interfaceLanguageDesc": "这会更改Sokuji菜单和按钮的语言。它不会影响你可以在哪些语言之间翻译。",
+    "interfaceLanguageDesc": "这会更改TNet Live Translator菜单和按钮的语言。它不会影响你可以在哪些语言之间翻译。",
     "translationLanguages": "翻译语言",
     "translationLanguagesDesc": "选择你说的语言（我的语言）和你想要听到翻译的语言（对方语言）。如果你不确定自己会说哪种语言，请选择“自动检测”。",
     "yourLanguage": "我的语言",
     "userAccount": "用户账户",
     "userAccountTooltip": "对于拥有技术知识和自己API密钥的用户，无论是否登录都可以使用自己的API密钥。用户账户是为希望简化设置、无需复杂配置的新用户设计的。",
-    "signInRequired": "注册后即可使用 Sokuji 自带的翻译服务，无需申请任何 API key。也可以继续使用你自己的服务商和密钥。",
+    "signInRequired": "注册后即可使用 TNet Live Translator 自带的翻译服务，无需申请任何 API key。也可以继续使用你自己的服务商和密钥。",
     "targetLanguage": "对方语言",
     "microphone": "麦克风",
-    "microphoneDesc": "选择用于捕获你语音的麦克风。对着此麦克风说你的语言，Sokuji会实时翻译麦克风接收到的所有内容。",
+    "microphoneDesc": "选择用于捕获你语音的麦克风。对着此麦克风说你的语言，TNet Live Translator会实时翻译麦克风接收到的所有内容。",
     "swapLanguages": "交换语言",
     "swapNotSpoken": "该语音服务无法反向朗读这两种语言。",
     "textOnly": "仅文本",
@@ -639,8 +639,8 @@
       "description": "用你的 Gemini 密钥翻译任意语言对"
     },
     "openai_compatible": {
-      "name": "OpenAI 兼容服务",
-      "description": "OpenRouter、DeepSeek、Ollama 等，使用你填写的地址"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "一站式 · 不用 key"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "包含",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "未选择任何内容",
-      "headerTitle": "Sokuji 对话导出",
+      "headerTitle": "TNet Live Translator 对话导出",
       "headerSessionStarted": "会话开始时间",
       "headerExported": "导出时间",
       "headerProvider": "服务商",
@@ -1066,7 +1066,7 @@
     "gpuSoftwareOnly": "GPU 加速不可用 — 正在使用 CPU 运行",
     "gpuUnavailable": "GPU 加速不可用",
     "gpuSlowWarning": "本地模型仍可使用，但转录和翻译会明显变慢。",
-    "gpuWaylandRemedy": "在 Wayland 会话中 Chromium 无法使用 GPU。使用 --ozone-platform=x11 启动 Sokuji 可恢复加速。",
+    "gpuWaylandRemedy": "在 Wayland 会话中 Chromium 无法使用 GPU。使用 --ozone-platform=x11 启动 TNet Live Translator 可恢复加速。",
     "othersGroup": "其他模型",
     "requiresGpu": "需要 GPU",
     "licenseConsent": {
@@ -1077,7 +1077,7 @@
       "viewLicense": "查看完整许可文本",
       "nonCommercial": "该许可仅允许非商业用途——请勿在任何商业产品或服务中使用此模型。",
       "restrictedTerms": "该许可并非开源许可，它对模型及其输出的使用方式设有条件——在依赖它之前请阅读许可全文。",
-      "disclaimer": "Sokuji 与模型作者无任何关联或合作关系。此集成为非官方提供,按现状提供,不附带任何形式的保证。",
+      "disclaimer": "TNet Live Translator 与模型作者无任何关联或合作关系。此集成为非官方提供,按现状提供,不附带任何形式的保证。",
       "attribution": "署名:{{attribution}}",
       "cancel": "取消",
       "accept": "我已了解——仅限非商业用途",
@@ -1174,30 +1174,30 @@
     "linuxMigrateTitle": "有新版本 v{{version}}"
   },
   "audioSystem": {
-    "pactlMissingBody": "未检测到 pactl（PulseAudio 命令行工具），Sokuji 无法创建虚拟麦克风/扬声器。请安装后重试：",
+    "pactlMissingBody": "未检测到 pactl（PulseAudio 命令行工具），TNet Live Translator 无法创建虚拟麦克风/扬声器。请安装后重试：",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Sokuji 无法创建虚拟麦克风/扬声器，请确认 PulseAudio 或 PipeWire 正在运行。",
+    "unavailableBody": "TNet Live Translator 无法创建虚拟麦克风/扬声器，请确认 PulseAudio 或 PipeWire 正在运行。",
     "retry": "重试",
     "retrying": "重试中...",
-    "macDriverNotLoadedBody": "Sokuji 的虚拟麦克风已安装，但 macOS 没有加载它，会议软件听不到你的翻译。点击修复，macOS 会要求输入管理员密码。",
-    "macRepairFailedBody": "修复后虚拟麦克风仍未出现。请重启 Mac，或用 .pkg 安装包重新安装 Sokuji。",
+    "macDriverNotLoadedBody": "TNet Live Translator 的虚拟麦克风已安装，但 macOS 没有加载它，会议软件听不到你的翻译。点击修复，macOS 会要求输入管理员密码。",
+    "macRepairFailedBody": "修复后虚拟麦克风仍未出现。请重启 Mac，或用 .pkg 安装包重新安装 TNet Live Translator。",
     "repair": "修复",
     "repairing": "正在修复...",
-    "macRepairPrompt": "Sokuji 需要修复它的虚拟麦克风。",
-    "macDriverUpdateBody": "Sokuji 的虚拟麦克风有新版本，更新后 WhatsApp 等软件在通话中也能使用它。请先退出会议软件再点击更新，macOS 会要求输入管理员密码。",
-    "macDriverUpdateFailedBody": "虚拟麦克风没有更新成功。请重试，或用 .pkg 安装包重新安装 Sokuji。",
+    "macRepairPrompt": "TNet Live Translator 需要修复它的虚拟麦克风。",
+    "macDriverUpdateBody": "TNet Live Translator 的虚拟麦克风有新版本，更新后 WhatsApp 等软件在通话中也能使用它。请先退出会议软件再点击更新，macOS 会要求输入管理员密码。",
+    "macDriverUpdateFailedBody": "虚拟麦克风没有更新成功。请重试，或用 .pkg 安装包重新安装 TNet Live Translator。",
     "updateDriver": "更新",
     "updatingDriver": "正在更新...",
-    "macDriverUpdatePrompt": "Sokuji 需要更新它的虚拟麦克风。"
+    "macDriverUpdatePrompt": "TNet Live Translator 需要更新它的虚拟麦克风。"
   },
   "vbCable": {
     "title": "让对方听到翻译",
-    "body": "会议软件通过虚拟麦克风接收翻译语音。在 Windows 上，这需要 VB-CABLE——VB-Audio 提供的免费驱动。不装它，Sokuji 的其他功能照常可用。",
+    "body": "会议软件通过虚拟麦克风接收翻译语音。在 Windows 上，这需要 VB-CABLE——VB-Audio 提供的免费驱动。不装它，TNet Live Translator 的其他功能照常可用。",
     "install": "安装 VB-CABLE",
     "about": "了解 VB-CABLE",
     "adminOnce": "Windows 会请求一次管理员权限。",
     "installingTitle": "正在安装 VB-CABLE…",
-    "installingBody": "请在 Windows 的提示中点“是”，然后在 VB-CABLE 的窗口里点 “Install Driver”。装好后 Sokuji 会立刻识别。",
+    "installingBody": "请在 Windows 的提示中点“是”，然后在 VB-CABLE 的窗口里点 “Install Driver”。装好后 TNet Live Translator 会立刻识别。",
     "installingBusy": "正在安装…",
     "failedTitle": "VB-CABLE 没有装上",
     "failedBody": "安装被取消，或者没有完成。可以重试，也可以去 VB-Audio 官网自己安装。",
@@ -1210,7 +1210,7 @@
     "storeStep3": "点 “Install Driver”，然后重启电脑。",
     "openWebsite": "打开 VB-Audio 官网",
     "checkAgain": "重新检测",
-    "picksUp": "装好后 Sokuji 会自动识别。",
+    "picksUp": "装好后 TNet Live Translator 会自动识别。",
     "notNow": "以后再说"
   },
   "subtitle": {
@@ -1309,7 +1309,7 @@
     "previewChargedToBalance": "试听会合成一小段样本，并从你的账户余额中扣费。",
     "previewFailed": "无法为这个声音合成试听。",
     "renameFailed": "无法重命名这个声音。",
-    "recordStartFailed": "无法开始录音。请检查是否已连接麦克风，以及是否允许 Sokuji 使用麦克风。",
+    "recordStartFailed": "无法开始录音。请检查是否已连接麦克风，以及是否允许 TNet Live Translator 使用麦克风。",
     "previewLanguageUnsupported": "该模型所支持的语言中没有可用的示例句。",
     "previewNeedsBalance": "请先为账户充值余额，再试听此声音。",
     "previewNeedsSessionStopped": "请先结束会话，再试听此声音。",
@@ -1417,10 +1417,10 @@
     }
   },
   "echoNotice": {
-    "ttsEcho": "你的扬声器正把 Sokuji 的翻译语音送回麦克风。",
+    "ttsEcho": "你的扬声器正把 TNet Live Translator 的翻译语音送回麦克风。",
     "meetingEcho": "扬声器播放的会议声音正进入麦克风。",
     "farEndEcho": "某位参会者的设备正把你的翻译回声传回会议。",
-    "selfCapture": "对方音频来源正在采集 Sokuji 自己的声音。",
+    "selfCapture": "对方音频来源正在采集 TNet Live Translator 自己的声音。",
     "routingLoop": "所选输入设备正在直接采集本机播放的声音。",
     "actionHeadphones": "使用耳机即可切断回路。",
     "actionAskRemote": "请该参会者佩戴耳机。",
@@ -1442,7 +1442,7 @@
     "clearAllKeepsPicks": "你的选择会被记住，模型再次下载后会自动恢复。"
   },
   "setup": {
-    "title": "设置 Sokuji",
+    "title": "设置 TNet Live Translator",
     "stepOf": "第 {{current}} 步，共 {{total}} 步",
     "back": "上一步",
     "next": "下一步",
@@ -1452,12 +1452,12 @@
     "rerun": "重新运行设置向导",
     "steps": {
       "language": {
-        "title": "Sokuji 用什么语言和你交流？",
+        "title": "TNet Live Translator 用什么语言和你交流？",
         "desc": "这是菜单和按钮的语言。翻译用的语言稍后再选。",
         "label": "界面语言"
       },
       "scenario": {
-        "title": "你想用 Sokuji 做什么？",
+        "title": "你想用 TNet Live Translator 做什么？",
         "desc": "选最接近的一个，之后都可以改。"
       },
       "path": {
@@ -1534,7 +1534,7 @@
       },
       "offline": {
         "title": "不用密钥",
-        "desc": "免费。识别在这台电脑上运行；翻译用必应、语音用 Edge，这两样联网，是微软的服务。",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "识别要先下载模型到硬盘。有 GPU 时运行流畅；只用 CPU 会明显变慢。",
         "native": "原生引擎——更快，可利用 GPU。",
         "wasm": "内置引擎——到处能用，速度较慢。"
@@ -1562,7 +1562,7 @@
       "createAccount": "注册账号",
       "signedIn": "已登录，可以继续。",
       "managedDesc": "用邮箱注册或登录，并到邮箱完成验证；验证后即可获得试用额度。之后自行充值，按用量计费。",
-      "offlineNotice": "识别模型在设置完成后从「设置 → 本地模型与存储」下载。翻译用必应、语音用 Edge，不用下载，也不用账号；要翻译的文字和要念的译文会发给微软。",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "可以稍后在「设置 → 账号与密钥」里添加密钥。密钥校验通过前无法开始。",
       "pendingSignIn": "可以稍后从账户按钮登录。登录前无法开始。",
       "verifyEmail": "已登录。请到邮箱打开我们发送的链接完成验证——验证后试用额度才会到账。",
@@ -1600,7 +1600,7 @@
     "steps": {
       "welcome": {
         "title": "设置完成",
-        "content": "Sokuji 已按你的场景配置好。下面用不到一分钟认一下界面。"
+        "content": "TNet Live Translator 已按你的场景配置好。下面用不到一分钟认一下界面。"
       },
       "mode-picker": {
         "title": "翻译模式",
@@ -1611,7 +1611,7 @@
       },
       "microphone": {
         "title": "你的麦克风",
-        "content": "你的声音从这里进来，已选好系统默认设备。不要选 Sokuji 虚拟麦克风——那个是给会议软件用的。"
+        "content": "你的声音从这里进来，已选好系统默认设备。不要选 TNet Live Translator 虚拟麦克风——那个是给会议软件用的。"
       },
       "monitor": {
         "title": "听一听翻译后的自己",
@@ -1620,15 +1620,15 @@
       "output-routing": {
         "title": "对方怎么听到你",
         "content": "你的翻译语音会送到一个虚拟麦克风；在会议软件里把它选为麦克风。",
-        "content_extension": "在 Google Meet、Zoom 或 Teams 里，把麦克风选为「Sokuji Virtual Microphone」。Sokuji 会自动把它加到支持的会议网站。",
-        "content_electronLinux": "Sokuji 已在本机创建了虚拟麦克风 Sokuji_Virtual_Mic。在 Teams、Zoom、Google Meet 等会议软件里把它选为麦克风。",
-        "content_electronOther": "Sokuji 会把翻译语音送进它的虚拟麦克风：Windows 上是 CABLE Output (VB-Audio Virtual Cable)，macOS 上是 SokujiVirtualAudio。在 Teams、Zoom、Google Meet 等会议软件里把它选为麦克风。"
+        "content_extension": "在 Google Meet、Zoom 或 Teams 里，把麦克风选为「TNet Live Translator Virtual Microphone」。TNet Live Translator 会自动把它加到支持的会议网站。",
+        "content_electronLinux": "TNet Live Translator 已在本机创建了虚拟麦克风 TNet Live Translator_Virtual_Mic。在 Teams、Zoom、Google Meet 等会议软件里把它选为麦克风。",
+        "content_electronOther": "TNet Live Translator 会把翻译语音送进它的虚拟麦克风：Windows 上是 CABLE Output (VB-Audio Virtual Cable)，macOS 上是 TNet Live TranslatorVirtualAudio。在 Teams、Zoom、Google Meet 等会议软件里把它选为麦克风。"
       },
       "participant-source": {
         "title": "对方的声音",
-        "content": "Sokuji 在这里听对方说话。",
+        "content": "TNet Live Translator 在这里听对方说话。",
         "content_electron": "选择要翻译的应用，或整个系统音频。对方的原声照常播放。",
-        "content_extension": "Sokuji 翻译当前标签页的声音。对方的原声照常播放。"
+        "content_extension": "TNet Live Translator 翻译当前标签页的声音。对方的原声照常播放。"
       },
       "subtitle": {
         "title": "字幕模式",
@@ -1692,7 +1692,7 @@
     "lineup_face_to_face_apart": "“面对面”需要由同一个服务完成转写和翻译。请为翻译也选择 {{provider}}，或把“对方在哪里”设为“在线会议”。",
     "lineup_not_transcribing_alone": "「翻译」已关掉（只转写），{{provider}} 不能单独转写。请为转写另选一个服务，或重新打开「翻译」。",
     "lineup_face_to_face_transcribing_only": "面对面时不能只转写。请重新打开「翻译」，或把对方改为在会议里。",
-    "session_in_use": "另一个窗口或设备正在使用此账户。请在那里停止会话；如果 Sokuji 刚刚意外关闭，请 1 分钟后重试。",
+    "session_in_use": "另一个窗口或设备正在使用此账户。请在那里停止会话；如果 TNet Live Translator 刚刚意外关闭，请 1 分钟后重试。",
     "previous_session_ending": "你的上一个会话仍在结束中。请 1 分钟后重试。",
     "app_capture_lost_using_system_audio": "应用采集已停止，现在改为翻译整个系统的声音。",
     "app_capture_monitor_missing": "应用采集未能启动，现在改为翻译整个系统的声音。",
@@ -1717,14 +1717,14 @@
     "turn_detection_unavailable": "无法启动轮次检测：{{detail}}",
     "local_models_missing": "请先在设置中下载所需的模型才能开始使用。",
     "no_microphone": "请为此模式配置设备以开始。",
-    "silent_no_permission": "所选来源尚未传来任何音频。如果它正在播放却没有译文，请在 系统设置 > 隐私与安全性 > 仅系统录音 中允许 Sokuji（macOS），然后重新开始会话。",
+    "silent_no_permission": "所选来源尚未传来任何音频。如果它正在播放却没有译文，请在 系统设置 > 隐私与安全性 > 仅系统录音 中允许 TNet Live Translator（macOS），然后重新开始会话。",
     "loopback_denied": "对方音频需要屏幕录制权限才能捕获系统音频。",
     "mic_lost_using_other": "麦克风「{{lost}}」已断开，现在改用「{{device}}」。",
     "mic_lost_waiting": "麦克风已断开。接上麦克风后会自动继续翻译你说的话。",
     "mic_now_using": "现在使用麦克风「{{device}}」。",
     "mic_in_use": "麦克风「{{device}}」正被 {{apps}} 占用。请关闭 {{apps}} 后重新开始，或选择其他麦克风。",
     "mic_unreadable": "Windows 无法打开麦克风「{{device}}」。可能有其他应用占用了它，或者它的驱动没有响应。请关闭正在使用它的应用或重新连接麦克风，然后重新开始。",
-    "mic_blocked": "Windows 不允许 Sokuji 使用麦克风。请在 设置 › 隐私和安全性 › 麦克风 中打开桌面应用的麦克风访问权限，然后重新开始。",
+    "mic_blocked": "Windows 不允许 TNet Live Translator 使用麦克风。请在 设置 › 隐私和安全性 › 麦克风 中打开桌面应用的麦克风访问权限，然后重新开始。",
     "speaker_tts_missing": "对方听到的翻译只显示文字：没有能说{{target}}的语音模型。",
     "participant_tts_missing": "我听到的翻译只显示文字：没有能说{{target}}的语音模型。",
     "participant_tts_over_budget": "我听到的翻译只显示文字：内存不够同时加载对方的语音模型。",
@@ -1740,8 +1740,8 @@
     "not_org_member_unnamed": "你已不在所属的组织中。",
     "org_wallet_frozen": "{{organization}} 的账户已暂停。请联系其所有者，或使用你自己的余额。",
     "org_wallet_frozen_unnamed": "该组织的账户已暂停。请联系其所有者，或使用你自己的余额。",
-    "org_wallet_frozen_owner": "{{organization}} 的账户已暂停。请联系 Sokuji 支持团队，或使用你自己的余额。",
-    "org_wallet_frozen_owner_unnamed": "该组织的账户已暂停。请联系 Sokuji 支持团队，或使用你自己的余额。",
+    "org_wallet_frozen_owner": "{{organization}} 的账户已暂停。请联系 TNet Live Translator 支持团队，或使用你自己的余额。",
+    "org_wallet_frozen_owner_unnamed": "该组织的账户已暂停。请联系 TNet Live Translator 支持团队，或使用你自己的余额。",
     "model_missing": "该服务不提供此模型：{{detail}}",
     "quota": "该服务的账号已没有余额：{{detail}}",
     "text_model_unset": "请在“会话与音频”中为翻译选择模型，或输入模型名称。",
@@ -1751,7 +1751,7 @@
     "saved_to_history_audio": "已保存到历史：可回放、查看转写并写纪要。"
   },
   "viewer": {
-    "title": "Sokuji 字幕",
+    "title": "TNet Live Translator 字幕",
     "connecting": "正在连接…",
     "original": "原文",
     "enter": {
@@ -1809,7 +1809,7 @@
     },
     "shortcuts": "+ − 字号 · B 双语 · F 全屏 · End 回到当前",
     "transcript": {
-      "header": "Sokuji 字幕，保存于 {{time}}"
+      "header": "TNet Live Translator 字幕，保存于 {{time}}"
     },
     "present": {
       "title": "用手机或电脑看字幕",
@@ -1822,7 +1822,7 @@
       "androidChrome": "安卓 Chrome 打不开？在「设置 → 应用 → Chrome → 权限 → 附近设备」里允许。",
       "watching": "在看：{{count}}",
       "fullscreen": "全屏",
-      "windowTitle": "Sokuji 投屏页",
+      "windowTitle": "TNet Live Translator 投屏页",
       "ended": "分享已结束"
     }
   },
@@ -1831,7 +1831,7 @@
     "buttonActive": "正在分享字幕：{{count}} 台设备在看",
     "intro": "让同一个网络里的人用手机或电脑看这里的字幕和译文。",
     "enable": "开启分享",
-    "firewallNote": "开启后 Windows 可能会问是否允许 Sokuji 访问网络，请选「专用网络」。",
+    "firewallNote": "开启后 Windows 可能会问是否允许 TNet Live Translator 访问网络，请选「专用网络」。",
     "address": "地址",
     "copy": "复制",
     "copied": "已复制",
@@ -1854,7 +1854,7 @@
     "openPresent": "打开投屏页",
     "stop": "结束分享",
     "stopNote": "结束后，听众的页面显示「分享已结束」。",
-    "warnNoViewers": "开了 2 分钟，还没有设备连上。这个网络可能把设备互相隔离了（访客 Wi‑Fi、部分公司网络会这样），也可能是防火墙拦住了。可以试试：确认大家和这台电脑连的是同一个网络；在 Windows 上允许 Sokuji 访问专用网络；或者改用手机热点、自带的路由器。",
+    "warnNoViewers": "开了 2 分钟，还没有设备连上。这个网络可能把设备互相隔离了（访客 Wi‑Fi、部分公司网络会这样），也可能是防火墙拦住了。可以试试：确认大家和这台电脑连的是同一个网络；在 Windows 上允许 TNet Live Translator 访问专用网络；或者改用手机热点、自带的路由器。",
     "warnAddressChanged": "网络变了，地址已经换成 {{address}}，请重新发链接或重新投屏。",
     "errorPortsBusy": "没能开启分享：端口 7788–7797 都被占用了。",
     "errorListen": "没能开启分享：{{reason}}"
@@ -1882,11 +1882,11 @@
       "none": "没有找到可共享的窗口或屏幕。",
       "minimizedHint": "最小化的窗口无法共享：先还原窗口，再点击刷新。",
       "deniedTitle": "需要屏幕录制权限",
-      "deniedText": "macOS 不允许 Sokuji 查看屏幕。即使系统设置中已打开 Sokuji，如果这项权限是授予旧版本的，也会出现这种情况。",
+      "deniedText": "macOS 不允许 TNet Live Translator 查看屏幕。即使系统设置中已打开 TNet Live Translator，如果这项权限是授予旧版本的，也会出现这种情况。",
       "openSettings": "打开系统设置",
       "reask": "重新向 macOS 申请",
-      "askedText": "在 macOS 询问时允许 Sokuji，或在系统设置中打开它。macOS 要在 Sokuji 重新启动后才会使权限生效。",
-      "restart": "重新启动 Sokuji",
+      "askedText": "在 macOS 询问时允许 TNet Live Translator，或在系统设置中打开它。macOS 要在 TNet Live Translator 重新启动后才会使权限生效。",
+      "restart": "重新启动 TNet Live Translator",
       "refresh": "刷新",
       "cancel": "不使用屏幕上下文直接开始",
       "nothingVisible": "你选择的区域目前没有显示任何内容。请另选一个，或不使用屏幕上下文直接开始。",
@@ -2042,8 +2042,8 @@
         "key": "按键",
         "held": "按住时",
         "notHeld": "没按住时",
-        "talkHeld": "Sokuji 听你说话；松开后，这一段送去翻译，对方听到译文。开了原声直通时，对方还会小声听到你的原声。",
-        "talkNotHeld": "Sokuji 不听，你说的话既不翻译，也传不到对方。",
+        "talkHeld": "TNet Live Translator 听你说话；松开后，这一段送去翻译，对方听到译文。开了原声直通时，对方还会小声听到你的原声。",
+        "talkNotHeld": "TNet Live Translator 不听，你说的话既不翻译，也传不到对方。",
         "translateHeld": "你说的话送去翻译，对方只听到译文，听不到你的原声。",
         "translateNotHeld": "你的原声直接传给对方，不翻译。",
         "change": "更改",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "在纪要中找到",
     "foundInTitle": "在标题中找到",
     "unavailable": "无法打开历史。",
-    "unavailableNewer": "这份历史由更新版本的 Sokuji 写入。请更新 Sokuji 后再打开。",
+    "unavailableNewer": "这份历史由更新版本的 TNet Live Translator 写入。请更新 TNet Live Translator 后再打开。",
     "failed": "没有成功，请再试一次。",
     "me": "我",
     "other": "对方",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "你的 Kizuna AI 钱包已被冻结。",
       "not-member": "你已经不是为 Kizuna AI 付费的那个组织的成员了。",
       "too-large": "这条记录太长，Kizuna AI 没法据此写纪要。",
-      "update-required": "要用 Kizuna AI 写纪要，请先更新 Sokuji。",
+      "update-required": "要用 Kizuna AI 写纪要，请先更新 TNet Live Translator。",
       "other": "写纪要的服务拒绝了请求。"
     },
     "notesLatestFailed": "最近一次没能写成：{{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "试试这些功能",
-      "subtitle": "随时可在 设置 → 通用 中重新打开 · Sokuji {{version}}",
+      "subtitle": "随时可在 设置 → 通用 中重新打开 · TNet Live Translator {{version}}",
       "liveNotes": "实时纪要。开会时右边会边听边整理要点、决定和待办。",
       "setUpLiveNotes": "设置实时纪要",
       "import": "导入录音。把你已有的录音或视频转成文字，再写纪要。",
       "seeAll": "查看全部更新",
-      "beta": "手机上的 Sokuji（测试版）。已开放：{{platforms}}。仅限 Kizuna AI 托管服务。"
+      "beta": "手机上的 TNet Live Translator（测试版）。已开放：{{platforms}}。仅限 Kizuna AI 托管服务。"
     },
     "reopen": {
       "name": "功能介绍",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "如何加入",
-      "title": "手机上的 Sokuji（测试版）",
+      "title": "手机上的 TNet Live Translator（测试版）",
       "line": "用手机扫码打开加入页面。仅限 Kizuna AI 托管服务；请使用同一个账号登录。",
       "qr": "加入页面的二维码",
       "iosSteps": "1. 在 App Store 安装 TestFlight。2. 打开邀请链接，按提示操作。",
@@ -2582,7 +2582,7 @@
       "copy": "复制链接",
       "copied": "已复制"
     },
-    "betaHint": "Sokuji 的 {{platforms}} 版已开放测试（仅限 Kizuna AI 托管服务）。",
+    "betaHint": "TNet Live Translator 的 {{platforms}} 版已开放测试（仅限 Kizuna AI 托管服务）。",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

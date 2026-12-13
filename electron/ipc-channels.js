@@ -171,6 +171,9 @@ export const INVOKE_CHANNELS = [
   // A compatible text-model service, asked from the main process (electron/text-model-request.js)
   'text-model:request',
   'text-model:cancel',
+  // Transformaiton: ALO's panel on the customer's own plan (electron/tnet-plan-bridge.js)
+  'tnet:plan-status',
+  'tnet:alo',
   // Externally-registered (electron-audio-loopback)
   ...EXTERNAL_INVOKE_CHANNELS,
 ];

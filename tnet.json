@@ -1,0 +1,12 @@
+{
+  "id": "tnet-live-translator",
+  "name": "TNet Live Translator",
+  "version": "1.0.0",
+  "channel": "stable",
+  "help": "https://www.transformaiton.net/tools/tnet-live-translator",
+  "website": "https://www.transformaiton.net",
+  "upstream": "kizuna-ai-lab/sokuji",
+  "revision": "d93d69eadb13f4761153d227454268bdfbd53310",
+  "license": "AGPL-3.0-only",
+  "repo": "transformaiton-ai/tnet-live-translator"
+}

@@ -119,7 +119,10 @@ export function cardItems(f: PromptFacts, reopened: boolean): CardItem[] {
   const items: CardItem[] = [];
   const { on, explained, access } = f.liveNotes;
   if (access !== 'none' && (reopened || (!on && !explained))) items.push({ kind: 'live-notes', action: access === 'ready' ? 'set-up' : 'sign-in' });
-  if (reopened || !f.imported) items.push({ kind: 'import', action: f.importAccess.ready ? 'import' : 'needs' });
+  // TNet Live Translator: no service in this build imports files (Soniox is off), so a recording import that could
+  // never be set up is not offered.
+  const importImpossible = !f.importAccess.ready && f.importAccess.missing === 'no-file-service';
+  if ((reopened || !f.imported) && !importImpossible) items.push({ kind: 'import', action: f.importAccess.ready ? 'import' : 'needs' });
   if (f.betaOffered && f.platforms.length > 0) items.push({ kind: 'beta', platforms: f.platforms });
   return items;
 }

@@ -36,7 +36,7 @@ export const localInferenceProvider: Provider<LocalInferenceSettings, LocalCrede
   // literal: that module is under `src/services`, the old provider layer
   // this rewrite is replacing, and this provider's own code should not
   // depend on it.
-  guideUrl: 'https://sokuji.kizuna.ai/docs/tutorials/local-inference-setup',
+  guideUrl: 'https://www.transformaiton.net/tools/tnet-live-translator',
 
   settings: { key: 'localInference', defaults: LOCAL_INFERENCE_DEFAULTS },
   Settings: LocalInferenceSettingsView,

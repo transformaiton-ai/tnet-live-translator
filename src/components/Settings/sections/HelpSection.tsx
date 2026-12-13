@@ -196,13 +196,13 @@ const HelpSection: React.FC<HelpSectionProps> = ({ toggleSettings, isSessionActi
           </button>
         </Tooltip>
         <Tooltip content={t('settings.helpEmailTooltip', 'Report bugs or get help')} position="top">
-          <button type="button" className="help-link" onClick={() => openExternalUrl('mailto:support@kizuna.ai')}>
+          <button type="button" className="help-link" onClick={() => openExternalUrl('https://www.transformaiton.net/tools/tnet-live-translator')}>
             <Mail size={13} />
-            <span>support@kizuna.ai</span>
+            <span>transformaiton.net</span>
           </button>
         </Tooltip>
         <Tooltip content={t('settings.helpDiscussionsTooltip', 'Feature requests, feedback, and community discussions')} position="top">
-          <button type="button" className="help-link" onClick={() => openExternalUrl('https://github.com/kizuna-ai-lab/sokuji/discussions')}>
+          <button type="button" className="help-link" onClick={() => openExternalUrl('https://github.com/transformaiton-ai/tnet-live-translator/issues')}>
             <MessageSquare size={13} />
             <span>{t('settings.helpDiscussions', 'Discussions')}</span>
           </button>

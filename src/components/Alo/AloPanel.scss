@@ -1,0 +1,103 @@
+// src/components/Alo/AloPanel.scss — Transformaiton addition: ALO's panel beside the conversation.
+
+.alo-panel {
+  width: 320px;
+  flex: 0 0 320px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  box-sizing: border-box;
+  background: var(--sk-bg-bar);
+  border-left: 1px solid var(--sk-line-subtle);
+  color: var(--sk-text-primary);
+  font-family: var(--font-sans);
+
+  @media (max-width: 900px) { display: none; }
+
+  &__head { display: flex; align-items: center; gap: 10px; }
+
+  &__avatar {
+    width: 58px;
+    height: 64px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+    &.is-dancing { animation: alo-dance 0.4s ease-in-out 4; }
+    &.is-flipping { animation: alo-flip 0.8s ease-in-out 2; }
+    &.is-wobbling { animation: alo-wobble 0.25s ease-in-out 6; }
+    &.is-flying { animation: alo-fly 1.6s ease-in-out 1; }
+  }
+
+  &__who { flex: 1; min-width: 0; }
+  &__name { font-family: var(--font-display, var(--font-sans)); font-weight: 700; font-size: 17px; }
+  &__engine { font-size: 12px; color: var(--sk-text-muted); &.is-off { color: var(--sk-warning); } }
+
+  &__close {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--sk-line); background: transparent;
+    color: var(--sk-text-muted); font-size: 18px; line-height: 1; cursor: pointer;
+    &:hover { background: var(--sk-bg-hover); color: var(--sk-text-primary); }
+  }
+
+  &__bubble {
+    background: var(--sk-bg-popover); border: 1px solid var(--sk-line); border-radius: 12px;
+    padding: 9px 12px; font-size: 13px; line-height: 1.45; color: var(--sk-text-secondary);
+  }
+
+  &__setup {
+    background: var(--sk-bg-surface); border: 1px solid var(--sk-line); border-radius: 12px; padding: 10px 12px; font-size: 13px;
+    p { margin: 0 0 8px; color: var(--sk-text-secondary); line-height: 1.45; }
+  }
+  &__setup-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px;
+    button { border: 0; border-radius: 8px; padding: 7px 10px; background: var(--sk-primary-fill); color: var(--sk-on-accent); font: inherit; font-size: 12px; cursor: pointer;
+      &:hover { background: var(--sk-primary-fill-hover); } }
+  }
+
+  &__messages { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-right: 2px; }
+
+  &__msg {
+    position: relative; max-width: 92%; border-radius: 12px; padding: 9px 12px; font-size: 14px; line-height: 1.45;
+    white-space: pre-wrap; user-select: text;
+    &.is-alo { align-self: flex-start; background: var(--sk-bg-surface); border: 1px solid var(--sk-line-subtle); }
+    &.is-you { align-self: flex-end; background: var(--sk-primary-fill); color: var(--sk-on-accent); }
+    &.is-failed { border-color: var(--sk-warning); color: var(--sk-warning); }
+    &.is-busy { color: var(--sk-text-muted); font-style: italic; }
+  }
+  &__copy {
+    display: block; margin-top: 6px; border: 1px solid var(--sk-line); border-radius: 6px; background: transparent;
+    color: var(--sk-text-muted); font: inherit; font-size: 11px; padding: 2px 8px; cursor: pointer;
+    &:hover { color: var(--sk-text-primary); }
+  }
+
+  &__chips { display: flex; flex-wrap: wrap; gap: 6px;
+    button { border: 1px solid var(--sk-line); border-radius: 999px; background: transparent; color: var(--sk-text-primary);
+      font: inherit; font-size: 12px; padding: 5px 10px; cursor: pointer;
+      &:hover:not(:disabled) { border-color: var(--sk-primary); color: var(--sk-primary); }
+      &:disabled { opacity: 0.5; cursor: default; } }
+  }
+
+  &__composer { display: flex; gap: 6px; align-items: flex-end;
+    textarea { flex: 1; min-width: 0; resize: none; border-radius: 10px; border: 1px solid var(--sk-line); background: var(--sk-bg-control);
+      color: var(--sk-text-primary); font: inherit; font-size: 13px; padding: 8px 10px;
+      &:focus { outline: none; border-color: var(--sk-primary); } }
+    button { border: 0; border-radius: 10px; background: var(--sk-primary-fill); color: var(--sk-on-accent); font: inherit; font-weight: 600;
+      padding: 9px 12px; cursor: pointer; &:disabled { opacity: 0.5; cursor: default; } }
+  }
+
+  &__foot { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 12px; color: var(--sk-text-muted);
+    label { display: flex; align-items: center; gap: 6px; }
+    select { border-radius: 6px; border: 1px solid var(--sk-line); background: var(--sk-bg-control); color: var(--sk-text-primary); font: inherit; font-size: 12px; padding: 3px 6px; }
+  }
+  &__link { border: 0; background: transparent; color: var(--sk-primary); font: inherit; font-size: 12px; padding: 0; cursor: pointer; text-decoration: underline; }
+  &__sr { position: absolute; left: -9999px; }
+}
+
+@keyframes alo-dance { 0%, 100% { transform: rotate(0) translateY(0); } 25% { transform: rotate(-10deg) translateY(-4px); } 75% { transform: rotate(10deg) translateY(-4px); } }
+@keyframes alo-flip { 0%, 100% { transform: rotateY(0); } 50% { transform: rotateY(180deg); } }
+@keyframes alo-wobble { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-4px) rotate(-3deg); } }
+@keyframes alo-fly { 0% { transform: translateY(0); } 40% { transform: translateY(-40px) rotate(-8deg); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .alo-panel__avatar { animation: none !important; } }

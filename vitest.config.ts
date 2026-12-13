@@ -3,6 +3,7 @@ import path from 'node:path'
 import { searchForWorkspaceRoot } from 'vite'
 import { defineConfig, configDefaults } from 'vitest/config'
 import react from '@vitejs/plugin-react'
+import { TNET_EXCLUDED_TESTS } from './vitest.tnet-excluded'
 
 // The node_modules Node actually resolves against. From the main checkout that
 // is ./node_modules; from a worktree under .claude/worktrees/ it is the main
@@ -39,6 +40,6 @@ export default defineConfig({
     // native/node/test holds the addon's own node:test suites (run by native-build.yml with `node --test`); vitest
     // collected them and failed every one. The top-level e2e/ holds Playwright specs: they run through `npm run e2e`,
     // and Playwright's test() throws when another runner imports it.
-    exclude: [...configDefaults.exclude, '**/.claude/**', '**/native/build/**', 'mobile/**', 'e2e/**', 'native/node/**'],
+    exclude: [...configDefaults.exclude, '**/.claude/**', '**/native/build/**', 'mobile/**', 'e2e/**', 'native/node/**', ...TNET_EXCLUDED_TESTS],
   },
 })

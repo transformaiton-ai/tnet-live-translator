@@ -33,9 +33,9 @@ module.exports = {
     asar: true,
     extraResource: ['assets', 'resources'],
     icon: process.platform === 'win32' ? 'assets/icon.ico' : 'assets/icon',
-    appId: 'ai.kizunaai.sokuji',
-    executableName: 'sokuji',
-    name: 'Sokuji',
+    appId: 'net.transformaiton.livetranslator',
+    executableName: 'TNetLiveTranslator',
+    name: 'TNet Live Translator',
     // Whitelist-based ignore: only include package.json, dist-electron/,
     // build/ (minus wasm/), and node_modules/ (pruned by Forge).
     // Everything else (src/, public/, model-packs/, extension/, etc.) is excluded.
@@ -96,12 +96,12 @@ module.exports = {
     {
       name: '@electron-forge/maker-squirrel',
       config: {
-        name: 'Sokuji',
-        authors: 'Kizuna AI Lab',
-        exe: 'sokuji.exe',
-        description: 'AI-powered live speech translation application',
+        name: 'TNetLiveTranslator',
+        authors: 'Transformaiton (based on Sokuji by Kizuna AI Lab)',
+        exe: 'TNetLiveTranslator.exe',
+        description: 'TNet Live Translator: free live speech translation with ALO, from Transformaiton.net',
         setupIcon: 'assets/icon.ico',
-        iconUrl: 'https://raw.githubusercontent.com/kizuna-ai-lab/sokuji/main/assets/icon.ico',
+        iconUrl: 'https://raw.githubusercontent.com/transformaiton-ai/tnet-live-translator/main/assets/icon.ico',
         noMsi: true,
         // electron-winstaller's template minus its squirrel.exe: that unsigned
         // copy is what Smart App Control blocks mid-install, before the
@@ -112,7 +112,7 @@ module.exports = {
     {
       name: '@electron-forge/maker-dmg',
       config: {
-        name: 'Sokuji',
+        name: 'TNet Live Translator',
         overwrite: true
       }
     }

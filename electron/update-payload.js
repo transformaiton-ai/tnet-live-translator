@@ -9,7 +9,7 @@
 // to be an Apple one — makes that check pass. See
 // docs/build/macos-auto-update.md.
 
-const RELEASE_BASE = 'https://github.com/kizuna-ai-lab/sokuji/releases';
+const RELEASE_BASE = 'https://github.com/transformaiton-ai/tnet-live-translator/releases';
 
 /**
  * Does this platform hand the download and install to electron-updater,
@@ -55,8 +55,8 @@ function buildUpdatePayload(info, { platform, arch, isAppImage = false }) {
     const base = `${RELEASE_BASE}/download/v${version}`;
 
     payload.supportsAutoUpdate = Boolean(isAppImage);
-    payload.appImageUrl = `${base}/Sokuji-${version}-${appImageArch}.AppImage`;
-    payload.debUrl = `${base}/sokuji_${version}_${debArch}.deb`;
+    payload.appImageUrl = `${base}/TNet-Live-Translator-${version}-${appImageArch}.AppImage`;
+    payload.debUrl = `${base}/tnet-live-translator_${version}_${debArch}.deb`;
     payload.releasePageUrl = `${RELEASE_BASE}/tag/v${version}`;
     // Legacy field kept for Windows / backward compat callers of updateStore:
     if (!isAppImage) {

@@ -1,6 +1,6 @@
 {
-  "short_name": "Sokuji",
-  "name": "Sokuji - Live speech translation application",
+  "short_name": "TNet Translator",
+  "name": "TNet Live Translator, from Transformaiton.net",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#070c17",
+  "background_color": "#070c17"
 }

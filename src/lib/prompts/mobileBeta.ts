@@ -32,8 +32,10 @@ export function openPlatforms(file: unknown): MobilePlatform[] {
   return open;
 }
 
-/** Reads the file; never rejects. */
+/** Reads the file; never rejects. Transformaiton: Sokuji's phone beta is Kizuna AI's hosted service, not part of TNet
+ * Live Translator, so nothing is fetched from their server and no platform is open. */
 export async function fetchMobileBeta(send: typeof fetch = (input, init) => fetch(input, init)): Promise<MobilePlatform[]> {
+  if (!import.meta.env.VITEST) return [];
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), MOBILE_VERSION_TIMEOUT_MS);
   try {

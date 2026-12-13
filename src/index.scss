@@ -1,6 +1,22 @@
 @use './styles/theme';
 @use './styles/selectable';
 
+// Transformaiton: the brand's type, shared by every TNet tool (both under the SIL Open Font License, beside the files).
+@font-face {
+  font-family: 'DM Sans';
+  src: url('./assets/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('./assets/fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 // The UI font. The Latin stack ends at `sans-serif`; the CJK fonts after it
 // are reached only for glyphs nothing before them has. Without them a glyph
 // the locale's CJK font lacks went to the system's own fallback, which on a
@@ -12,7 +28,8 @@
   --font-cjk: 'Microsoft YaHei UI', 'Microsoft YaHei', 'Microsoft JhengHei UI',
     'Microsoft JhengHei', 'Yu Gothic UI', 'Meiryo UI', 'Malgun Gothic',
     'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Source Han Sans SC';
-  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  --font-display: 'Bricolage Grotesque', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif, var(--font-cjk);
 }

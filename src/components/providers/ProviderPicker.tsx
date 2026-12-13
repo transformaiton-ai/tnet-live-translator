@@ -25,7 +25,7 @@ import { ownProps, useProviderEntry, useStageProvider } from './useProviderEntry
 import '../Settings/Settings.scss';
 
 /** Today's link (`ProviderSection.tsx:599`) — a literal, never imported from `src/services`. */
-const AI_PROVIDERS_DOCS_URL = 'https://sokuji.kizuna.ai/docs/ai-providers';
+const AI_PROVIDERS_DOCS_URL = 'https://www.transformaiton.net/tools/tnet-live-translator';
 
 /** Today's key (`ProviderSection.tsx`'s `DISMISSED_KEY`) — a dismissal made in today's Settings carries over. */
 const DISMISSED_TUTORIALS_KEY = 'sokuji-dismissed-tutorials';

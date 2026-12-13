@@ -33,11 +33,19 @@ import { sonioxProvider } from './soniox/provider';
 import { volcengineAst2Provider } from './volcengine_ast2/provider';
 
 /** Shipped providers, in UI order (Stage 2 Kizuna Soniox, ruling 6; Stage 2 Gemini, ruling 6; Stage 2 Volcengine AST2, ruling 5; Stage 2 OpenAI Translate, ruling 11; Stage 2 OpenAI Realtime, ruling 18; Stage 2 Palabra, ruling 14; Stage 2 OpenAI Live, ruling 9; Qwen LiveTranslate, spec 2026-10-13 §8; text models, spec 2026-11-22 §2): the managed Kizuna Soniox, the flagged managed Kizuna Qwen, the free Local Native and LocalInference (#578 ruling 1; the native engine first, since the WASM/WebGPU one is no longer updated where both are offered: owner, 2026-12-09), Bing (online, free, translation only) and Edge (online, free, speech only), then Gemini, Doubao AST 2.0, OpenAI Realtime, OpenAI Translate, OpenAI Live, Soniox, Qwen LiveTranslate and Palabra AI with your own key, then the text models that translate another provider's transcription (OpenAI's, Gemini's, a compatible service), on the desktop. */
-export const RELEASED = [kizunaSonioxProvider, kizunaQwenProvider, localNativeProvider, localInferenceProvider, bingProvider, edgeProvider, geminiProvider, volcengineAst2Provider, openaiProvider, openaiTranslateProvider, openaiLiveProvider, sonioxProvider, qwenLiveTranslateProvider, palabraProvider, openaiTextProvider, geminiTextProvider, openaiCompatibleProvider] as const;
+/*
+ * Transformaiton: TNet Live Translator ships only what needs no API key: the two engines that run on the customer's
+ * computer, and "Claude or ChatGPT (your plan)" (the compatible text model, fixed to the plan bridge in
+ * electron/tnet-plan-bridge.js). Upstream's managed and own-key providers, and Bing and Edge (unofficial free web
+ * endpoints), stay in the code so upstream fixes merge cleanly, but are not offered.
+ */
+export const RELEASED = [localNativeProvider, localInferenceProvider, openaiCompatibleProvider] as const;
+/** Transformaiton: upstream's full list, kept for the provider ids' type and the line-up catalog (stored line-ups stay readable). */
+export const UPSTREAM_RELEASED = [kizunaSonioxProvider, kizunaQwenProvider, localNativeProvider, localInferenceProvider, bingProvider, edgeProvider, geminiProvider, volcengineAst2Provider, openaiProvider, openaiTranslateProvider, openaiLiveProvider, sonioxProvider, qwenLiveTranslateProvider, palabraProvider, openaiTextProvider, geminiTextProvider, openaiCompatibleProvider] as const;
 /** Compiled into development builds only (D24): the fake, the leased fake that carries the session hooks (Stage 2 foundation, choice 1), the fake voice that only speaks, and the fakes that only transcribe and only translate. */
 export const DEV_ONLY = [fakeProvider, fakeLeasedProvider, fakeVoiceProvider, fakeTranscriberProvider, fakeTranslatorProvider] as const;
 
-export type ProviderId = (typeof RELEASED)[number]['id'] | (typeof DEV_ONLY)[number]['id'];
+export type ProviderId = (typeof UPSTREAM_RELEASED)[number]['id'] | (typeof DEV_ONLY)[number]['id'];
 
 // `import.meta.env.DEV` itself, not `isDevelopmentMode()`: the literal is what
 // a release build replaces with `false`, which drops the fake from the bundle.
@@ -67,5 +75,5 @@ registerPresentProviders(presentProviders);
 // this platform does not offer stays readable. Its readers cannot import this module either (the same cycle), so it is
 // registered here.
 /** The providers a line-up may name: the released ones, and the fakes in the E2E build only (a development build reaches the fake through the stored provider alone). The condition is a literal `MODE`, not `PROVIDERS`: development builds compile the fakes but catalogue none, and only a literal lets a release build drop them. */
-const CATALOGUED: readonly AnyProvider[] = import.meta.env.MODE === 'e2e' ? [...RELEASED, ...DEV_ONLY] : [...RELEASED];
+const CATALOGUED: readonly AnyProvider[] = import.meta.env.MODE === 'e2e' ? [...UPSTREAM_RELEASED, ...DEV_ONLY] : [...UPSTREAM_RELEASED];
 registerCatalog(catalogOf(CATALOGUED));

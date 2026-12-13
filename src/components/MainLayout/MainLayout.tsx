@@ -18,6 +18,8 @@ import { useSettingsNavigationTarget, useSubtitleModeActive, useDiagnosticLogs }
 import { isElectron, isExtension } from '../../utils/environment';
 import NotesQuitDialog from '../Notes/NotesQuitDialog';
 import LiveNotesPanel from '../LiveNotes/LiveNotesPanel';
+// Transformaiton: ALO's panel beside the conversation.
+import AloPanel from '../Alo/AloPanel';
 import { useShowSettings, useSetShowSettings, useSetupWizardOpen, useSetSetupWizardOpen, useHistoryOpen, useSetHistoryOpen, useHistoryRecord, useOpenHistory } from '../../stores/layoutStore';
 import { SubtitleTakeover } from '../Subtitle/SubtitleTakeover';
 import { useSetupLoaded, useSetupComplete } from '../../stores/setupStore';
@@ -207,6 +209,8 @@ const MainLayout: React.FC = () => {
           <MainPanel liveNotes={<LiveNotesPanel onOpenHistory={(recordId) => openHistory('live_notes_panel', { recordId })} />} />
         </div>
       </div>
+      {/* Transformaiton: ALO, beside the conversation (desktop; hidden while a page takes its place or a side panel is open). */}
+      {isElectron() && !pageInPlace && !historyInPlace && !sidePanelOpen && <AloPanel />}
       {/* Kept mounted behind an <Activity> boundary, like the side panels, so its open category and scroll survive a close. */}
       {!isExtension() && (
         <Activity mode={pageInPlace ? 'visible' : 'hidden'}>

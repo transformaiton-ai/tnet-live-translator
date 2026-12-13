@@ -42,6 +42,12 @@
   font-weight: 500;
   letter-spacing: 0.3px;
   flex-shrink: 0;
+  // Transformaiton: the brand mark beside the name, in the display face.
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display, var(--font-sans));
+  font-weight: 700;
 }
 
 .title-bar__actions {
@@ -151,4 +157,12 @@
     background: tk.$color-error-deep;
     color: tk.$color-on-primary;
   }
+}
+
+// Transformaiton: the brand mark.
+.title-bar__logo {
+  width: 22px;
+  height: 18px;
+  object-fit: contain;
+  -webkit-app-region: no-drag;
 }

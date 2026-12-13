@@ -61,12 +61,12 @@
     },
     "echoCancellation": "Kaiunpoisto",
     "echoCancellationTooltip": {
-      "app": "Vain Sokuji — Poistaa Sokujin käännetyn puheen, jos mikrofoni poimii sen. Valitse tämä, kun mikrofoni on virtuaalinen kaapeli, kuten BlackHole.",
+      "app": "Vain TNet Live Translator — Poistaa TNet Live Translatorn käännetyn puheen, jos mikrofoni poimii sen. Valitse tämä, kun mikrofoni on virtuaalinen kaapeli, kuten BlackHole.",
       "browser": "Vain selain — Poistaa tämän selaimen toistaman äänen kokousvälilehdet mukaan lukien, jos mikrofoni poimii sen. Valitse tämä, kun mikrofoni on virtuaalinen kaapeli, kuten BlackHole, joka välittää toisen sovelluksen ääntä.",
       "all": "Kaikki äänet — Poistaa myös äänen, jonka muut sovellukset toistavat kaiuttimista, kuten kokoussovelluksen. Mikrofonina käytetty virtuaalinen kaapeli välittää juuri tätä ääntä, joten se hiljenisi."
     },
     "echoCancellationMode": {
-      "app": "Vain Sokuji",
+      "app": "Vain TNet Live Translator",
       "browser": "Vain selain",
       "all": "Kaikki äänet"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "Diagnostiikkalokit",
     "diagnosticLogsTooltip": "Tallentaa sovelluksen toiminnan, jotta voit liittää sen virheraporttiin. Oletuksena pois päältä. Kun asetus on päällä, otsikkorivillä näkyy ”Lokit”-painike, ja asetus pysyy päällä uudelleenkäynnistyksen jälkeen.",
     "shareUsageData": "Jaa käyttötietoja",
-    "shareUsageDataLine": "Auta meitä kehittämään Sokuji-sovellusta: tallentaa, mitä sivuja ja toimintoja käytät, ei koskaan viestejä tai muuta sisältöä.",
+    "shareUsageDataLine": "Auta meitä kehittämään TNet Live Translator-sovellusta: tallentaa, mitä sivuja ja toimintoja käytät, ei koskaan viestejä tai muuta sisältöä.",
     "appearance": "Ulkoasu",
     "appearanceTooltip": "Sovelluksen ulkoasu. ”Järjestelmä” käyttää käyttöjärjestelmän vaaleaa tai tummaa asetusta.",
     "appearanceMode": {
@@ -368,9 +368,9 @@
     "virtualMicrophone": "Virtuaalimikrofoni",
     "virtualMicrophoneNotice": "Virtuaalimikrofonin ilmoitus",
     "iUnderstand": "Ymmärrän",
-    "virtualMicWarningTitle": "Tämä on Sokujin luoma virtuaalimikrofoni.",
+    "virtualMicWarningTitle": "Tämä on TNet Live Translatorn luoma virtuaalimikrofoni.",
     "virtualMicWarningText1": "Älä valitse tätä laitetta tässä. Käytä sen sijaan tätä virtuaalimikrofonia videokokoussovelluksissasi (kuten Google Meet, Zoom, Microsoft Teams jne.) vastaanottaaksesi reaaliaikaisen puheenkäännöksen.",
-    "virtualMicWarningText2": "Jotta Sokuji toimisi oikein, valitse luettelosta todellinen fyysinen mikrofonisi.",
+    "virtualMicWarningText2": "Jotta TNet Live Translator toimisi oikein, valitse luettelosta todellinen fyysinen mikrofonisi.",
     "realVoicePassthrough": "Läpivienti",
     "passthroughManagedByPushToTranslate": "Paina ja käännä -tilassa läpisyöttö hallitaan automaattisesti: ääni kuuluu 100 %:n voimakkuudella, kun et pidä näppäintä pohjassa, ja pysähtyy (ääni ohjataan käännökseen), kun pidät näppäintä pohjassa.",
     "speechTitle": "Puhe",
@@ -413,7 +413,7 @@
     "screenRecordingDeniedNotice": "Käyttöoikeus vaaditaan",
     "screenRecordingDeniedTitle": "Näytön tallennuksen käyttöoikeus evätty",
     "screenRecordingDeniedText1": "Toisen ääni vaatii näytön tallennuksen käyttöoikeuden järjestelmän äänen kaappaamiseen.",
-    "screenRecordingDeniedText2": "Siirry kohtaan Järjestelmäasetukset > Tietosuoja ja turvallisuus > Näytön tallennus ja ota Sokuji käyttöön.",
+    "screenRecordingDeniedText2": "Siirry kohtaan Järjestelmäasetukset > Tietosuoja ja turvallisuus > Näytön tallennus ja ota TNet Live Translator käyttöön.",
     "screenRecordingDeniedText3": "Kun olet ottanut käyttöoikeuden käyttöön, käynnistä sovellus uudelleen.",
     "turnOnMicrophone": "Ota mikrofoni käyttöön",
     "turnOffMicrophone": "Poista mikrofoni käytöstä",
@@ -430,9 +430,9 @@
     "participantFellBackToSystemAudio": "Valitun sovelluksen kaappaus pysähtyi, joten nyt käännetään kaikki järjestelmän ääni. Rajaa takaisin valitsemalla sovellus uudelleen.",
     "loopbackMicNotice": "Loopback-tulon huomautus",
     "loopbackMicWarningTitle": "Tämä tulo tallentaa uudelleen sen, mitä tietokone toistaa.",
-    "loopbackMicWarningText1": "Loopback-tulot kuten \"Stereo Mix\" tai \"Monitor of ...\" -laitteet äänittävät järjestelmän omaa äänilähtöä. Istunnossa, joka sisältää Sokujin käännetyn puheen, Sokuji kuulisi ja kääntäisi itseään silmukassa.",
+    "loopbackMicWarningText1": "Loopback-tulot kuten \"Stereo Mix\" tai \"Monitor of ...\" -laitteet äänittävät järjestelmän omaa äänilähtöä. Istunnossa, joka sisältää TNet Live Translatorn käännetyn puheen, TNet Live Translator kuulisi ja kääntäisi itseään silmukassa.",
     "loopbackMicWarningText2": "Laite pysyy valittuna, jos tämä reititys on tarkoituksellinen, mutta tavalliseen käyttöön valitse fyysinen mikrofoni.",
-    "participantNoAudioYet": "Valitusta lähteestä ei ole vielä tullut ääntä. Jos se toistaa eikä mitään käännetä, salli Sokuji kohdassa Järjestelmäasetukset > Tietosuoja ja turvallisuus > Vain järjestelmän äänen tallennus (macOS) ja aloita istunto uudelleen.",
+    "participantNoAudioYet": "Valitusta lähteestä ei ole vielä tullut ääntä. Jos se toistaa eikä mitään käännetä, salli TNet Live Translator kohdassa Järjestelmäasetukset > Tietosuoja ja turvallisuus > Vain järjestelmän äänen tallennus (macOS) ja aloita istunto uudelleen.",
     "audioCaptureUnprovenNotice": "Mitään ei ole vielä kaapattu",
     "audioCaptureUnprovenTitle": "Valitusta lähteestä ei ole vielä tullut ääntä",
     "audioCaptureUnprovenText1": "Jos lähde toistaa eikä mitään käännetä, macOS toimittaa todennäköisesti hiljaisuutta: sovelluksen kaappaaminen vaatii käyttöoikeuden \"Vain järjestelmän äänen tallennus\", ja ilman sitä ei tule virhettä, vain hiljaisuutta.",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "Vahvistussähköpostin lähetys epäonnistui. Yritä uudelleen",
     "alreadyVerified": "Sähköpostisi on jo vahvistettu!",
     "cooldownMessage": "Odota {{seconds}} sekuntia",
-    "checkYourEmail": "Vahvistussähköposti lähetetty. Viimeistele se saapuneet-kansiossasi ja palaa takaisin — Sokuji huomaa sen automaattisesti.",
+    "checkYourEmail": "Vahvistussähköposti lähetetty. Viimeistele se saapuneet-kansiossasi ja palaa takaisin — TNet Live Translator huomaa sen automaattisesti.",
     "emailVerifiedToast": "Sähköposti vahvistettu",
     "sessionExpired": "Istuntosi on vanhentunut. Kirjaudu sisään uudelleen.",
     "forgotPassword": "Unohditko salasanan?",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "Käyttöliittymän kieli",
-    "interfaceLanguageDesc": "Tämä muuttaa Sokuji:n valikoiden ja painikkeiden kieltä. Se EI vaikuta siihen, minkä kielten välillä voit kääntää.",
+    "interfaceLanguageDesc": "Tämä muuttaa TNet Live Translator:n valikoiden ja painikkeiden kieltä. Se EI vaikuta siihen, minkä kielten välillä voit kääntää.",
     "translationLanguages": "Käännöskielet",
     "translationLanguagesDesc": "Valitse, mitä kieltä puhut (Minun kieleni) ja millä kielellä haluat kuulla käännöksen (Toisen kieli). Valitse \"Automaattinen tunnistus\" jos et ole varma, mitä kieltä puhut.",
     "yourLanguage": "Minun kieleni",
     "userAccount": "Käyttäjätili",
     "userAccountTooltip": "Tekniset käyttäjät voivat käyttää omia API-avaimiaan. Käyttäjätili on suunniteltu yksinkertaistettuun asennukseen.",
-    "signInRequired": "Rekisteröidy käyttääksesi Sokujin sisäänrakennettua käännöspalvelua — API-avainta ei tarvita. Voit myös jatkaa oman palveluntarjoajasi ja avaimesi käyttöä.",
+    "signInRequired": "Rekisteröidy käyttääksesi TNet Live Translatorn sisäänrakennettua käännöspalvelua — API-avainta ei tarvita. Voit myös jatkaa oman palveluntarjoajasi ja avaimesi käyttöä.",
     "targetLanguage": "Toisen kieli",
     "microphone": "Mikrofoni",
-    "microphoneDesc": "Valitse mikrofoni puheesi kaappaamiseen. Puhu kielelläsi tähän mikrofoniin, niin Sokuji kääntää kaiken mitä se kuulee reaaliajassa.",
+    "microphoneDesc": "Valitse mikrofoni puheesi kaappaamiseen. Puhu kielelläsi tähän mikrofoniin, niin TNet Live Translator kääntää kaiken mitä se kuulee reaaliajassa.",
     "swapLanguages": "Vaihda kielet",
     "swapNotSpoken": "Puhepalvelu ei lue näitä kieliä toisin päin.",
     "textOnly": "Vain teksti",
@@ -639,8 +639,8 @@
       "description": "Kääntää minkä tahansa kieliparin Gemini-avaimellasi"
     },
     "openai_compatible": {
-      "name": "OpenAI-yhteensopiva palvelu",
-      "description": "OpenRouter, DeepSeek, Ollama ja muut, antamassasi osoitteessa"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "Kaikki yhdestä paikasta · ei avainta"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "Sisällytä",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "Ei valintoja",
-      "headerTitle": "Sokuji-keskustelun vienti",
+      "headerTitle": "TNet Live Translator-keskustelun vienti",
       "headerSessionStarted": "Istunto alkoi",
       "headerExported": "Viety",
       "headerProvider": "Palveluntarjoaja",
@@ -1017,7 +1017,7 @@
     "gpuSoftwareOnly": "GPU-kiihdytys ei ole käytettävissä — suoritetaan suorittimella",
     "gpuUnavailable": "GPU-kiihdytys ei ole käytettävissä",
     "gpuSlowWarning": "Paikalliset mallit toimivat edelleen, mutta litterointi ja kääntäminen ovat huomattavasti hitaampia.",
-    "gpuWaylandRemedy": "Wayland-istunnossa Chromium ei voi käyttää näytönohjainta tähän. Sokujin käynnistäminen valitsimella --ozone-platform=x11 palauttaa kiihdytyksen.",
+    "gpuWaylandRemedy": "Wayland-istunnossa Chromium ei voi käyttää näytönohjainta tähän. TNet Live Translatorn käynnistäminen valitsimella --ozone-platform=x11 palauttaa kiihdytyksen.",
     "othersGroup": "Muut mallit",
     "requiresGpu": "Vaatii GPU:n",
     "licenseConsent": {
@@ -1028,7 +1028,7 @@
       "viewLicense": "Näytä koko lisenssiteksti",
       "nonCommercial": "Tämä lisenssi sallii vain ei-kaupallisen käytön — älä käytä tätä mallia kaupallisissa tuotteissa tai palveluissa.",
       "restrictedTerms": "Tämä ei ole avoimen lähdekoodin lisenssi. Se asettaa ehtoja mallin ja sen tuotosten käytölle — lue koko teksti ennen kuin luotat siihen.",
-      "disclaimer": "Sokuji ei ole sidoksissa mallin tekijöihin eikä sillä ole heihin mitään suhdetta. Tämä integraatio on epävirallinen ja tarjotaan sellaisenaan ilman minkäänlaista takuuta.",
+      "disclaimer": "TNet Live Translator ei ole sidoksissa mallin tekijöihin eikä sillä ole heihin mitään suhdetta. Tämä integraatio on epävirallinen ja tarjotaan sellaisenaan ilman minkäänlaista takuuta.",
       "attribution": "Tekijätiedot: {{attribution}}",
       "cancel": "Peruuta",
       "accept": "Ymmärrän — vain ei-kaupallinen käyttö",
@@ -1174,30 +1174,30 @@
     "linuxMigrateTitle": "Uusi versio v{{version}} saatavilla"
   },
   "audioSystem": {
-    "pactlMissingBody": "pactl (PulseAudion komentorivityökalut) ei löytynyt, joten Sokuji ei voinut määrittää virtuaalista mikrofonia/kaiutinta. Asenna se ja yritä sitten uudelleen:",
+    "pactlMissingBody": "pactl (PulseAudion komentorivityökalut) ei löytynyt, joten TNet Live Translator ei voinut määrittää virtuaalista mikrofonia/kaiutinta. Asenna se ja yritä sitten uudelleen:",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Sokuji ei voinut määrittää virtuaalista mikrofonia/kaiutinta. Varmista, että PulseAudio tai PipeWire on käynnissä.",
+    "unavailableBody": "TNet Live Translator ei voinut määrittää virtuaalista mikrofonia/kaiutinta. Varmista, että PulseAudio tai PipeWire on käynnissä.",
     "retry": "Yritä uudelleen",
     "retrying": "Yritetään uudelleen...",
-    "macDriverNotLoadedBody": "Sokujin virtuaalinen mikrofoni on asennettu, mutta macOS ei ole ladannut sitä, joten kokoussovellukset eivät kuule käännöstäsi. Korjaa se; macOS pyytää ylläpitäjän salasanaa.",
-    "macRepairFailedBody": "Korjaus ei palauttanut virtuaalista mikrofonia. Käynnistä Mac uudelleen tai asenna Sokuji uudelleen .pkg-asennusohjelmalla.",
+    "macDriverNotLoadedBody": "TNet Live Translatorn virtuaalinen mikrofoni on asennettu, mutta macOS ei ole ladannut sitä, joten kokoussovellukset eivät kuule käännöstäsi. Korjaa se; macOS pyytää ylläpitäjän salasanaa.",
+    "macRepairFailedBody": "Korjaus ei palauttanut virtuaalista mikrofonia. Käynnistä Mac uudelleen tai asenna TNet Live Translator uudelleen .pkg-asennusohjelmalla.",
     "repair": "Korjaa",
     "repairing": "Korjataan...",
-    "macRepairPrompt": "Sokuji haluaa korjata virtuaalisen mikrofoninsa.",
-    "macDriverUpdateBody": "Sokujin virtuaalimikrofonista on uusi versio. Sen avulla myös WhatsAppin kaltaiset sovellukset voivat käyttää sitä puheluissa. Sulje kokoussovellukset ja päivitä sitten; macOS kysyy järjestelmänvalvojan salasanaa.",
-    "macDriverUpdateFailedBody": "Virtuaalimikrofonin päivitys ei onnistunut. Yritä uudelleen tai asenna Sokuji uudelleen .pkg-asennusohjelmalla.",
+    "macRepairPrompt": "TNet Live Translator haluaa korjata virtuaalisen mikrofoninsa.",
+    "macDriverUpdateBody": "TNet Live Translatorn virtuaalimikrofonista on uusi versio. Sen avulla myös WhatsAppin kaltaiset sovellukset voivat käyttää sitä puheluissa. Sulje kokoussovellukset ja päivitä sitten; macOS kysyy järjestelmänvalvojan salasanaa.",
+    "macDriverUpdateFailedBody": "Virtuaalimikrofonin päivitys ei onnistunut. Yritä uudelleen tai asenna TNet Live Translator uudelleen .pkg-asennusohjelmalla.",
     "updateDriver": "Päivitä",
     "updatingDriver": "Päivitetään...",
-    "macDriverUpdatePrompt": "Sokuji haluaa päivittää virtuaalimikrofoninsa."
+    "macDriverUpdatePrompt": "TNet Live Translator haluaa päivittää virtuaalimikrofoninsa."
   },
   "vbCable": {
     "title": "Anna toisen osapuolen kuulla käännös",
-    "body": "Kokoussovellukset vastaanottavat puhutun käännöksen virtuaalimikrofonin kautta. Windowsissa se on VB-CABLE, VB-Audion ilmainen ajuri. Kaikki muu Sokujissa toimii ilman sitä.",
+    "body": "Kokoussovellukset vastaanottavat puhutun käännöksen virtuaalimikrofonin kautta. Windowsissa se on VB-CABLE, VB-Audion ilmainen ajuri. Kaikki muu TNet Live Translatorssa toimii ilman sitä.",
     "install": "Asenna VB-CABLE",
     "about": "Tietoja VB-CABLEsta",
     "adminOnce": "Windows pyytää järjestelmänvalvojan oikeuksia kerran.",
     "installingTitle": "Asennetaan VB-CABLEa…",
-    "installingBody": "Hyväksy Windowsin kehote ja napsauta sitten VB-CABLE-ikkunassa \"Install Driver\". Sokuji tunnistaa sen heti, kun se on asennettu.",
+    "installingBody": "Hyväksy Windowsin kehote ja napsauta sitten VB-CABLE-ikkunassa \"Install Driver\". TNet Live Translator tunnistaa sen heti, kun se on asennettu.",
     "installingBusy": "Asennetaan…",
     "failedTitle": "VB-CABLEa ei asennettu",
     "failedBody": "Asennus peruttiin tai se ei valmistunut. Yritä uudelleen tai asenna se itse VB-Audion sivustolta.",
@@ -1210,7 +1210,7 @@
     "storeStep3": "Napsauta \"Install Driver\" ja käynnistä tietokone sitten uudelleen.",
     "openWebsite": "Avaa VB-Audion sivusto",
     "checkAgain": "Tarkista uudelleen",
-    "picksUp": "Sokuji tunnistaa sen automaattisesti, kun se on asennettu.",
+    "picksUp": "TNet Live Translator tunnistaa sen automaattisesti, kun se on asennettu.",
     "notNow": "Ei nyt"
   },
   "subtitle": {
@@ -1307,7 +1307,7 @@
     "previewChargedToBalance": "Esikatselu syntetisoi lyhyen näytteen, ja sen hinta veloitetaan saldostasi.",
     "previewFailed": "Tämän äänen esikatselua ei voitu luoda.",
     "renameFailed": "Tämän äänen nimeä ei voitu muuttaa.",
-    "recordStartFailed": "Tallennusta ei voitu aloittaa. Tarkista, että mikrofoni on liitetty ja että Sokuji saa käyttää sitä.",
+    "recordStartFailed": "Tallennusta ei voitu aloittaa. Tarkista, että mikrofoni on liitetty ja että TNet Live Translator saa käyttää sitä.",
     "previewLanguageUnsupported": "Tällä mallilla ei ole esimerkkilausetta kielellä, jota se puhuu.",
     "previewNeedsBalance": "Lataa saldoasi kuunnellaksesi tämän äänen esikatselun.",
     "previewNeedsSessionStopped": "Lopeta istunto kuunnellaksesi tämän äänen esikatselun.",
@@ -1417,10 +1417,10 @@
     "defaultVoice": "Oletusääni"
   },
   "echoNotice": {
-    "ttsEcho": "Kaiuttimesi syöttävät Sokujin käännetyn puheen takaisin mikrofoniin.",
+    "ttsEcho": "Kaiuttimesi syöttävät TNet Live Translatorn käännetyn puheen takaisin mikrofoniin.",
     "meetingEcho": "Kokouksen ääni kaiuttimista kantautuu mikrofoniin.",
     "farEndEcho": "Osallistujan laite kaiuttaa käännöksesi takaisin kokoukseen.",
-    "selfCapture": "Toisen äänilähde tallentaa Sokujin omaa ääntä.",
+    "selfCapture": "Toisen äänilähde tallentaa TNet Live Translatorn omaa ääntä.",
     "routingLoop": "Valittu äänitulolaite tallentaa suoraan tämän tietokoneen toistoa.",
     "actionHeadphones": "Kuulokkeiden käyttö katkaisee silmukan.",
     "actionAskRemote": "Pyydä osallistujaa käyttämään kuulokkeita.",
@@ -1442,7 +1442,7 @@
     "clearAllKeepsPicks": "Valintasi muistetaan ja palautuvat, kun mallit ladataan uudelleen."
   },
   "setup": {
-    "title": "Määritä Sokuji",
+    "title": "Määritä TNet Live Translator",
     "stepOf": "Vaihe {{current}}/{{total}}",
     "back": "Takaisin",
     "next": "Seuraava",
@@ -1452,7 +1452,7 @@
     "rerun": "Käynnistä asennus uudelleen",
     "steps": {
       "language": {
-        "title": "Millä kielellä Sokujin tulisi puhua sinulle?",
+        "title": "Millä kielellä TNet Live Translatorn tulisi puhua sinulle?",
         "desc": "Tämä on valikoiden ja painikkeiden kieli. Valitset myöhemmin kielet, joiden välillä käännät.",
         "label": "Käyttöliittymän kieli"
       },
@@ -1534,7 +1534,7 @@
       },
       "offline": {
         "title": "Ei avainta",
-        "desc": "Ilmainen. Tunnistus toimii tällä tietokoneella; käännös käyttää Bingiä ja puhe Edgeä, jotka ovat Microsoftin verkkopalveluja.",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "Tunnistusta varten malli on ensin ladattava levylle. Toimii hyvin näytönohjaimella; pelkällä suorittimella selvästi hitaampi.",
         "native": "Native-moottori — nopeampi, käyttää GPU:ta, jos saatavilla.",
         "wasm": "Sovelluksen sisäinen moottori — toimii kaikkialla, hitaampi."
@@ -1562,14 +1562,14 @@
       "createAccount": "Luo tili",
       "signedIn": "Kirjauduttu sisään. Voit jatkaa.",
       "managedDesc": "Rekisteröidy sähköpostiosoitteellasi ja vahvista se saapuneet-kansiostasi; vahvistetut tilit saavat kokeilusaldoa. Sen jälkeen lataat saldoa ja maksat vain käytöstäsi.",
-      "offlineNotice": "Tunnistusmalli ladataan käyttöönoton jälkeen kohdasta Asetukset → Paikalliset mallit ja tallennustila. Käännös käyttää Bingiä ja puhe Edgeä: ei ladattavaa eikä tiliä; käännettävä teksti ja luettava käännös lähetetään Microsoftille.",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "Voit lisätä avaimen myöhemmin kohdassa Asetukset → Tilit ja avaimet. Aloitus pysyy lukittuna, kunnes avain on vahvistettu.",
       "pendingSignIn": "Voit kirjautua sisään myöhemmin tilipainikkeesta. Aloita pysyy lukittuna siihen asti.",
       "ownKeyDesc": "Tämä avain tallennetaan vain tälle laitteelle, ja sovellus ottaa yhteyttä tarjoajaan suoraan täältä — se ei koskaan kulje Kizuna AI:n kautta. Maksat tarjoajalle käytöstäsi.",
       "guide": "Näin hankit tämän avaimen",
       "verifyEmail": "Kirjauduttu sisään. Avaa sähköpostitse lähettämämme linkki vahvistaaksesi osoitteesi — kokeilusaldo tulee voimaan, kun teet niin.",
       "onFile": "Avain on jo tallennettu — jätä tämä tyhjäksi säilyttääksesi sen.",
-      "offlineHardware": "Sokuji toimii hyvin näytönohjaimella, jossa on riittävästi muistia; pelkällä suorittimella se on selvästi hitaampi.",
+      "offlineHardware": "TNet Live Translator toimii hyvin näytönohjaimella, jossa on riittävästi muistia; pelkällä suorittimella se on selvästi hitaampi.",
       "openaiOneKey": "Tämä yksi avain käy OpenAI Realtimelle, Translatelle ja Livelle.",
       "baseUrl": "Osoite",
       "baseUrlPlaceholder": "Osoite, esimerkiksi https://openrouter.ai/api/v1",
@@ -1600,7 +1600,7 @@
     "steps": {
       "welcome": {
         "title": "Olet valmis",
-        "content": "Sokuji on määritetty skenaariosi mukaan. Tässä lyhyt kierros — se kestää alle minuutin."
+        "content": "TNet Live Translator on määritetty skenaariosi mukaan. Tässä lyhyt kierros — se kestää alle minuutin."
       },
       "mode-picker": {
         "title": "Käännöstila",
@@ -1611,7 +1611,7 @@
       },
       "microphone": {
         "title": "Mikrofonisi",
-        "content": "Puheesi tulee tänne. Järjestelmän oletuslaite on jo valittuna. Älä valitse Sokujin virtuaalimikrofonia — se on tarkoitettu kokoussovellukseesi."
+        "content": "Puheesi tulee tänne. Järjestelmän oletuslaite on jo valittuna. Älä valitse TNet Live Translatorn virtuaalimikrofonia — se on tarkoitettu kokoussovellukseesi."
       },
       "monitor": {
         "title": "Kuuntele itseäsi käännettynä",
@@ -1620,15 +1620,15 @@
       "output-routing": {
         "title": "Miten toinen osapuoli kuulee sinut",
         "content": "Käännetty äänesi ohjautuu virtuaalimikrofoniin; valitse se mikrofoniksi kokoussovelluksessasi.",
-        "content_extension": "Valitse Google Meetissä, Zoomissa tai Teamsissa mikrofoniksi \"Sokuji Virtual Microphone\". Sokuji lisää sen automaattisesti tuettuihin kokoussivustoihin.",
-        "content_electronLinux": "Sokuji loi tähän järjestelmään virtuaalimikrofonin Sokuji_Virtual_Mic. Valitse se mikrofoniksi kokoussovelluksessasi, esimerkiksi Teamsissa, Zoomissa tai Google Meetissä.",
-        "content_electronOther": "Sokuji puhuu käännöksesi virtuaalimikrofoniinsa: Windowsissa CABLE Output (VB-Audio Virtual Cable), macOS:ssä SokujiVirtualAudio. Valitse se mikrofoniksi kokoussovelluksessasi, esimerkiksi Teamsissa, Zoomissa tai Google Meetissä."
+        "content_extension": "Valitse Google Meetissä, Zoomissa tai Teamsissa mikrofoniksi \"TNet Live Translator Virtual Microphone\". TNet Live Translator lisää sen automaattisesti tuettuihin kokoussivustoihin.",
+        "content_electronLinux": "TNet Live Translator loi tähän järjestelmään virtuaalimikrofonin TNet Live Translator_Virtual_Mic. Valitse se mikrofoniksi kokoussovelluksessasi, esimerkiksi Teamsissa, Zoomissa tai Google Meetissä.",
+        "content_electronOther": "TNet Live Translator puhuu käännöksesi virtuaalimikrofoniinsa: Windowsissa CABLE Output (VB-Audio Virtual Cable), macOS:ssä TNet Live TranslatorVirtualAudio. Valitse se mikrofoniksi kokoussovelluksessasi, esimerkiksi Teamsissa, Zoomissa tai Google Meetissä."
       },
       "participant-source": {
         "title": "Toisen osapuolen ääni",
-        "content": "Sokuji kuuntelee toista osapuolta täältä.",
+        "content": "TNet Live Translator kuuntelee toista osapuolta täältä.",
         "content_electron": "Valitse käännettävä sovellus tai koko järjestelmän ääni. Heidän alkuperäinen äänensä jatkuu normaalisti.",
-        "content_extension": "Sokuji kääntää nykyisen välilehden äänen. Heidän alkuperäinen äänensä jatkuu normaalisti."
+        "content_extension": "TNet Live Translator kääntää nykyisen välilehden äänen. Heidän alkuperäinen äänensä jatkuu normaalisti."
       },
       "subtitle": {
         "title": "Tekstitystila",
@@ -1692,7 +1692,7 @@
     "lineup_face_to_face_apart": "”Kasvokkain” tarvitsee yhden palvelun, joka sekä litteroi että kääntää. Valitse {{provider}} myös käännökseen tai aseta ”Missä toinen on” arvoon ”Kokouksessa”.",
     "lineup_not_transcribing_alone": "”Käännös” on pois päältä (vain litterointi), eikä {{provider}} voi litteroida yksin. Valitse litterointiin toinen palvelu tai kytke ”Käännös” takaisin päälle.",
     "lineup_face_to_face_transcribing_only": "Pelkkä litterointi ei ole käytettävissä kasvokkain. Kytke ”Käännös” takaisin päälle tai anna toisen osapuolen liittyä kokouksesta.",
-    "session_in_use": "Toinen ikkuna tai laite käyttää tätä tiliä. Lopeta istunto siellä, tai jos Sokuji sulkeutui juuri odottamatta, yritä uudelleen minuutin kuluttua.",
+    "session_in_use": "Toinen ikkuna tai laite käyttää tätä tiliä. Lopeta istunto siellä, tai jos TNet Live Translator sulkeutui juuri odottamatta, yritä uudelleen minuutin kuluttua.",
     "previous_session_ending": "Edellinen istuntosi on vielä päättymässä. Yritä uudelleen minuutin kuluttua.",
     "app_capture_lost_using_system_audio": "Sovelluksen kaappaus pysähtyi, joten nyt käännetään kaikki järjestelmän ääni.",
     "app_capture_monitor_missing": "Sovelluksen kaappaus ei käynnistynyt, joten nyt käännetään kaikki järjestelmän ääni.",
@@ -1717,14 +1717,14 @@
     "turn_detection_unavailable": "Puheenvuorojen tunnistusta ei voitu käynnistää: {{detail}}",
     "local_models_missing": "Lataa tarvittavat mallit Asetuksista aloittaaksesi.",
     "no_microphone": "Määritä tämän tilan laitteet aloittaaksesi.",
-    "silent_no_permission": "Valitusta lähteestä ei ole vielä tullut ääntä. Jos se toistaa eikä mitään käännetä, salli Sokuji kohdassa Järjestelmäasetukset > Tietosuoja ja turvallisuus > Vain järjestelmän äänen tallennus (macOS) ja aloita istunto uudelleen.",
+    "silent_no_permission": "Valitusta lähteestä ei ole vielä tullut ääntä. Jos se toistaa eikä mitään käännetä, salli TNet Live Translator kohdassa Järjestelmäasetukset > Tietosuoja ja turvallisuus > Vain järjestelmän äänen tallennus (macOS) ja aloita istunto uudelleen.",
     "loopback_denied": "Toisen ääni vaatii näytön tallennuksen käyttöoikeuden järjestelmän äänen kaappaamiseen.",
     "mic_lost_using_other": "Mikrofoni ”{{lost}}” irrotettiin, joten sen sijaan käytetään mikrofonia ”{{device}}”.",
     "mic_lost_waiting": "Mikrofoni irrotettiin. Puheesi kääntäminen jatkuu, kun mikrofoni yhdistetään.",
     "mic_now_using": "Nyt käytetään mikrofonia ”{{device}}”.",
     "mic_in_use": "Mikrofoni ”{{device}}” on käytössä ({{apps}}). Sulje {{apps}} ja aloita uudelleen, tai valitse toinen mikrofoni.",
     "mic_unreadable": "Windows ei voinut avata mikrofonia ”{{device}}”. Toinen sovellus saattaa käyttää sitä, tai sen ohjain on lakannut vastaamasta. Sulje sitä käyttävät sovellukset tai liitä se uudelleen ja aloita sitten uudelleen.",
-    "mic_blocked": "Windows ei anna Sokujin käyttää mikrofonia. Salli työpöytäsovellusten mikrofonin käyttö kohdassa Asetukset › Tietosuoja ja suojaus › Mikrofoni ja aloita sitten uudelleen.",
+    "mic_blocked": "Windows ei anna TNet Live Translatorn käyttää mikrofonia. Salli työpöytäsovellusten mikrofonin käyttö kohdassa Asetukset › Tietosuoja ja suojaus › Mikrofoni ja aloita sitten uudelleen.",
     "speaker_tts_missing": "Käännös, jonka toinen osapuoli kuulee, näkyy vain tekstinä: mikään puhemalli ei puhu kieltä {{target}}.",
     "participant_tts_missing": "Käännös, jonka kuulen, näkyy vain tekstinä: mikään puhemalli ei puhu kieltä {{target}}.",
     "participant_tts_over_budget": "Käännös, jonka kuulen, näkyy vain tekstinä: muisti ei riitä lataamaan myös toisen osapuolen puhemallia.",
@@ -1740,8 +1740,8 @@
     "not_org_member_unnamed": "Et kuulu enää organisaatioosi.",
     "org_wallet_frozen": "Organisaation {{organization}} tili on keskeytetty. Ota yhteyttä sen omistajaan tai käytä omaa saldoasi.",
     "org_wallet_frozen_unnamed": "Organisaation tili on keskeytetty. Ota yhteyttä sen omistajaan tai käytä omaa saldoasi.",
-    "org_wallet_frozen_owner": "Organisaation {{organization}} tili on keskeytetty. Ota yhteyttä Sokujin tukeen tai käytä omaa saldoasi.",
-    "org_wallet_frozen_owner_unnamed": "Organisaation tili on keskeytetty. Ota yhteyttä Sokujin tukeen tai käytä omaa saldoasi.",
+    "org_wallet_frozen_owner": "Organisaation {{organization}} tili on keskeytetty. Ota yhteyttä TNet Live Translatorn tukeen tai käytä omaa saldoasi.",
+    "org_wallet_frozen_owner_unnamed": "Organisaation tili on keskeytetty. Ota yhteyttä TNet Live Translatorn tukeen tai käytä omaa saldoasi.",
     "model_missing": "Palvelu ei tarjoa tätä mallia: {{detail}}",
     "quota": "Palvelun tilillä ei ole enää saldoa: {{detail}}",
     "text_model_unset": "Valitse käännökselle malli tai kirjoita sen nimi kohdassa ”Istunto ja ääni”.",
@@ -1751,7 +1751,7 @@
     "saved_to_history_audio": "Tallennettu historiaan: voit toistaa sen, katsoa litteroinnin ja kirjoittaa muistiinpanoja."
   },
   "viewer": {
-    "title": "Sokuji-tekstitys",
+    "title": "TNet Live Translator-tekstitys",
     "connecting": "Yhdistetään…",
     "original": "Alkuperäinen",
     "enter": {
@@ -1809,7 +1809,7 @@
     },
     "shortcuts": "+ − fonttikoko · B molemmat kielet · F koko näyttö · End takaisin uusimpaan",
     "transcript": {
-      "header": "Sokuji-tekstitys, tallennettu {{time}}"
+      "header": "TNet Live Translator-tekstitys, tallennettu {{time}}"
     },
     "present": {
       "title": "Lue tekstitys puhelimella tai tietokoneella",
@@ -1822,7 +1822,7 @@
       "androidChrome": "Eikö Chrome avaa sivua Androidissa? Salli se kohdassa Asetukset → Sovellukset → Chrome → Käyttöoikeudet → Lähellä olevat laitteet.",
       "watching": "Katsojia: {{count}}",
       "fullscreen": "Koko näyttö",
-      "windowTitle": "Sokuji-projektorisivu",
+      "windowTitle": "TNet Live Translator-projektorisivu",
       "ended": "Jakaminen on päättynyt"
     }
   },
@@ -1831,7 +1831,7 @@
     "buttonActive": "Tekstitystä jaetaan · katsojia: {{count}}",
     "intro": "Samassa verkossa olevat voivat lukea tämän tekstityksen ja käännökset puhelimellaan tai tietokoneellaan.",
     "enable": "Jaa tekstitys",
-    "firewallNote": "Windows saattaa kysyä, saako Sokuji käyttää verkkoa. Valitse ”Yksityiset verkot”.",
+    "firewallNote": "Windows saattaa kysyä, saako TNet Live Translator käyttää verkkoa. Valitse ”Yksityiset verkot”.",
     "address": "Osoite",
     "copy": "Kopioi",
     "copied": "Kopioitu",
@@ -1854,7 +1854,7 @@
     "openPresent": "Avaa projektorisivu",
     "stop": "Lopeta jakaminen",
     "stopNote": "Katsojien sivuilla näytetään, että jakaminen on päättynyt.",
-    "warnNoViewers": "Kaksi minuuttia on kulunut, eikä yksikään laite ole yhdistänyt. Tämä verkko saattaa estää laitteita tavoittamasta toisiaan (niin tekevät vieras-Wi‑Fi-verkot ja jotkin yritysverkot), tai palomuuri voi estää Sokujin. Varmista, että kaikki ovat samassa verkossa kuin tämä tietokone, salli Sokuji yksityisissä verkoissa Windowsissa tai käytä puhelimen yhteyspistettä tai omaa reititintä.",
+    "warnNoViewers": "Kaksi minuuttia on kulunut, eikä yksikään laite ole yhdistänyt. Tämä verkko saattaa estää laitteita tavoittamasta toisiaan (niin tekevät vieras-Wi‑Fi-verkot ja jotkin yritysverkot), tai palomuuri voi estää TNet Live Translatorn. Varmista, että kaikki ovat samassa verkossa kuin tämä tietokone, salli TNet Live Translator yksityisissä verkoissa Windowsissa tai käytä puhelimen yhteyspistettä tai omaa reititintä.",
     "warnAddressChanged": "Verkko vaihtui. Osoite on nyt {{address}}: lähetä linkki uudelleen tai avaa projektorisivu uudelleen.",
     "errorPortsBusy": "Jakamista ei voitu aloittaa: portit 7788–7797 ovat kaikki käytössä.",
     "errorListen": "Jakamista ei voitu aloittaa: {{reason}}"
@@ -1882,11 +1882,11 @@
       "none": "Jaettavaa ikkunaa tai näyttöä ei löytynyt.",
       "minimizedHint": "Pienennettyä ikkunaa ei voi jakaa: palauta ikkuna ja paina Päivitä.",
       "deniedTitle": "Näytön tallennuksen käyttöoikeus tarvitaan",
-      "deniedText": "macOS ei anna Sokujin nähdä näyttöä. Näin käy myös silloin, kun Sokuji on päällä Järjestelmäasetuksissa mutta käyttöoikeus on annettu vanhemmalle versiolle.",
+      "deniedText": "macOS ei anna TNet Live Translatorn nähdä näyttöä. Näin käy myös silloin, kun TNet Live Translator on päällä Järjestelmäasetuksissa mutta käyttöoikeus on annettu vanhemmalle versiolle.",
       "openSettings": "Avaa Järjestelmäasetukset",
       "reask": "Kysy macOS:ltä uudelleen",
-      "askedText": "Salli Sokuji, kun macOS kysyy, tai ota se käyttöön Järjestelmäasetuksissa. macOS ottaa käyttöoikeuden käyttöön vasta, kun Sokuji käynnistetään uudelleen.",
-      "restart": "Käynnistä Sokuji uudelleen",
+      "askedText": "Salli TNet Live Translator, kun macOS kysyy, tai ota se käyttöön Järjestelmäasetuksissa. macOS ottaa käyttöoikeuden käyttöön vasta, kun TNet Live Translator käynnistetään uudelleen.",
+      "restart": "Käynnistä TNet Live Translator uudelleen",
       "refresh": "Päivitä",
       "cancel": "Aloita ilman näytön kontekstia",
       "nothingVisible": "Valitsemasi alue ei näytä juuri nyt mitään. Valitse toinen tai aloita ilman näytön kontekstia.",
@@ -2042,8 +2042,8 @@
         "key": "Näppäin",
         "held": "Kun pidät pohjassa",
         "notHeld": "Kun et pidä pohjassa",
-        "talkHeld": "Sokuji kuuntelee; kun päästät irti, se pätkä käännetään ja toinen osapuoli kuulee käännöksen. Kun Läpivienti on päällä, toinen osapuoli kuulee hiljaa myös oman äänesi.",
-        "talkNotHeld": "Sokuji ei kuuntele; mitään, mitä sanot, ei käännetä eikä välitetä toiselle osapuolelle.",
+        "talkHeld": "TNet Live Translator kuuntelee; kun päästät irti, se pätkä käännetään ja toinen osapuoli kuulee käännöksen. Kun Läpivienti on päällä, toinen osapuoli kuulee hiljaa myös oman äänesi.",
+        "talkNotHeld": "TNet Live Translator ei kuuntele; mitään, mitä sanot, ei käännetä eikä välitetä toiselle osapuolelle.",
         "translateHeld": "Se, mitä sanot, käännetään; toinen osapuoli kuulee vain käännöksen, ei omaa ääntäsi.",
         "translateNotHeld": "Oma äänesi menee kääntämättä suoraan toiselle osapuolelle.",
         "change": "Vaihda",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "Löytyi muistiinpanoista",
     "foundInTitle": "Löytyi otsikosta",
     "unavailable": "Historiaa ei voitu avata.",
-    "unavailableNewer": "Tämän historian kirjoitti Sokujin uudempi versio. Avaa se päivittämällä Sokuji.",
+    "unavailableNewer": "Tämän historian kirjoitti TNet Live Translatorn uudempi versio. Avaa se päivittämällä TNet Live Translator.",
     "failed": "Se ei onnistunut. Yritä uudelleen.",
     "me": "Minä",
     "other": "Toinen",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "Kizuna AI -lompakkosi on jäädytetty.",
       "not-member": "Et ole enää sen organisaation jäsen, joka maksaa Kizuna AI:n.",
       "too-large": "Tämä tallenne on liian pitkä, jotta Kizuna AI voisi kirjoittaa siitä muistiinpanot.",
-      "update-required": "Päivitä Sokuji, jotta voit kirjoittaa muistiinpanoja Kizuna AI:lla.",
+      "update-required": "Päivitä TNet Live Translator, jotta voit kirjoittaa muistiinpanoja Kizuna AI:lla.",
       "other": "Muistiinpanopalvelu hylkäsi pyynnön."
     },
     "notesLatestFailed": "Viimeisintä yritystä ei voitu kirjoittaa: {{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "Kokeile näitä ominaisuuksia",
-      "subtitle": "Avaa uudelleen milloin tahansa kohdasta Asetukset → Yleiset · Sokuji {{version}}",
+      "subtitle": "Avaa uudelleen milloin tahansa kohdasta Asetukset → Yleiset · TNet Live Translator {{version}}",
       "liveNotes": "Reaaliaikaiset muistiinpanot. Kokouksen aikana oikea reuna kirjaa keskeiset asiat, päätökset ja tehtävät.",
       "setUpLiveNotes": "Määritä reaaliaikaiset muistiinpanot",
       "import": "Tuo äänite. Muuta jo olemassa oleva äänite tai video tekstiksi ja kirjoita sitten muistiinpanoja.",
       "seeAll": "Näytä kaikki päivitykset",
-      "beta": "Sokuji puhelimessasi (beta). Avoinna: {{platforms}}. Vain Kizuna AI:n isännöidyllä palvelulla."
+      "beta": "TNet Live Translator puhelimessasi (beta). Avoinna: {{platforms}}. Vain Kizuna AI:n isännöidyllä palvelulla."
     },
     "reopen": {
       "name": "Ominaisuuksien esittely",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "Näin liityt mukaan",
-      "title": "Sokuji puhelimessasi (beta)",
+      "title": "TNet Live Translator puhelimessasi (beta)",
       "line": "Skannaa puhelimella avataksesi liittymissivun. Vain Kizuna AI:n isännöidyllä palvelulla; kirjaudu sisään samalla tilillä.",
       "qr": "Liittymissivun QR-koodi",
       "iosSteps": "1. Asenna TestFlight App Storesta. 2. Avaa kutsulinkki ja noudata ohjeita.",
@@ -2582,7 +2582,7 @@
       "copy": "Kopioi linkki",
       "copied": "Kopioitu"
     },
-    "betaHint": "Sokuji-sovellus ({{platforms}}) on avoinna testaukseen (vain Kizuna AI:n isännöidyllä palvelulla).",
+    "betaHint": "TNet Live Translator-sovellus ({{platforms}}) on avoinna testaukseen (vain Kizuna AI:n isännöidyllä palvelulla).",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

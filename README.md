@@ -1,241 +1,81 @@
-<p align="center">
-  <img width="200" src="https://github.com/kizuna-ai-lab/sokuji/raw/main/src/assets/logo.png" alt="Sokuji Logo">
-</p>
+# TNet Live Translator
 
-<h3 align="center">Real-time two-way speech translation for bilingual meetings — cloud or fully offline on your device</h3>
+**Talk in your language. They hear theirs. ALO helps along the way.**
 
-<p align="center">
-  <a href="LICENSE" target="_blank">
-    <img alt="AGPL-3.0 License" src="https://img.shields.io/badge/license-AGPL--3.0-blue.svg?style=flat-square" />
-  </a>
-  <a href="https://github.com/kizuna-ai-lab/sokuji/actions/workflows/build.yml" target="_blank">
-    <img alt="Build and Release" src="https://github.com/kizuna-ai-lab/sokuji/actions/workflows/build.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/kizuna-ai-lab/sokuji/releases" target="_blank">
-    <img alt="Latest Release" src="https://img.shields.io/github/v/release/kizuna-ai-lab/sokuji?color=green&label=release&style=flat-square" />
-  </a>
-  <img alt="Platforms" src="https://img.shields.io/badge/Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Chrome%20%7C%20Edge-grey?style=flat-square" />
-  <a href="https://deepwiki.com/kizuna-ai-lab/sokuji" target="_blank">
-    <img alt="Ask DeepWiki" src="https://img.shields.io/badge/Ask-DeepWiki-blue?style=flat-square" />
-  </a>
-</p>
+A free live translator for your calls and meetings. It listens, writes what is said and translates it as you speak, right on your computer. ALO, the Transformaiton robot, sits beside it to explain a phrase, suggest a reply or sum up the call, using the Claude or ChatGPT plan you already pay for. No API keys, no account. From [Transformaiton.net](https://www.transformaiton.net/tools/tnet-live-translator).
 
-<p align="center">
-  English | <a href="docs/README.ja.md">日本語</a> | <a href="docs/README.zh.md">中文</a> | <a href="docs/README.vi.md">Tiếng Việt</a>
-</p>
-
----
-
-## Why Sokuji?
-
-Built by [Kizuna AI Lab](https://github.com/kizuna-ai-lab) — we use AI to break language and accessibility barriers, creating genuine human connections. "Kizuna" (絆) means "bond" in Japanese, and Sokuji (即時) is our flagship tool to make real-time communication possible across any language.
-
-Sokuji is a cross-platform live speech translation app for desktop and browser. It supports **Local Inference** — on-device ASR, translation, and TTS powered by WASM and WebGPU, with no API key required, no expensive GPU needed, fully offline, and completely private. It also integrates with cloud providers including OpenAI, Google Gemini, Palabra.ai, Kizuna AI, Doubao AST 2.0, Soniox, and OpenAI-compatible APIs.
-
----
-
-## How It Works
-
-```mermaid
-graph LR
-    A["🗣️ You speak<br/>(any language)"] --> B["🎙️ Sokuji"]
-    B --> C{"Choose one"}
-    C -->|"☁️ Cloud"| D["OpenAI · Gemini<br/>Palabra · Doubao..."]
-    C -->|"🖥️ Local"| E["On-device AI<br/>ASR → Translate → TTS<br/>(fully offline, no GPU)"]
-    D --> F["🔊 Translated voice"]
-    E --> F
-    F --> G["💻 Zoom · Teams · Meet<br/>Discord · Any app"]
-
-    style A fill:#4a9eff,stroke:#357abd,color:#fff
-    style B fill:#10a37f,stroke:#0d8a6a,color:#fff
-    style C fill:#ff9f43,stroke:#e88a2e,color:#fff
-    style D fill:#6c5ce7,stroke:#5a4bd1,color:#fff
-    style E fill:#00b894,stroke:#009d7e,color:#fff
-    style F fill:#fd79a8,stroke:#e56b96,color:#fff
-    style G fill:#636e72,stroke:#525c60,color:#fff
-```
-
-| | |
-|---|---|
-| **Providers** | 8 — OpenAI, Gemini, Palabra.ai, Kizuna AI, Doubao AST 2.0, Soniox, OpenAI Compatible, Local Inference |
-| **Local Models** | 44 ASR models, 75 translation models, 137 TTS models |
-| **Languages** | 99+ (speech recognition) · 55+ (translation) · 53 (text-to-speech) |
-| **Platforms** | Linux · Windows · macOS · Chrome · Edge |
-| **Privacy** | Local Inference = 100% on-device, no API key, no internet |
-
----
-
-## Demo
-
-https://github.com/user-attachments/assets/f48e2bee-4cad-4b40-b551-8ba59fb5652a
-
----
+![TNet Live Translator with ALO](docs/screenshot.png)
 
 ## Install
 
-Sokuji is available as a **Desktop App** and a **Browser Extension** — same features, different reach.
+Paste this into Claude Code, Codex, Cursor, Gemini CLI or another AI coding assistant on your computer:
 
-| | Desktop App | Browser Extension |
-|---|---|---|
-| **Features** | All features identical | All features identical |
-| **Use with** | Any app with mic input — Zoom, Teams, Discord, Slack, games, OBS, and more | Web-based meeting platforms — Google Meet, Teams, Zoom, Yandex Telemost, Discord, Slack, Gather.town, Whereby, Jitsi Meet |
-| **Install** | Download & install | Zero install — add from store |
-| **Platforms** | Windows · macOS · Linux | Chrome · Edge · Brave (coming soon) |
-
-### Desktop App
-
-Download from the [Releases page](https://github.com/kizuna-ai-lab/sokuji/releases):
-
-| Platform | Package |
-|----------|---------|
-| Windows | `Sokuji-x.y.z.Setup.exe` |
-| macOS (Apple Silicon) | `Sokuji-x.y.z-arm64.pkg` |
-| macOS (Intel) | `Sokuji-x.y.z-x64.pkg` |
-| Linux (Debian/Ubuntu x64) | `sokuji_x.y.z_amd64.deb` |
-| Linux (Debian/Ubuntu ARM64) | `sokuji_x.y.z_arm64.deb` |
-
-### Browser Extension
-
-<p>
-  <a href="https://chromewebstore.google.com/detail/ppmihnhelgfpjomhjhpecobloelicnak?utm_source=item-share-cb" target="_blank">
-    <img alt="Available on Chrome Web Store" src="https://github.com/kizuna-ai-lab/sokuji/raw/main/assets/chrome-web-store-badge.png" style="height: 60px;" />
-  </a>
-  <a href="https://microsoftedge.microsoft.com/addons/detail/sokuji-aipowered-live-/dcmmcdkeibkalgdjlahlembodjhijhkm" target="_blank">
-    <img alt="Available on Microsoft Edge Add-ons" src="https://github.com/kizuna-ai-lab/sokuji/raw/main/assets/edge-addons-badge.png" style="height: 60px;" />
-  </a>
-</p>
-
-<details>
-<summary>Install extension in Developer Mode</summary>
-
-1. Download `sokuji-extension.zip` from the [Releases page](https://github.com/kizuna-ai-lab/sokuji/releases)
-2. Extract the zip file
-3. Go to `chrome://extensions/` and enable "Developer mode"
-4. Click "Load unpacked" and select the extracted folder
-
-</details>
-
-### Build from Source
-
-```bash
-git clone https://github.com/kizuna-ai-lab/sokuji.git
-cd sokuji && npm install
-npm run electron:dev        # Development
-npm run electron:build      # Production
+```
+Setup github.com/transformaiton-ai/tnet-live-translator
 ```
 
----
+Your assistant follows [AGENTS.md](AGENTS.md): it downloads the newest release, installs it and opens it.
 
-## Two-Way Translation for Bilingual Meetings
+Or install it yourself:
 
-Two people, two languages, one conversation. Sokuji auto-detects which
-language is being spoken and translates it into the other — in both
-directions, in real time. Set Language A and Language B, capture system
-audio and microphone together, and everyone follows along.
+- **Windows** (PowerShell):
 
-- **Auto language detection** — no manual switching mid-conversation
-- **Both directions at once** — mic + system audio in a single session
-- **Live subtitles** — share your screen so the other side reads along too
-- Works in Zoom, Google Meet, Teams, Discord, or any app (desktop),
-  and directly inside web meeting platforms (browser extension)
+  ```
+  irm https://raw.githubusercontent.com/transformaiton-ai/tnet-live-translator/main/install.ps1 | iex
+  ```
 
-> Powered by Soniox two-way mode — 60+ languages, 3,600+ language pairs.
+- **macOS / Linux** (Terminal):
 
----
+  ```
+  curl -fsSL https://raw.githubusercontent.com/transformaiton-ai/tnet-live-translator/main/install.sh | bash
+  ```
 
-## Features
+Or download the installer for your system from [Releases](https://github.com/transformaiton-ai/tnet-live-translator/releases/latest).
 
-### Local Inference (Edge AI)
+The app is new and not code-signed yet. On Windows click **More info**, then **Run anyway**. On macOS, if it is blocked, open **System Settings > Privacy & Security** and click **Open Anyway**.
 
-Run everything on your device — no API keys, no internet once models are downloaded, no expensive GPU, complete privacy. Powered by WASM and WebGPU, Sokuji runs efficiently on any modern browser using your existing CPU and integrated graphics.
+## What it does
 
-- **44 ASR models** (23 offline + 10 streaming + 11 WebGPU including Whisper, Cohere Transcribe, Voxtral, Granite Speech) covering 99+ languages
-- **75 translation models** — 69 Opus-MT language pairs + 6 multilingual LLMs (Qwen 2.5 / 3 / 3.5, Hunyuan-MT 1.5, TranslateGemma) with WebGPU
-- **137 TTS models** across 53 languages (Piper, Piper-Plus, Coqui, Mimic3, Matcha, MMS, VITS, Supertonic engines)
-- One-click model download with IndexedDB caching
+- **Live captions and translation:** pick the language you speak and the one you want. Words show up as people talk, with the translation underneath.
+- **Private by design:** speech recognition and translation run on your own computer. Your voice is not sent to any cloud service.
+- **Speak into Zoom, Meet or Teams:** the app can read the translation aloud into a virtual microphone, so the other side hears your words in their language. Choose **TNet Live Translator** (macOS, Linux) or **CABLE Output** (Windows, after the free VB-CABLE install the app offers) as the microphone in your meeting app.
+- **Hear the other side:** it can also listen to the meeting's sound and translate what others say for you.
+- **Floating subtitles:** a small always-on-top bar shows the translation over any app.
+- **History and recaps:** every session is saved on your computer. Ask ALO for a recap with decisions and to-dos.
+- **30 interface languages.**
 
-### Cloud Providers
+## ALO, your helper
 
-| Provider | Key Feature |
-|----------|-------------|
-| **OpenAI** | `gpt-realtime-mini` / `gpt-realtime-1.5` · 10 voices · configurable turn detection (Normal / Semantic / Disabled) · noise reduction · 60+ languages |
-| **Google Gemini** | Dynamic model selection (audio/live models) · 30 voices · built-in turn detection · 34 language variants |
-| **Palabra.ai** | WebRTC low-latency · voice cloning · auto sentence segmentation · partial transcription translation · 60+ source / 40+ target languages |
-| **Kizuna AI** | Sign in and go — API key managed by backend · same OpenAI models with optimized defaults |
-| **Doubao AST 2.0** | Speech-to-speech with speaker voice cloning · bidirectional Chinese↔English · Ogg Opus audio output |
-| **Soniox** | Real-time speech-to-speech · **one-way & two-way translation (auto-detects speaker language)** · 60+ languages / 3,600+ pairs · 200 voices (filter by gender, age, accent, use case, style) · voice cloning · bring-your-own-key |
-| **OpenAI Compatible** | Bring your own endpoint — any OpenAI Realtime API-compatible service (Electron only) |
-| **Local Inference** | Fully offline · ASR → Translation → TTS on-device · no API key · no GPU required |
+ALO lives on the right side of the window (the robot button in the title bar shows or hides it).
 
-### Audio
+- **Explain that:** what did they just mean?
+- **Help me reply:** a short answer you can say next.
+- **Check translations:** ALO reads the last lines and fixes anything that sounds wrong.
+- **Sum up the call:** the key points, decisions and next steps.
 
-- **Translate your voice** — speak in your language, others hear the translation as if you spoke it natively
-- **Translate others' voice** — capture meeting audio (extension) or any system audio (desktop) and get real-time translated subtitles
-- **Virtual Microphone** — route translated audio to Zoom, Meet, Teams, or any app
-- **Real-time Passthrough** — monitor your own voice while recording
-- **AI Noise Suppression** — removes background noise, keyboard sounds, and other distractions
-- **Echo Cancellation** — built-in with modern Web Audio API
+ALO thinks with your own **Claude** plan (through the free [Claude Code](https://docs.anthropic.com/en/docs/claude-code) app) or your **ChatGPT** plan (through OpenAI's free [Codex](https://github.com/openai/codex) app). Install one, sign in once, and ALO finds it. Pick which in ALO's **Brain** menu. If neither is set up, the translator still works; ALO just shows you how to connect.
 
-### Interface
+ALO also has a personality: leave him alone and he falls asleep, poke him and he dances, does a flip or worse. Turn on **Quiet mode** for serious calls. He never plays while you are live.
 
-- **30 languages** — fully localized UI
-- **Simple Mode** — streamlined setup for non-technical users
-- **Advanced Mode** — waveform display and detailed controls
+## Requirements
 
----
+- Windows 10 or 11 (64-bit), a recent macOS (Apple Silicon or Intel), or a recent 64-bit Linux (Ubuntu 22.04 or newer works best).
+- 8 GB of memory or more, and about 2 GB of free disk space for the speech and translation models (downloaded on first use).
+- A microphone. For ALO: Claude Code or Codex signed in to your plan.
 
-## Privacy
+## Remove
 
-**Your audio stays on your device — if you choose Local Inference, your audio and text never leave.**
+- Windows: `install.ps1 -Uninstall`, or Settings > Apps.
+- macOS / Linux: `bash install.sh --uninstall`.
 
-- Cloud mode connects **directly** to provider APIs — no intermediary servers
-- API keys stored **locally only**, never transmitted to us
-- Local Inference processes audio and text **on-device**; anonymous usage analytics are still sent to PostHog
-- Anonymous usage analytics via PostHog
+## Credits and license
+
+TNet Live Translator is built on **[Sokuji](https://github.com/kizuna-ai-lab/sokuji)** by **Kizuna AI Lab**, a great open-source live translator. Thank you for sharing it. What we changed is listed in [TRANSFORMAITON-CHANGES.md](TRANSFORMAITON-CHANGES.md).
+
+Like Sokuji, this app is free software under the **GNU Affero General Public License v3.0** ([LICENSE](LICENSE)). You can use, study, share and change it; if you share a changed version, share its source too. Other open-source parts are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The ALO character, the Transformaiton name and logo belong to Transformaiton and are not covered by the license.
+
+Sokuji's original README is kept in [docs/upstream/SOKUJI-README.md](docs/upstream/SOKUJI-README.md).
 
 ---
 
-## Tech Stack
-
-- **Desktop**: [Electron](https://www.electronjs.org) (Windows, macOS, Linux)
-- **Extension**: Chrome/Edge Manifest V3
-- **UI**: [React](https://react.dev) + TypeScript + [Zustand](https://zustand-demo.pmnd.rs/)
-- **Local AI**: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (WASM) · [Transformers.js](https://github.com/huggingface/transformers.js) · WebGPU
-- **Audio**: Web Audio API · AudioWorklet · WebRTC
-- **i18n**: [i18next](https://www.i18next.com/) (30 languages)
-
----
-
-## Contributing
-
-We welcome contributions! Please read our [Contributing Guidelines](.github/CONTRIBUTING.md) before getting started.
-
----
-
-## License
-
-[AGPL-3.0](LICENSE)
-
-## Sponsors
-
-<table>
-  <tr>
-    <td><a href="https://signpath.org/"><img src="https://avatars.githubusercontent.com/u/34448643?s=64" alt="SignPath" width="48" height="48" /></a></td>
-    <td>Free code signing on Windows provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</td>
-  </tr>
-</table>
-
-## Support
-
-- [Issues](https://github.com/kizuna-ai-lab/sokuji/issues) — Bug reports
-- [Discussions](https://github.com/kizuna-ai-lab/sokuji/discussions) — Questions & ideas
-
-## Acknowledgments
-
-- **Cloud APIs**: [OpenAI](https://openai.com), [Google Gemini](https://ai.google.dev), [Volcengine](https://www.volcengine.com)
-- **ASR**: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), [OpenAI Whisper](https://github.com/openai/whisper), [SenseVoice](https://github.com/FunAudioLLM/SenseVoice), [Moonshine](https://github.com/usefulsensors/moonshine), [Cohere Transcribe](https://cohere.com), [Voxtral Mini 4B](https://github.com/mistralai)
-- **TTS**: [Piper](https://github.com/rhasspy/piper), [Piper-Plus](https://github.com/ayutaz/piper-plus), [Matcha-TTS](https://github.com/shivammehta25/Matcha-TTS), [Coqui TTS](https://github.com/coqui-ai/TTS), [Mimic 3](https://github.com/MycroftAI/mimic3)
-- **Translation**: [Opus-MT](https://github.com/Helsinki-NLP/Opus-MT), [Qwen](https://github.com/QwenLM/Qwen), [TranslateGemma](https://github.com/google-research/translate-gemma)
-- **Infra**: [Transformers.js](https://github.com/huggingface/transformers.js), [ONNX Runtime](https://github.com/microsoft/onnxruntime), [Electron](https://www.electronjs.org), [React](https://react.dev)
-
-For detailed model licenses, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Made with care by [Transformaiton.net](https://www.transformaiton.net). [Book a free intro call](https://www.transformaiton.net) to see what AI can do for your business.

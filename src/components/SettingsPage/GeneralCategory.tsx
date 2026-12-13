@@ -5,6 +5,7 @@
 // wizard, the guide, and on the desktop the feature introductions) — each with its name and a line about it on the
 // left and a real control on the right; the support address and the discussion board last, as two quiet links. What
 // each control does is today's help section's, through the same helpers.
+import { isAnalyticsEnabled } from '../../config/analytics';
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { isElectron, isExtension } from '../../utils/environment';
@@ -84,9 +85,12 @@ export function GeneralCategory({ locked }: CategoryBodyProps) {
         <Row name={logsName} line={t('settings.diagnosticLogsTooltip', 'Record what the app does, so you can attach it to a bug report. Off by default. While on, a “Logs” button appears in the title bar, and the setting stays on after a restart.')}>
           <ToggleSwitch checked={logs} onChange={() => void setLogs(!logs)} label="" ariaLabel={logsName} />
         </Row>
-        <Row name={shareName} line={t('settings.shareUsageDataLine', 'Help us improve Sokuji: records which pages and features you use, never messages or other content.')}>
-          <ToggleSwitch checked={shareUsage} onChange={() => void setShareUsage(!shareUsage)} label="" ariaLabel={shareName} />
-        </Row>
+        {/* Transformaiton: TNet Live Translator sends no usage data at all, so there is nothing to switch. */}
+        {isAnalyticsEnabled() && (
+          <Row name={shareName} line={t('settings.shareUsageDataLine', 'Help us improve Sokuji: records which pages and features you use, never messages or other content.')}>
+            <ToggleSwitch checked={shareUsage} onChange={() => void setShareUsage(!shareUsage)} label="" ariaLabel={shareName} />
+          </Row>
+        )}
         {isElectron() ? (
           <Row name={t('settingsPage.general.update', 'Updates')} line={t('settingsPage.general.updateLine', 'You have {{version}}.', { version })}>
             <button type="button" className="model-row__btn" disabled={update.status === 'checking'} onClick={update.check}>
@@ -124,8 +128,8 @@ export function GeneralCategory({ locked }: CategoryBodyProps) {
 
       <p className="general-links">
         <span>{t('settingsPage.general.needHelp', 'Need help:')}</span>
-        <button type="button" className="models-page__link" onClick={() => openExternalUrl('mailto:support@kizuna.ai')}>support@kizuna.ai</button>
-        <button type="button" className="models-page__link" onClick={() => openExternalUrl('https://github.com/kizuna-ai-lab/sokuji/discussions')}>
+        <button type="button" className="models-page__link" onClick={() => openExternalUrl('https://www.transformaiton.net/tools/tnet-live-translator')}>transformaiton.net</button>
+        <button type="button" className="models-page__link" onClick={() => openExternalUrl('https://github.com/transformaiton-ai/tnet-live-translator/issues')}>
           {t('settings.helpDiscussions', 'Discussions')}
         </button>
       </p>

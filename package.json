@@ -1,19 +1,19 @@
 {
-  "name": "sokuji",
-  "productName": "Sokuji",
-  "version": "0.55.0",
+  "name": "tnet-live-translator",
+  "productName": "TNet Live Translator",
+  "version": "1.0.0",
   "nativeVersion": "1.8.0",
   "private": true,
   "main": "dist-electron/main.js",
   "homepage": "./",
-  "description": "AI-powered live speech translation application",
+  "description": "TNet Live Translator: free live speech translation with ALO, from Transformaiton.net. Based on Sokuji by Kizuna AI Lab.",
   "author": {
-    "name": "Kizuna AI Lab",
-    "email": "contact@kizuna.ai"
+    "name": "Transformaiton",
+    "url": "https://www.transformaiton.net"
   },
   "build": {
-    "appId": "ai.kizunaai.sokuji",
-    "productName": "Sokuji",
+    "appId": "net.transformaiton.livetranslator",
+    "productName": "TNet Live Translator",
     "asar": true,
     "electronLanguages": [
       "en",
@@ -62,7 +62,7 @@
       ],
       "category": "AudioVideo",
       "icon": "assets/icon.png",
-      "executableName": "sokuji"
+      "executableName": "tnet-live-translator"
     },
     "mac": {
       "target": [
@@ -83,24 +83,24 @@
       ],
       "category": "public.app-category.utilities",
       "icon": "assets/icon.icns",
-      "identity": "jiang zhuo (48ST7Q3ACJ)",
       "hardenedRuntime": true,
       "entitlements": "electron/entitlements.mac.plist",
       "entitlementsInherit": "electron/entitlements.mac.plist",
       "extendInfo": {
-        "NSDownloadsFolderUsageDescription": "Sokuji saves conversation transcripts to your Downloads folder when auto-save is on."
+        "NSDownloadsFolderUsageDescription": "TNet Live Translator saves conversation transcripts to your Downloads folder when auto-save is on."
       },
-      "notarize": true
+      "notarize": false,
+      "identity": null
     },
     "pkg": {
       "scripts": "../pkg-scripts",
       "installLocation": "/Applications",
       "isRelocatable": false,
       "isVersionChecked": false,
-      "artifactName": "${productName}-${version}-${arch}.${ext}"
+      "artifactName": "TNet-Live-Translator-${version}-${arch}.${ext}"
     },
     "appImage": {
-      "artifactName": "${productName}-${version}-${arch}.${ext}"
+      "artifactName": "TNet-Live-Translator-${version}-${arch}.${ext}"
     },
     "deb": {
       "artifactName": "${name}_${version}_${arch}.${ext}",
@@ -115,8 +115,8 @@
     },
     "publish": {
       "provider": "github",
-      "owner": "kizuna-ai-lab",
-      "repo": "sokuji"
+      "owner": "transformaiton-ai",
+      "repo": "tnet-live-translator"
     },
     "afterPack": "./scripts/electron-builder-fuses.js"
   },
@@ -251,5 +251,6 @@
   },
   "config": {
     "forge": "./forge.config.js"
-  }
+  },
+  "license": "AGPL-3.0-only"
 }

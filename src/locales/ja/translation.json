@@ -61,12 +61,12 @@
     },
     "echoCancellation": "エコーキャンセル",
     "echoCancellationTooltip": {
-      "app": "Sokuji のみ — マイクが拾った Sokuji の翻訳音声を除去します。マイクが BlackHole などの仮想オーディオデバイスの場合はこちらを選んでください。",
+      "app": "TNet Live Translator のみ — マイクが拾った TNet Live Translator の翻訳音声を除去します。マイクが BlackHole などの仮想オーディオデバイスの場合はこちらを選んでください。",
       "browser": "ブラウザのみ — マイクが拾ったこのブラウザの音（会議のタブを含む）を除去します。マイクが他のアプリの音を運ぶ BlackHole などの仮想オーディオデバイスの場合はこちらを選んでください。",
       "all": "すべての音 — 会議アプリなど、他のアプリがスピーカーから再生する音も除去します。マイクとして使う仮想オーディオデバイスはまさにその音を運ぶため、無音になります。"
     },
     "echoCancellationMode": {
-      "app": "Sokuji のみ",
+      "app": "TNet Live Translator のみ",
       "browser": "ブラウザのみ",
       "all": "すべての音"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "診断ログ",
     "diagnosticLogsTooltip": "アプリの動作を記録し、不具合報告に添付できるようにします。既定ではオフです。オンにするとタイトルバーに「ログ」ボタンが表示され、再起動後もオンのままです。",
     "shareUsageData": "利用データを共有",
-    "shareUsageDataLine": "Sokujiの改善にご協力ください。どのページや機能を使ったかを記録します。メッセージなどの内容は記録しません。",
+    "shareUsageDataLine": "TNet Live Translatorの改善にご協力ください。どのページや機能を使ったかを記録します。メッセージなどの内容は記録しません。",
     "appearance": "外観",
     "appearanceTooltip": "アプリの配色。「システム」は OS のライト／ダーク設定に合わせます。",
     "appearanceMode": {
@@ -368,9 +368,9 @@
     "virtualMicrophone": "仮想マイク",
     "virtualMicrophoneNotice": "仮想マイクについて",
     "iUnderstand": "理解しました",
-    "virtualMicWarningTitle": "これはSokujiによって作成された仮想マイクです。",
+    "virtualMicWarningTitle": "これはTNet Live Translatorによって作成された仮想マイクです。",
     "virtualMicWarningText1": "このデバイスをここで選択しないでください。代わりに、ビデオ会議アプリケーション（Google Meet、Zoom、Microsoft Teamsなど）でこの仮想マイクを使用して、リアルタイム音声翻訳出力を受信してください。",
-    "virtualMicWarningText2": "Sokujiが正常に動作するには、リストから実際の物理マイクを選択してください。",
+    "virtualMicWarningText2": "TNet Live Translatorが正常に動作するには、リストから実際の物理マイクを選択してください。",
     "realVoicePassthrough": "原音パススルー",
     "passthroughManagedByPushToTranslate": "プッシュトゥトランスレートでは原音声の直通が自動で管理されます。キーを押していない間は100%の音量で直通し、押している間は録音・翻訳が行われ直通しません。",
     "speechTitle": "音声",
@@ -413,7 +413,7 @@
     "screenRecordingDeniedNotice": "権限が必要です",
     "screenRecordingDeniedTitle": "画面録画の権限が拒否されました",
     "screenRecordingDeniedText1": "相手の音声にはシステムオーディオをキャプチャするために画面録画の権限が必要です。",
-    "screenRecordingDeniedText2": "システム環境設定 > プライバシーとセキュリティ > 画面録画 で Sokuji を有効にしてください。",
+    "screenRecordingDeniedText2": "システム環境設定 > プライバシーとセキュリティ > 画面録画 で TNet Live Translator を有効にしてください。",
     "screenRecordingDeniedText3": "権限を有効にした後、アプリを再起動してください。",
     "turnOnMicrophone": "マイクをオンにする",
     "turnOffMicrophone": "マイクをオフにする",
@@ -430,9 +430,9 @@
     "participantFellBackToSystemAudio": "選択したアプリケーションのキャプチャが停止したため、代わりにシステム音声全体が翻訳されています。範囲を絞り直すには、アプリケーションをもう一度選択してください。",
     "loopbackMicNotice": "ループバック入力の注意",
     "loopbackMicWarningTitle": "この入力はこのコンピューターの再生音を再取り込みします。",
-    "loopbackMicWarningText1": "「ステレオミキサー」や「Monitor of ...」のようなループバック入力は、システム自身の音声出力を録音します。Sokuji の翻訳音声を含むセッションでは、Sokuji が自分自身を聞き取り、ループ状に翻訳してしまいます。",
+    "loopbackMicWarningText1": "「ステレオミキサー」や「Monitor of ...」のようなループバック入力は、システム自身の音声出力を録音します。TNet Live Translator の翻訳音声を含むセッションでは、TNet Live Translator が自分自身を聞き取り、ループ状に翻訳してしまいます。",
     "loopbackMicWarningText2": "意図的なルーティングの場合に備えてデバイスは選択されたままにしますが、通常の利用では物理マイクを選んでください。",
-    "participantNoAudioYet": "選択したソースからまだ音声が届いていません。再生中なのに翻訳されない場合は、システム設定 > プライバシーとセキュリティ > システムオーディオ録音のみ で Sokuji を許可し（macOS）、セッションをもう一度開始してください。",
+    "participantNoAudioYet": "選択したソースからまだ音声が届いていません。再生中なのに翻訳されない場合は、システム設定 > プライバシーとセキュリティ > システムオーディオ録音のみ で TNet Live Translator を許可し（macOS）、セッションをもう一度開始してください。",
     "audioCaptureUnprovenNotice": "まだ音声を取得できていません",
     "audioCaptureUnprovenTitle": "選択したソースからまだ音声が届いていません",
     "audioCaptureUnprovenText1": "ソースが再生中なのに翻訳されない場合、macOS が無音を返している可能性があります。アプリの音声を取得するには「システムオーディオ録音のみ」の権限が必要で、権限がないとエラーは出ず、無音になるだけです。",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "認証メールの送信に失敗しました。もう一度お試しください",
     "alreadyVerified": "メールは既に認証されています！",
     "cooldownMessage": "{{seconds}}秒お待ちください",
-    "checkYourEmail": "認証メールを送信しました。受信トレイで認証を完了して戻ってきてください — Sokujiが自動的に検知します。",
+    "checkYourEmail": "認証メールを送信しました。受信トレイで認証を完了して戻ってきてください — TNet Live Translatorが自動的に検知します。",
     "emailVerifiedToast": "メール認証済み",
     "sessionExpired": "セッションの有効期限が切れました。もう一度サインインしてください。",
     "forgotPassword": "パスワードをお忘れですか？",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "インターフェース言語",
-    "interfaceLanguageDesc": "これはSokujiのメニューとボタンの言語を変更します。翻訳可能な言語には影響しません。",
+    "interfaceLanguageDesc": "これはTNet Live Translatorのメニューとボタンの言語を変更します。翻訳可能な言語には影響しません。",
     "translationLanguages": "翻訳言語",
     "translationLanguagesDesc": "話す言語（自分の言語）と翻訳を聞きたい言語（相手の言語）を選択します。自分がどの言語を話すか不明な場合は「自動検出」を選択してください。",
     "yourLanguage": "自分の言語",
     "userAccount": "ユーザーアカウント",
     "userAccountTooltip": "技術的な知識と独自のAPIキーをお持ちのユーザーは、ログインの有無に関わらず独自のAPIキーを使用できます。ユーザーアカウントは、複雑な設定なしで簡単にセットアップしたい新規ユーザー向けに設計されています。",
-    "signInRequired": "サインアップすると、APIキーなしでSokuji内蔵の翻訳サービスを利用できます。これまで通り、自分のプロバイダーとAPIキーを使い続けることもできます。",
+    "signInRequired": "サインアップすると、APIキーなしでTNet Live Translator内蔵の翻訳サービスを利用できます。これまで通り、自分のプロバイダーとAPIキーを使い続けることもできます。",
     "targetLanguage": "相手の言語",
     "microphone": "マイクロフォン",
-    "microphoneDesc": "音声を取り込むマイクを選択してください。このマイクに向かってあなたの言語で話すと、Sokujiがリアルタイムで聞こえるすべてを翻訳します。",
+    "microphoneDesc": "音声を取り込むマイクを選択してください。このマイクに向かってあなたの言語で話すと、TNet Live Translatorがリアルタイムで聞こえるすべてを翻訳します。",
     "swapLanguages": "言語を入れ替え",
     "swapNotSpoken": "この音声サービスは、これらの言語を逆向きには読み上げられません。",
     "textOnly": "テキストのみ",
@@ -639,8 +639,8 @@
       "description": "Gemini のキーで、どの言語の組み合わせも翻訳"
     },
     "openai_compatible": {
-      "name": "OpenAI 互換サービス",
-      "description": "OpenRouter、DeepSeek、Ollama など。入力したアドレスで接続"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "ワンストップ · キー不要"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "含める",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "何も選択されていません",
-      "headerTitle": "Sokuji 会話エクスポート",
+      "headerTitle": "TNet Live Translator 会話エクスポート",
       "headerSessionStarted": "セッション開始",
       "headerExported": "エクスポート日時",
       "headerProvider": "プロバイダー",
@@ -1066,7 +1066,7 @@
     "gpuSoftwareOnly": "GPU アクセラレーションを利用できません — CPU で実行中",
     "gpuUnavailable": "GPU アクセラレーションを利用できません",
     "gpuSlowWarning": "ローカルモデルは動作しますが、文字起こしと翻訳は明らかに遅くなります。",
-    "gpuWaylandRemedy": "Wayland セッションでは Chromium が GPU を利用できません。--ozone-platform=x11 を付けて Sokuji を起動すると高速化が戻ります。",
+    "gpuWaylandRemedy": "Wayland セッションでは Chromium が GPU を利用できません。--ozone-platform=x11 を付けて TNet Live Translator を起動すると高速化が戻ります。",
     "othersGroup": "その他のモデル",
     "requiresGpu": "GPUが必要です",
     "licenseConsent": {
@@ -1077,7 +1077,7 @@
       "viewLicense": "ライセンス全文を表示",
       "nonCommercial": "このライセンスは非商用利用のみを許可しています。商用の製品やサービスでこのモデルを使用しないでください。",
       "restrictedTerms": "これはオープンソースライセンスではありません。モデルとその出力の使い方に条件が付いています。利用を前提にする前に全文をお読みください。",
-      "disclaimer": "Sokuji はモデルの作者と提携しておらず、いかなる関係もありません。この統合は非公式であり、現状のまま、いかなる保証もなく提供されます。",
+      "disclaimer": "TNet Live Translator はモデルの作者と提携しておらず、いかなる関係もありません。この統合は非公式であり、現状のまま、いかなる保証もなく提供されます。",
       "attribution": "帰属表示:{{attribution}}",
       "cancel": "キャンセル",
       "accept": "理解しました — 非商用のみ",
@@ -1174,30 +1174,30 @@
     "linuxMigrateTitle": "新しいバージョン v{{version}} が利用できます"
   },
   "audioSystem": {
-    "pactlMissingBody": "pactl（PulseAudio のコマンドラインツール）が見つからなかったため、Sokuji は仮想マイク/スピーカーを設定できませんでした。インストールしてから再試行してください：",
+    "pactlMissingBody": "pactl（PulseAudio のコマンドラインツール）が見つからなかったため、TNet Live Translator は仮想マイク/スピーカーを設定できませんでした。インストールしてから再試行してください：",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Sokuji は仮想マイク/スピーカーを設定できませんでした。PulseAudio または PipeWire が実行されていることを確認してください。",
+    "unavailableBody": "TNet Live Translator は仮想マイク/スピーカーを設定できませんでした。PulseAudio または PipeWire が実行されていることを確認してください。",
     "retry": "再試行",
     "retrying": "再試行中...",
-    "macDriverNotLoadedBody": "Sokuji の仮想マイクはインストールされていますが、macOS に読み込まれていないため、会議アプリに翻訳が届きません。修復すると、macOS が管理者パスワードを求めます。",
-    "macRepairFailedBody": "修復しても仮想マイクが表示されませんでした。Mac を再起動するか、.pkg インストーラーから Sokuji を再インストールしてください。",
+    "macDriverNotLoadedBody": "TNet Live Translator の仮想マイクはインストールされていますが、macOS に読み込まれていないため、会議アプリに翻訳が届きません。修復すると、macOS が管理者パスワードを求めます。",
+    "macRepairFailedBody": "修復しても仮想マイクが表示されませんでした。Mac を再起動するか、.pkg インストーラーから TNet Live Translator を再インストールしてください。",
     "repair": "修復",
     "repairing": "修復中...",
-    "macRepairPrompt": "Sokuji が仮想マイクを修復しようとしています。",
-    "macDriverUpdateBody": "Sokuji の仮想マイクの新しいバージョンがあります。更新すると、WhatsApp などのアプリの通話でも使えるようになります。会議アプリを終了してから更新してください。macOS が管理者パスワードを求めます。",
-    "macDriverUpdateFailedBody": "仮想マイクを更新できませんでした。もう一度試すか、.pkg インストーラーから Sokuji を再インストールしてください。",
+    "macRepairPrompt": "TNet Live Translator が仮想マイクを修復しようとしています。",
+    "macDriverUpdateBody": "TNet Live Translator の仮想マイクの新しいバージョンがあります。更新すると、WhatsApp などのアプリの通話でも使えるようになります。会議アプリを終了してから更新してください。macOS が管理者パスワードを求めます。",
+    "macDriverUpdateFailedBody": "仮想マイクを更新できませんでした。もう一度試すか、.pkg インストーラーから TNet Live Translator を再インストールしてください。",
     "updateDriver": "更新",
     "updatingDriver": "更新中...",
-    "macDriverUpdatePrompt": "Sokuji が仮想マイクを更新しようとしています。"
+    "macDriverUpdatePrompt": "TNet Live Translator が仮想マイクを更新しようとしています。"
   },
   "vbCable": {
     "title": "相手に翻訳を聞かせる",
-    "body": "会議アプリは、音声の翻訳を仮想マイク経由で受け取ります。Windows では VB-Audio の無料ドライバー VB-CABLE がその役割を担います。これがなくても、Sokuji のほかの機能はそのまま使えます。",
+    "body": "会議アプリは、音声の翻訳を仮想マイク経由で受け取ります。Windows では VB-Audio の無料ドライバー VB-CABLE がその役割を担います。これがなくても、TNet Live Translator のほかの機能はそのまま使えます。",
     "install": "VB-CABLE をインストール",
     "about": "VB-CABLE について",
     "adminOnce": "Windows が一度だけ管理者の許可を求めます。",
     "installingTitle": "VB-CABLE をインストールしています…",
-    "installingBody": "Windows の確認画面で許可してから、VB-CABLE のウィンドウで「Install Driver」をクリックしてください。インストールが終わると Sokuji がすぐに認識します。",
+    "installingBody": "Windows の確認画面で許可してから、VB-CABLE のウィンドウで「Install Driver」をクリックしてください。インストールが終わると TNet Live Translator がすぐに認識します。",
     "installingBusy": "インストール中…",
     "failedTitle": "VB-CABLE はインストールされませんでした",
     "failedBody": "インストールがキャンセルされたか、完了しませんでした。もう一度試すか、VB-Audio のウェブサイトからご自身でインストールしてください。",
@@ -1210,7 +1210,7 @@
     "storeStep3": "「Install Driver」をクリックしてから、PC を再起動します。",
     "openWebsite": "VB-Audio のウェブサイトを開く",
     "checkAgain": "もう一度確認",
-    "picksUp": "インストールされると Sokuji が自動で認識します。",
+    "picksUp": "インストールされると TNet Live Translator が自動で認識します。",
     "notNow": "今はしない"
   },
   "subtitle": {
@@ -1309,7 +1309,7 @@
     "previewChargedToBalance": "試聴すると短いサンプルが合成され、アカウントの残高から差し引かれます。",
     "previewFailed": "この音声のプレビューを合成できませんでした。",
     "renameFailed": "この音声の名前を変更できませんでした。",
-    "recordStartFailed": "録音を開始できませんでした。マイクが接続され、Sokuji にマイクの使用が許可されているか確認してください。",
+    "recordStartFailed": "録音を開始できませんでした。マイクが接続され、TNet Live Translator にマイクの使用が許可されているか確認してください。",
     "previewLanguageUnsupported": "このモデルには、話せる言語のサンプル文がありません。",
     "previewNeedsBalance": "この音声を試聴するには残高をチャージしてください。",
     "previewNeedsSessionStopped": "この音声を試聴するにはセッションを終了してください。",
@@ -1417,10 +1417,10 @@
     }
   },
   "echoNotice": {
-    "ttsEcho": "スピーカーから出た Sokuji の翻訳音声がマイクに回り込んでいます。",
+    "ttsEcho": "スピーカーから出た TNet Live Translator の翻訳音声がマイクに回り込んでいます。",
     "meetingEcho": "スピーカーから出た会議の音声がマイクに届いています。",
     "farEndEcho": "参加者のデバイスがあなたの翻訳を会議にエコーとして返しています。",
-    "selfCapture": "相手の音声ソースが Sokuji 自身の音声を取り込んでいます。",
+    "selfCapture": "相手の音声ソースが TNet Live Translator 自身の音声を取り込んでいます。",
     "routingLoop": "選択中の入力デバイスがこのコンピューターの再生音を直接取り込んでいます。",
     "actionHeadphones": "ヘッドホンを使うとループを断ち切れます。",
     "actionAskRemote": "その参加者にヘッドホンの使用を依頼してください。",
@@ -1442,7 +1442,7 @@
     "clearAllKeepsPicks": "選択内容は保存され、モデルを再度ダウンロードすると復元されます。"
   },
   "setup": {
-    "title": "Sokuji のセットアップ",
+    "title": "TNet Live Translator のセットアップ",
     "stepOf": "ステップ {{current}} / {{total}}",
     "back": "戻る",
     "next": "次へ",
@@ -1452,7 +1452,7 @@
     "rerun": "セットアップをやり直す",
     "steps": {
       "language": {
-        "title": "Sokuji の表示言語は？",
+        "title": "TNet Live Translator の表示言語は？",
         "desc": "メニューやボタンの言語です。翻訳する言語は後で選びます。",
         "label": "表示言語"
       },
@@ -1534,7 +1534,7 @@
       },
       "offline": {
         "title": "キー不要",
-        "desc": "無料。認識はこのコンピューターで動き、翻訳は Bing、音声は Edge を使います（Microsoft のオンラインサービス）。",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "認識には先にモデルをディスクへダウンロードする必要があります。GPU があれば快適、CPU のみだとかなり遅くなります。",
         "native": "ネイティブエンジン——高速で、GPU があれば活用します。",
         "wasm": "内蔵エンジン——どこでも動きますが、遅めです。"
@@ -1562,14 +1562,14 @@
       "createAccount": "アカウント作成",
       "signedIn": "サインイン済みです。続行できます。",
       "managedDesc": "メールアドレスでサインアップし、受信したメールで認証してください。認証すると試用クレジットが付きます。以降は残高をチャージし、使った分だけのお支払いです。",
-      "offlineNotice": "認識モデルはセットアップ後に「設定 → ローカルモデルとストレージ」からダウンロードします。翻訳は Bing、音声は Edge を使うのでダウンロードもアカウントも不要です。翻訳する文章と読み上げる訳文は Microsoft に送られます。",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "キーは後で「設定 → アカウントとキー」から追加できます。検証が通るまで開始できません。",
       "pendingSignIn": "後でアカウントボタンからサインインできます。それまで開始できません。",
       "verifyEmail": "サインイン済みです。お送りしたメールのリンクを開いて認証してください。認証すると試用クレジットが付きます。",
       "ownKeyDesc": "このキーはこの端末にだけ保存され、提供元へはこの端末から直接接続します。Kizuna AI に渡ることはありません。利用料は提供元にお支払いいただきます。",
       "guide": "キーの取得方法",
       "onFile": "キーは保存済みです。空欄のままにすると、そのまま使われます。",
-      "offlineHardware": "GPU と十分な VRAM があれば Sokuji は快適に動きます。CPU のみでは明らかに遅くなります。",
+      "offlineHardware": "GPU と十分な VRAM があれば TNet Live Translator は快適に動きます。CPU のみでは明らかに遅くなります。",
       "openaiOneKey": "このキー 1 つで OpenAI Realtime・Translate・Live のすべてに使えます。",
       "baseUrl": "アドレス",
       "baseUrlPlaceholder": "アドレス（例: https://openrouter.ai/api/v1）",
@@ -1600,7 +1600,7 @@
     "steps": {
       "welcome": {
         "title": "セットアップ完了",
-        "content": "Sokuji はあなたのシナリオに合わせて設定されました。1 分足らずで画面を案内します。"
+        "content": "TNet Live Translator はあなたのシナリオに合わせて設定されました。1 分足らずで画面を案内します。"
       },
       "mode-picker": {
         "title": "翻訳モード",
@@ -1611,7 +1611,7 @@
       },
       "microphone": {
         "title": "あなたのマイク",
-        "content": "あなたの声はここから入ります。システム既定のデバイスが選ばれています。Sokuji 仮想マイクは選ばないでください——それは会議アプリ用です。"
+        "content": "あなたの声はここから入ります。システム既定のデバイスが選ばれています。TNet Live Translator 仮想マイクは選ばないでください——それは会議アプリ用です。"
       },
       "monitor": {
         "title": "翻訳された自分の声を聞く",
@@ -1620,13 +1620,13 @@
       "output-routing": {
         "title": "相手にはどう聞こえるか",
         "content": "翻訳音声は仮想マイクに送られます。会議アプリでそれをマイクとして選んでください。",
-        "content_extension": "Google Meet、Zoom、Teams で「Sokuji Virtual Microphone」をマイクに選んでください。対応する会議サイトには Sokuji が自動で追加します。",
-        "content_electronLinux": "Sokuji がこのシステムに仮想マイク Sokuji_Virtual_Mic を作成しました。Teams、Zoom、Google Meet などの会議アプリで、それをマイクに選んでください。",
-        "content_electronOther": "Sokuji は翻訳を仮想マイクに送ります（Windows では CABLE Output (VB-Audio Virtual Cable)、macOS では SokujiVirtualAudio）。Teams、Zoom、Google Meet などの会議アプリで、それをマイクに選んでください。"
+        "content_extension": "Google Meet、Zoom、Teams で「TNet Live Translator Virtual Microphone」をマイクに選んでください。対応する会議サイトには TNet Live Translator が自動で追加します。",
+        "content_electronLinux": "TNet Live Translator がこのシステムに仮想マイク TNet Live Translator_Virtual_Mic を作成しました。Teams、Zoom、Google Meet などの会議アプリで、それをマイクに選んでください。",
+        "content_electronOther": "TNet Live Translator は翻訳を仮想マイクに送ります（Windows では CABLE Output (VB-Audio Virtual Cable)、macOS では TNet Live TranslatorVirtualAudio）。Teams、Zoom、Google Meet などの会議アプリで、それをマイクに選んでください。"
       },
       "participant-source": {
         "title": "相手の声",
-        "content": "Sokuji はここで相手の声を聞きます。",
+        "content": "TNet Live Translator はここで相手の声を聞きます。",
         "content_electron": "翻訳するアプリ、またはシステム音声全体を選びます。相手の元の声はそのまま流れます。",
         "content_extension": "現在のタブの音声を翻訳します。相手の元の声はそのまま流れます。"
       },
@@ -1692,7 +1692,7 @@
     "lineup_face_to_face_apart": "「対面」では、文字起こしと翻訳を1つのサービスで行う必要があります。翻訳にも {{provider}} を選ぶか、「相手の場所」を「オンライン会議」にしてください。",
     "lineup_not_transcribing_alone": "「翻訳」がオフ（文字起こしのみ）で、{{provider}} は単独では文字起こしできません。文字起こしには別のサービスを選ぶか、「翻訳」をオンに戻してください。",
     "lineup_face_to_face_transcribing_only": "対面では文字起こしのみは使えません。「翻訳」をオンに戻すか、相手をオンライン会議から参加してもらってください。",
-    "session_in_use": "別のウィンドウまたはデバイスがこのアカウントを使用しています。そちらでセッションを停止するか、Sokuji が予期せず終了した直後の場合は、1 分ほどしてから再試行してください。",
+    "session_in_use": "別のウィンドウまたはデバイスがこのアカウントを使用しています。そちらでセッションを停止するか、TNet Live Translator が予期せず終了した直後の場合は、1 分ほどしてから再試行してください。",
     "previous_session_ending": "前回のセッションはまだ終了処理中です。1 分ほどしてから再試行してください。",
     "app_capture_lost_using_system_audio": "アプリのキャプチャが停止したため、代わりにシステム音声全体が翻訳されています。",
     "app_capture_monitor_missing": "アプリのキャプチャが開始しなかったため、代わりにシステム音声全体が翻訳されています。",
@@ -1717,14 +1717,14 @@
     "turn_detection_unavailable": "ターン検出を開始できませんでした: {{detail}}",
     "local_models_missing": "開始するには設定で必要なモデルをダウンロードしてください。",
     "no_microphone": "このモードを開始するにはデバイスを設定してください。",
-    "silent_no_permission": "選択したソースからまだ音声が届いていません。再生中なのに翻訳されない場合は、システム設定 > プライバシーとセキュリティ > システムオーディオ録音のみ で Sokuji を許可し（macOS）、セッションをもう一度開始してください。",
+    "silent_no_permission": "選択したソースからまだ音声が届いていません。再生中なのに翻訳されない場合は、システム設定 > プライバシーとセキュリティ > システムオーディオ録音のみ で TNet Live Translator を許可し（macOS）、セッションをもう一度開始してください。",
     "loopback_denied": "相手の音声にはシステムオーディオをキャプチャするために画面録画の権限が必要です。",
     "mic_lost_using_other": "マイク「{{lost}}」が切断されたため、代わりに「{{device}}」を使用しています。",
     "mic_lost_waiting": "マイクが切断されました。マイクが接続されると、あなたの音声の翻訳を自動的に再開します。",
     "mic_now_using": "マイク「{{device}}」を使用しています。",
     "mic_in_use": "マイク「{{device}}」は{{apps}}が使用中です。{{apps}}を終了してからもう一度開始するか、別のマイクを選んでください。",
     "mic_unreadable": "Windows がマイク「{{device}}」を開けませんでした。ほかのアプリが使用中か、ドライバーが応答していない可能性があります。マイクを使っているアプリを終了するか、マイクを接続し直してから、もう一度開始してください。",
-    "mic_blocked": "Windows の設定により、Sokuji がマイクを使用できません。設定 › プライバシーとセキュリティ › マイク で、デスクトップ アプリのマイクへのアクセスをオンにしてから、もう一度開始してください。",
+    "mic_blocked": "Windows の設定により、TNet Live Translator がマイクを使用できません。設定 › プライバシーとセキュリティ › マイク で、デスクトップ アプリのマイクへのアクセスをオンにしてから、もう一度開始してください。",
     "speaker_tts_missing": "相手に聞こえる翻訳は文字のみです: {{target}}を話せる音声モデルがありません。",
     "participant_tts_missing": "自分に聞こえる翻訳は文字のみです: {{target}}を話せる音声モデルがありません。",
     "participant_tts_over_budget": "自分に聞こえる翻訳は文字のみです: 相手側の音声モデルも読み込むにはメモリが足りません。",
@@ -1740,8 +1740,8 @@
     "not_org_member_unnamed": "所属していた組織のメンバーではなくなりました。",
     "org_wallet_frozen": "{{organization}} のアカウントは一時停止されています。オーナーにお問い合わせいただくか、ご自身の残高をご利用ください。",
     "org_wallet_frozen_unnamed": "組織のアカウントは一時停止されています。オーナーにお問い合わせいただくか、ご自身の残高をご利用ください。",
-    "org_wallet_frozen_owner": "{{organization}} のアカウントは一時停止されています。Sokuji サポートにお問い合わせいただくか、ご自身の残高をご利用ください。",
-    "org_wallet_frozen_owner_unnamed": "組織のアカウントは一時停止されています。Sokuji サポートにお問い合わせいただくか、ご自身の残高をご利用ください。",
+    "org_wallet_frozen_owner": "{{organization}} のアカウントは一時停止されています。TNet Live Translator サポートにお問い合わせいただくか、ご自身の残高をご利用ください。",
+    "org_wallet_frozen_owner_unnamed": "組織のアカウントは一時停止されています。TNet Live Translator サポートにお問い合わせいただくか、ご自身の残高をご利用ください。",
     "model_missing": "このサービスはこのモデルを提供していません: {{detail}}",
     "quota": "サービスのアカウントにクレジットが残っていません: {{detail}}",
     "text_model_unset": "「セッションと音声」で翻訳のモデルを選ぶか、モデル名を入力してください。",
@@ -1751,7 +1751,7 @@
     "saved_to_history_audio": "履歴に保存しました：再生したり、文字起こしを見たり、メモを書いたりできます。"
   },
   "viewer": {
-    "title": "Sokuji 字幕",
+    "title": "TNet Live Translator 字幕",
     "connecting": "接続中…",
     "original": "原文",
     "enter": {
@@ -1809,7 +1809,7 @@
     },
     "shortcuts": "+ − 文字サイズ · B 両方の言語 · F 全画面 · End 最新に戻る",
     "transcript": {
-      "header": "Sokuji 字幕（{{time}} 保存）"
+      "header": "TNet Live Translator 字幕（{{time}} 保存）"
     },
     "present": {
       "title": "お手元のスマートフォンやパソコンで字幕をご覧ください",
@@ -1822,7 +1822,7 @@
       "androidChrome": "Android の Chrome で開けない場合は、「設定 → アプリ → Chrome → 権限 → 付近のデバイス」で許可してください。",
       "watching": "閲覧中：{{count}}",
       "fullscreen": "全画面表示",
-      "windowTitle": "Sokuji 投影ページ",
+      "windowTitle": "TNet Live Translator 投影ページ",
       "ended": "共有は終了しました"
     }
   },
@@ -1831,7 +1831,7 @@
     "buttonActive": "字幕を共有中：{{count}} 台が閲覧中",
     "intro": "同じネットワークにいる人が、ここの字幕と訳文を自分のスマートフォンやパソコンで読めるようになります。",
     "enable": "字幕を共有する",
-    "firewallNote": "Windows から Sokuji のネットワーク利用を許可するか確認される場合があります。「プライベート ネットワーク」を選んでください。",
+    "firewallNote": "Windows から TNet Live Translator のネットワーク利用を許可するか確認される場合があります。「プライベート ネットワーク」を選んでください。",
     "address": "アドレス",
     "copy": "コピー",
     "copied": "コピーしました",
@@ -1854,7 +1854,7 @@
     "openPresent": "投影ページを開く",
     "stop": "共有を終了",
     "stopNote": "閲覧者のページには、共有が終了したことが表示されます。",
-    "warnNoViewers": "2 分経ちましたが、まだ接続した端末がありません。このネットワークでは端末同士が通信できないようになっている（ゲスト Wi‑Fi や一部の社内ネットワークなど）か、ファイアウォールが Sokuji をブロックしている可能性があります。全員がこのパソコンと同じネットワークにつながっているか確認する、Windows でプライベート ネットワークでの Sokuji の通信を許可する、あるいはスマートフォンのテザリングや自前のルーターを使う、といった方法を試してください。",
+    "warnNoViewers": "2 分経ちましたが、まだ接続した端末がありません。このネットワークでは端末同士が通信できないようになっている（ゲスト Wi‑Fi や一部の社内ネットワークなど）か、ファイアウォールが TNet Live Translator をブロックしている可能性があります。全員がこのパソコンと同じネットワークにつながっているか確認する、Windows でプライベート ネットワークでの TNet Live Translator の通信を許可する、あるいはスマートフォンのテザリングや自前のルーターを使う、といった方法を試してください。",
     "warnAddressChanged": "ネットワークが変わり、アドレスが {{address}} になりました。リンクを送り直すか、投影ページを開き直してください。",
     "errorPortsBusy": "共有を開始できませんでした：ポート 7788–7797 はすべて使用中です。",
     "errorListen": "共有を開始できませんでした：{{reason}}"
@@ -1882,11 +1882,11 @@
       "none": "共有できるウィンドウや画面が見つかりませんでした。",
       "minimizedHint": "最小化したウィンドウは共有できません。ウィンドウを元に戻してから「更新」を押してください。",
       "deniedTitle": "画面録画の権限が必要です",
-      "deniedText": "macOS が Sokuji に画面を見せていません。システム設定で Sokuji がオンになっていても、その許可が以前のバージョンに与えられたものだと同じことが起こります。",
+      "deniedText": "macOS が TNet Live Translator に画面を見せていません。システム設定で TNet Live Translator がオンになっていても、その許可が以前のバージョンに与えられたものだと同じことが起こります。",
       "openSettings": "システム設定を開く",
       "reask": "macOS にもう一度確認する",
-      "askedText": "macOS に尋ねられたら Sokuji を許可するか、システム設定でオンにしてください。macOS は Sokuji を再起動するまで許可を反映しません。",
-      "restart": "Sokuji を再起動",
+      "askedText": "macOS に尋ねられたら TNet Live Translator を許可するか、システム設定でオンにしてください。macOS は TNet Live Translator を再起動するまで許可を反映しません。",
+      "restart": "TNet Live Translator を再起動",
       "refresh": "更新",
       "cancel": "画面コンテキストなしで開始",
       "nothingVisible": "選んだ範囲には今何も表示されていません。別の範囲を選ぶか、画面コンテキストなしで開始してください。",
@@ -2042,8 +2042,8 @@
         "key": "キー",
         "held": "押しているとき",
         "notHeld": "押していないとき",
-        "talkHeld": "Sokuji が聞き取ります。離すと、その区切りが翻訳され、相手には翻訳が聞こえます。原音パススルーがオンのときは、自分の声も小さく相手に届きます。",
-        "talkNotHeld": "Sokuji は聞き取りません。何を話しても翻訳されず、相手にも届きません。",
+        "talkHeld": "TNet Live Translator が聞き取ります。離すと、その区切りが翻訳され、相手には翻訳が聞こえます。原音パススルーがオンのときは、自分の声も小さく相手に届きます。",
+        "talkNotHeld": "TNet Live Translator は聞き取りません。何を話しても翻訳されず、相手にも届きません。",
         "translateHeld": "話した内容が翻訳されます。相手に聞こえるのは翻訳だけで、自分の声は届きません。",
         "translateNotHeld": "自分の声が翻訳されずにそのまま相手へ届きます。",
         "change": "変更",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "メモ内で見つかりました",
     "foundInTitle": "タイトル内で見つかりました",
     "unavailable": "履歴を開けませんでした。",
-    "unavailableNewer": "この履歴は新しいバージョンの Sokuji で書かれています。開くには Sokuji を更新してください。",
+    "unavailableNewer": "この履歴は新しいバージョンの TNet Live Translator で書かれています。開くには TNet Live Translator を更新してください。",
     "failed": "うまくいきませんでした。もう一度お試しください。",
     "me": "自分",
     "other": "相手",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "Kizuna AI のウォレットは凍結されています。",
       "not-member": "Kizuna AI の料金を支払う組織のメンバーではなくなりました。",
       "too-large": "この記録は長すぎるため、Kizuna AI ではメモを書けません。",
-      "update-required": "Kizuna AI でメモを書くには、Sokuji を更新してください。",
+      "update-required": "Kizuna AI でメモを書くには、TNet Live Translator を更新してください。",
       "other": "メモのサービスがリクエストを拒否しました。"
     },
     "notesLatestFailed": "最新の試みは書けませんでした：{{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "これらの機能を試してみましょう",
-      "subtitle": "設定 → 一般 からいつでも再表示できます · Sokuji {{version}}",
+      "subtitle": "設定 → 一般 からいつでも再表示できます · TNet Live Translator {{version}}",
       "liveNotes": "ライブメモ。会議中、右側に要点・決定事項・やることが記録されます。",
       "setUpLiveNotes": "ライブメモを設定",
       "import": "録音を取り込む。手元の録音や動画を文字にして、メモを書けます。",
       "seeAll": "すべての更新を見る",
-      "beta": "スマートフォン版 Sokuji（ベータ）。{{platforms}}で参加できます。Kizuna AI のホスティングサービス専用です。"
+      "beta": "スマートフォン版 TNet Live Translator（ベータ）。{{platforms}}で参加できます。Kizuna AI のホスティングサービス専用です。"
     },
     "reopen": {
       "name": "機能の紹介",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "参加方法",
-      "title": "スマートフォン版 Sokuji（ベータ）",
+      "title": "スマートフォン版 TNet Live Translator（ベータ）",
       "line": "スマートフォンでスキャンして参加ページを開きます。Kizuna AI のホスティングサービス専用です。同じアカウントでサインインしてください。",
       "qr": "参加ページの QR コード",
       "iosSteps": "1. App Store から TestFlight をインストールします。2. 招待リンクを開き、案内に従ってください。",
@@ -2582,7 +2582,7 @@
       "copy": "リンクをコピー",
       "copied": "コピーしました"
     },
-    "betaHint": "{{platforms}}版 Sokuji のテスト参加を受け付けています（Kizuna AI のホスティングサービス専用）。",
+    "betaHint": "{{platforms}}版 TNet Live Translator のテスト参加を受け付けています（Kizuna AI のホスティングサービス専用）。",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

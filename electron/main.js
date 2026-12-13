@@ -9,6 +9,8 @@ const { setupPopoverWindowHandlers } = require('./popover-windows.js');
 const { isAppPage, guardMainWindowNavigation } = require('./main-window-navigation.js');
 const { setupHistoryHandlers, openHistoryAtLaunch } = require('./history-ipc.js');
 const { setupTextModelHandlers } = require('./text-model-request.js');
+// Transformaiton: ALO on the customer's own Claude or ChatGPT plan (no API key).
+const { planAwareFetch, setupPlanHandlers } = require('./tnet-plan-bridge.js');
 const { HISTORY_SCHEME, registerHistoryScheme, trackResponse } = require('./history-audio.js');
 
 // The player's way to a recording: privileged before the app is ready, as Electron requires.
@@ -137,7 +139,8 @@ const {
 }
 
 // Set application name for PulseAudio
-app.setName('sokuji');
+// Transformaiton: its own name, so its settings, its data and its single-instance lock never mix with an installed Sokuji.
+app.setName('tnet-live-translator');
 app.commandLine.appendSwitch('application-name', 'sokuji');
 app.commandLine.appendSwitch('jack-name', 'sokuji');
 
@@ -354,8 +357,8 @@ function createApplicationMenu() {
             dialog.showMessageBox({
               type: 'info',
               title: `About ${app.getName()}`,
-              message: 'Sokuji - Real-time AI Translation',
-              detail: `Version: ${app.getVersion()}\n\nAI-powered real-time translation application\n\n© 2026 Kizuna AI Lab`,
+              message: 'TNet Live Translator',
+              detail: `Version: ${app.getVersion()}\n\nA free tool from Transformaiton.net, with ALO.\n\nBased on Sokuji by Kizuna AI Lab (github.com/kizuna-ai-lab/sokuji).\nLicensed under the GNU AGPL-3.0. Source: github.com/transformaiton-ai/tnet-live-translator`,
               buttons: ['OK'],
               icon: path.join(__dirname, '../assets/icon.png')
             });
@@ -451,8 +454,8 @@ function createApplicationMenu() {
             dialog.showMessageBox({
               type: 'info',
               title: `About ${app.getName()}`,
-              message: 'Sokuji - Real-time AI Translation',
-              detail: `Version: ${app.getVersion()}\n\nAI-powered real-time translation application\n\n© 2026 Kizuna AI Lab`,
+              message: 'TNet Live Translator',
+              detail: `Version: ${app.getVersion()}\n\nA free tool from Transformaiton.net, with ALO.\n\nBased on Sokuji by Kizuna AI Lab (github.com/kizuna-ai-lab/sokuji).\nLicensed under the GNU AGPL-3.0. Source: github.com/transformaiton-ai/tnet-live-translator`,
               buttons: ['OK'],
               icon: path.join(__dirname, '../assets/icon.png')
             });
@@ -469,13 +472,25 @@ function createApplicationMenu() {
         },
         { type: 'separator' },
         {
-          label: 'Official Website',
+          label: 'Help for TNet Live Translator',
           click: async () => {
-            await shell.openExternal('https://sokuji.kizuna.ai/');
+            await shell.openExternal('https://www.transformaiton.net/tools/tnet-live-translator');
+          }
+        },
+        {
+          label: 'Transformaiton.net',
+          click: async () => {
+            await shell.openExternal('https://www.transformaiton.net');
           }
         },
         {
           label: 'Source Code',
+          click: async () => {
+            await shell.openExternal('https://github.com/transformaiton-ai/tnet-live-translator');
+          }
+        },
+        {
+          label: 'Based on Sokuji (Kizuna AI Lab)',
           click: async () => {
             await shell.openExternal('https://github.com/kizuna-ai-lab/sokuji');
           }
@@ -483,7 +498,7 @@ function createApplicationMenu() {
         {
           label: 'Report Issue',
           click: async () => {
-            await shell.openExternal('https://github.com/kizuna-ai-lab/sokuji/issues');
+            await shell.openExternal('https://github.com/transformaiton-ai/tnet-live-translator/issues');
           }
         }
       ]
@@ -508,12 +523,12 @@ function createWindow() {
   const electronVersion = process.versions.electron;
   const appVersion = app.getVersion();
   const osName = { darwin: 'macOS', win32: 'Windows', linux: 'Linux' }[process.platform] || process.platform;
-  const customUserAgent = `Sokuji/${appVersion} Electron/${electronVersion} (${osName})`;
+  const customUserAgent = `TNetLiveTranslator/${appVersion} Electron/${electronVersion} (${osName})`;
 
   mainWindow = new BrowserWindow({
     width: 1200,
     height: 800,
-    title: 'Sokuji',
+    title: 'TNet Live Translator',
     icon: iconPath,
     frame: false,
     transparent: true,
@@ -743,7 +758,9 @@ app.whenReady().then(async () => {
   });
   protocol.handle(HISTORY_SCHEME, (request) => (historyStore ? trackResponse(historyStore, request) : new Response(null, { status: 404 })));
   // A compatible text-model service is asked from here: the packaged page's file:// origin meets its CORS.
-  setupTextModelHandlers({ ipcMain, isTrustedSender: isMainPageSender });
+  // Transformaiton: the plan's address (http://alo.plan/v1) is answered by tnet-plan-bridge.js, never the network.
+  setupTextModelHandlers({ ipcMain, isTrustedSender: isMainPageSender, fetch: planAwareFetch(), timeoutMs: 180_000 });
+  setupPlanHandlers({ ipcMain, isTrustedSender: isMainPageSender });
   setInterval(() => {
     try { historyStore?.purgeExpired(); } catch (error) { console.error('[Sokuji] [History] Purging the bin failed:', error); }
   }, HISTORY_PURGE_EVERY_MS).unref();
@@ -1277,7 +1294,7 @@ const PRIVACY_PANES = {
  */
 ipcMain.handle('get-tcc-display-name', async () => {
   if (process.platform !== 'darwin') return { name: app.getName(), isDev: false };
-  // app.getName() is overridden to 'sokuji' at startup, so read the bundle the
+  // app.getName() is overridden to 'tnet-live-translator' at startup, so read the bundle the
   // OS actually launched instead of what the app calls itself.
   const exe = app.getPath('exe');
   const isDev = exe.includes('node_modules/electron/dist/');

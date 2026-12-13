@@ -1,0 +1,162 @@
+# TNet Live Translator: build the desktop app for Windows, macOS and Linux, and publish a GitHub release on a v* tag.
+#
+# Transformaiton's workflow, adapted from Sokuji's build.yml (kept, unused, in docs/upstream/sokuji-build.yml).
+# No code signing yet: Windows and macOS show an "unknown developer" warning on install; AGENTS.md and the
+# install scripts walk the customer through it. Nothing here sends analytics or uses any key.
+name: Build and Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: build (${{ matrix.name }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            name: linux-x64
+            arch: x64
+          - os: windows-latest
+            name: windows-x64
+            arch: x64
+          - os: macos-26
+            name: macos-arm64
+            arch: arm64
+          - os: macos-15-intel
+            name: macos-x64
+            arch: x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The native engine's prebuilt libraries (built from native/ in this repository by Sokuji's own CI), pinned by
+      # package.json's nativeVersion and checked against scripts/native-archives.json's sha256.
+      - name: Fetch the native libraries
+        run: npm run fetch:native
+
+      - name: Build the app
+        run: npm run build
+        env:
+          CI: false
+          VITE_ENVIRONMENT: production
+
+      - name: Set up MSVC (Windows helper)
+        if: runner.os == 'Windows'
+        uses: ilammy/msvc-dev-cmd@v1
+
+      - name: Build the capture helper
+        if: runner.os != 'Linux'
+        run: npm run build:audio-host
+
+      - name: Build the Windows installer
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx electron-forge make --arch=x64
+          VERSION=$(node -p "require('./package.json').version")
+          mkdir -p out/installers
+          cp "out/make/squirrel.windows/x64/TNetLiveTranslator-${VERSION} Setup.exe" "out/installers/TNetLiveTranslator-${VERSION}.Setup.exe"
+          cp out/make/squirrel.windows/x64/*.nupkg out/make/squirrel.windows/x64/RELEASES out/installers/ 2>/dev/null || true
+          ls -la out/installers
+        env:
+          CI: false
+
+      - name: Build the Linux packages
+        if: runner.os == 'Linux'
+        run: npx electron-builder --linux AppImage deb --x64 --publish never
+        env:
+          CI: false
+          USE_SYSTEM_FPM: 'false'
+
+      - name: Build the macOS packages
+        if: runner.os == 'macOS'
+        run: npx electron-builder --mac pkg zip --${{ matrix.arch }} --publish never -c.directories.output=out/make-mac
+        env:
+          CI: false
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Collect the files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist-release
+          shopt -s nullglob
+          for f in out/installers/* out/make-linux/*.AppImage out/make-linux/*.deb out/make-linux/latest-linux*.yml \
+                   out/make-mac/*.pkg out/make-mac/*.zip out/make-mac/*.blockmap out/make-mac/latest-mac*.yml; do
+            cp "$f" dist-release/
+          done
+          # latest-mac.yml is written per architecture; keep both under their own names.
+          if [ -f dist-release/latest-mac.yml ]; then mv dist-release/latest-mac.yml "dist-release/latest-mac-${{ matrix.arch }}.yml"; fi
+          ls -la dist-release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: dist-release/*
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v') && github.repository == 'transformaiton-ai/tnet-live-translator'
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Gather
+        run: |
+          mkdir -p release-assets
+          find artifacts -type f -exec cp {} release-assets/ \;
+          # electron-updater on Apple silicon and Intel reads one latest-mac.yml: merge the two.
+          if ls release-assets/latest-mac-*.yml >/dev/null 2>&1; then
+            python3 - <<'PY'
+          import glob, re
+          files = sorted(glob.glob('release-assets/latest-mac-*.yml'))
+          head, entries = None, []
+          for f in files:
+              text = open(f).read()
+              m = re.search(r'^files:\n((?:  .*\n|    .*\n)+)', text, re.M)
+              if m: entries.append(m.group(1))
+              if head is None: head = text
+          merged = re.sub(r'^files:\n((?:  .*\n|    .*\n)+)', 'files:\n' + ''.join(entries), head, count=1, flags=re.M)
+          open('release-assets/latest-mac.yml', 'w').write(merged)
+          PY
+            rm release-assets/latest-mac-*.yml
+          fi
+          ls -la release-assets
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: release-assets/*
+          generate_release_notes: true
+          body: |
+            **TNet Live Translator** — free live speech translation with ALO, from [Transformaiton.net](https://www.transformaiton.net/tools/tnet-live-translator).
+
+            Easiest install: paste `Setup github.com/transformaiton-ai/tnet-live-translator` into Claude Code or Codex.
+
+            - Windows: `TNetLiveTranslator-<version>.Setup.exe`
+            - macOS: `TNet-Live-Translator-<version>-arm64.pkg` (Apple silicon) or `-x64.pkg` (Intel)
+            - Linux: `TNet-Live-Translator-<version>-x86_64.AppImage` or the `.deb`
+
+            Based on [Sokuji](https://github.com/kizuna-ai-lab/sokuji) by Kizuna AI Lab. Licensed under the GNU AGPL-3.0.

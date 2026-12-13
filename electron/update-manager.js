@@ -11,7 +11,7 @@ const { squirrelFeedUrl, isSquirrelInstall, isSquirrelFirstRun, createSquirrelDo
 /** `downloadPath` once Squirrel has applied a package itself: there is no file of ours to run. */
 const SQUIRREL_APPLIED = '__squirrel__';
 /** Where releases live: the check (electron-updater) and the Windows feed (Squirrel) read the same repository. */
-const GITHUB_REPO = { owner: 'kizuna-ai-lab', repo: 'sokuji' };
+const GITHUB_REPO = { owner: 'transformaiton-ai', repo: 'tnet-live-translator' };
 /** A Setup.exe in the temp directory older than this is a leftover, never a download in progress. */
 const STALE_INSTALLER_AGE_MS = 24 * 60 * 60 * 1000;
 

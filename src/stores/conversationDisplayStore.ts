@@ -39,9 +39,10 @@ interface ConversationDisplayState {
 
 // ──────────── The scheme's colours (exported for popover preset wiring) ────────────
 // The dark set is what the conversation has always been drawn in.
-export const CONVERSATION_DISPLAY_DEFAULT_BG_COLOR = '#1f1f1f';
-export const CONVERSATION_DISPLAY_DEFAULT_SOURCE_TEXT_COLOR = '#9aa0a6';
-export const CONVERSATION_DISPLAY_DEFAULT_TRANSLATION_TEXT_COLOR = '#e8e8e8';
+// Transformaiton: the brand's navy ground and text colours.
+export const CONVERSATION_DISPLAY_DEFAULT_BG_COLOR = '#0a1020';
+export const CONVERSATION_DISPLAY_DEFAULT_SOURCE_TEXT_COLOR = '#93a3c0';
+export const CONVERSATION_DISPLAY_DEFAULT_TRANSLATION_TEXT_COLOR = '#eaf2ff';
 
 export interface ConversationColours {
   bgColor: string;

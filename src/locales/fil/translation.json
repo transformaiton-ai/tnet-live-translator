@@ -61,12 +61,12 @@
     },
     "echoCancellation": "Pag-alis ng Echo",
     "echoCancellationTooltip": {
-      "app": "Sokuji lang — Inaalis ang isinaling boses ng Sokuji kapag nasagap ito ng mikropono. Piliin ito kapag ang mikropono ay virtual cable gaya ng BlackHole.",
+      "app": "TNet Live Translator lang — Inaalis ang isinaling boses ng TNet Live Translator kapag nasagap ito ng mikropono. Piliin ito kapag ang mikropono ay virtual cable gaya ng BlackHole.",
       "browser": "Browser lang — Inaalis ang pinapatugtog ng browser na ito, kasama ang mga tab ng meeting, kapag nasagap ito ng mikropono. Piliin ito kapag ang mikropono ay virtual cable gaya ng BlackHole na nagdadala ng tunog ng ibang app.",
       "all": "Lahat ng tunog — Inaalis din ang pinapatugtog ng ibang app sa speaker, gaya ng meeting app. Ang virtual cable na ginagamit bilang mikropono ay nagdadala mismo ng tunog na iyon, kaya mawawalan ito ng tunog."
     },
     "echoCancellationMode": {
-      "app": "Sokuji lang",
+      "app": "TNet Live Translator lang",
       "browser": "Browser lang",
       "all": "Lahat ng tunog"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "Mga diagnostic log",
     "diagnosticLogsTooltip": "Itinatala ang ginagawa ng app para mailakip mo ito sa isang ulat ng bug. Naka-off bilang default. Habang naka-on, may lalabas na button na “Mga Log” sa title bar, at mananatili itong naka-on pagkatapos mag-restart.",
     "shareUsageData": "Ibahagi ang data ng paggamit",
-    "shareUsageDataLine": "Tulungan kaming pagbutihin ang Sokuji: itinatala kung aling mga page at feature ang ginagamit mo, hindi kailanman ang mga mensahe o iba pang nilalaman.",
+    "shareUsageDataLine": "Tulungan kaming pagbutihin ang TNet Live Translator: itinatala kung aling mga page at feature ang ginagamit mo, hindi kailanman ang mga mensahe o iba pang nilalaman.",
     "appearance": "Itsura",
     "appearanceTooltip": "Kung paano mukhang ang app. Ang “System” ay gumagamit ng light o dark na setting ng operating system.",
     "appearanceMode": {
@@ -368,9 +368,9 @@
     "virtualMicrophone": "Virtual na mikropono",
     "virtualMicrophoneNotice": "Paalala sa Virtual Microphone",
     "iUnderstand": "Naiintindihan ko",
-    "virtualMicWarningTitle": "Ito ay isang virtual na mikropono na ginawa ng Sokuji.",
+    "virtualMicWarningTitle": "Ito ay isang virtual na mikropono na ginawa ng TNet Live Translator.",
     "virtualMicWarningText1": "Huwag piliin ang device na ito dito. Sa halip, gamitin ang virtual na mikroponong ito sa inyong mga video conferencing application (tulad ng Google Meet, Zoom, Microsoft Teams, atbp.) para matanggap ang live na output ng pagsasalin ng pananalita.",
-    "virtualMicWarningText2": "Para gumana nang maayos ang Sokuji, pakipili ang inyong tunay na pisikal na mikropono mula sa listahan.",
+    "virtualMicWarningText2": "Para gumana nang maayos ang TNet Live Translator, pakipili ang inyong tunay na pisikal na mikropono mula sa listahan.",
     "realVoicePassthrough": "Passthrough",
     "passthroughManagedByPushToTranslate": "Sa Push-to-Translate mode, awtomatiko ang passthrough: tumutugtog ito sa 100% volume kapag hindi mo pinipindot nang matagal ang key, at humihinto (ipinapadala sa pagsasalin ang audio) habang pinipindot mo ito.",
     "speechTitle": "Pananalita",
@@ -413,7 +413,7 @@
     "screenRecordingDeniedNotice": "Kailangan ng Pahintulot",
     "screenRecordingDeniedTitle": "Tinanggihan ang Pahintulot sa Screen Recording",
     "screenRecordingDeniedText1": "Kailangan ng Audio ng kausap ang pahintulot sa Screen Recording para makuha ang system audio.",
-    "screenRecordingDeniedText2": "Pumunta sa System Preferences > Privacy & Security > Screen Recording at paganahin ang Sokuji.",
+    "screenRecordingDeniedText2": "Pumunta sa System Preferences > Privacy & Security > Screen Recording at paganahin ang TNet Live Translator.",
     "screenRecordingDeniedText3": "Pagkatapos paganahin ang pahintulot, pakirestart ang app.",
     "turnOnMicrophone": "I-on ang mikropono",
     "turnOffMicrophone": "I-off ang mikropono",
@@ -430,9 +430,9 @@
     "participantFellBackToSystemAudio": "Huminto ang capture ng napiling application, kaya isinasalin na ngayon ang buong system audio. Piliin muli ang application para paliitin ulit ang saklaw.",
     "loopbackMicNotice": "Abiso sa Loopback Input",
     "loopbackMicWarningTitle": "Muling kinukuha ng input na ito ang pinapatugtog ng computer.",
-    "loopbackMicWarningText1": "Ang mga loopback input tulad ng \"Stereo Mix\" o \"Monitor of ...\" na device ay nagre-record ng sariling audio output ng system. Sa session na may isinaling boses ng Sokuji, maririnig at isasalin ng Sokuji ang sarili nito nang paulit-ulit.",
+    "loopbackMicWarningText1": "Ang mga loopback input tulad ng \"Stereo Mix\" o \"Monitor of ...\" na device ay nagre-record ng sariling audio output ng system. Sa session na may isinaling boses ng TNet Live Translator, maririnig at isasalin ng TNet Live Translator ang sarili nito nang paulit-ulit.",
     "loopbackMicWarningText2": "Mananatiling napili ang device kung sinadya ang routing na ito, ngunit para sa normal na paggamit ay pumili ng pisikal na mikropono.",
-    "participantNoAudioYet": "Wala pang audio na dumarating mula sa napiling source. Kung tumutugtog ito at walang naisasalin, payagan ang Sokuji sa System Settings > Privacy & Security > System Audio Recording Only (macOS), pagkatapos ay simulan muli ang session.",
+    "participantNoAudioYet": "Wala pang audio na dumarating mula sa napiling source. Kung tumutugtog ito at walang naisasalin, payagan ang TNet Live Translator sa System Settings > Privacy & Security > System Audio Recording Only (macOS), pagkatapos ay simulan muli ang session.",
     "audioCaptureUnprovenNotice": "Wala pang nakukuha",
     "audioCaptureUnprovenTitle": "Wala pang audio na dumarating mula sa napiling source",
     "audioCaptureUnprovenText1": "Kung tumutugtog ang source at walang naisasalin, malamang na katahimikan ang ibinibigay ng macOS: kailangan ng pahintulot na \"System Audio Recording Only\" para makuha ang audio ng isang app, at kung wala ito ay walang error, katahimikan lang.",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "Hindi naipadala ang verification email. Pakisubukang muli",
     "alreadyVerified": "Na-verify na ang iyong email!",
     "cooldownMessage": "Pakihintay ng {{seconds}} segundo",
-    "checkYourEmail": "Naipadala na ang verification email. Kumpletuhin ang pag-verify sa iyong inbox at bumalik — awtomatikong malalaman ni Sokuji kapag nakumpirma na ito.",
+    "checkYourEmail": "Naipadala na ang verification email. Kumpletuhin ang pag-verify sa iyong inbox at bumalik — awtomatikong malalaman ni TNet Live Translator kapag nakumpirma na ito.",
     "emailVerifiedToast": "Na-verify na ang email",
     "sessionExpired": "Nag-expire na ang iyong session. Mag-sign in ulit.",
     "forgotPassword": "Nakalimutan ang Password?",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "Wika ng Interface",
-    "interfaceLanguageDesc": "Binabago nito ang wika ng mga menu at button ng Sokuji. HINDI nito naaapektuhan kung anong mga wika ang pwede ninyong i-translate.",
+    "interfaceLanguageDesc": "Binabago nito ang wika ng mga menu at button ng TNet Live Translator. HINDI nito naaapektuhan kung anong mga wika ang pwede ninyong i-translate.",
     "translationLanguages": "Mga Wika ng Translation",
     "translationLanguagesDesc": "Piliin kung anong wika ang ginagamit ninyo (Aking wika) at kung anong wika ang gusto ninyong marinig sa translation (Wika ng kausap). Piliin ang \"Awtomatikong Detekta\" kung hindi kayo sigurado kung anong wika ang inyong sasalitain.",
     "yourLanguage": "Aking wika",
     "userAccount": "Account ng User",
     "userAccountTooltip": "Ang mga technical na user ay pwedeng gumamit ng sarili nilang API keys. Ang User Account ay ginawa para sa simplified na setup.",
-    "signInRequired": "Mag-sign up para gamitin ang built-in na serbisyo ng pagsasalin ng Sokuji — hindi kailangan ng API key. Maaari mo ring ipagpatuloy ang paggamit ng sarili mong provider at key.",
+    "signInRequired": "Mag-sign up para gamitin ang built-in na serbisyo ng pagsasalin ng TNet Live Translator — hindi kailangan ng API key. Maaari mo ring ipagpatuloy ang paggamit ng sarili mong provider at key.",
     "targetLanguage": "Wika ng kausap",
     "microphone": "Microphone",
-    "microphoneDesc": "Piliin ang microphone para ma-capture ang inyong pagsasalita. Magsalita sa inyong wika sa microphone na ito, at i-translate ng Sokuji ang lahat ng maririnig niya nang real-time.",
+    "microphoneDesc": "Piliin ang microphone para ma-capture ang inyong pagsasalita. Magsalita sa inyong wika sa microphone na ito, at i-translate ng TNet Live Translator ang lahat ng maririnig niya nang real-time.",
     "swapLanguages": "Palitan ang mga wika",
     "swapNotSpoken": "Hindi binabasa ng serbisyo sa pagsasalita ang mga wikang ito nang pabaligtad.",
     "textOnly": "Teksto lamang",
@@ -639,8 +639,8 @@
       "description": "Nagsasalin ng anumang pares ng wika gamit ang iyong Gemini key"
     },
     "openai_compatible": {
-      "name": "Serbisyong compatible sa OpenAI",
-      "description": "OpenRouter, DeepSeek, Ollama at iba pa, sa address na ilalagay mo"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "Isang lugar para sa lahat · walang key"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "Isama",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "Walang napili",
-      "headerTitle": "Sokuji na pag-export ng usapan",
+      "headerTitle": "TNet Live Translator na pag-export ng usapan",
       "headerSessionStarted": "Nagsimula ang session",
       "headerExported": "Na-export",
       "headerProvider": "Provider",
@@ -1017,7 +1017,7 @@
     "gpuSoftwareOnly": "Hindi available ang GPU acceleration — tumatakbo sa CPU",
     "gpuUnavailable": "Hindi available ang GPU acceleration",
     "gpuSlowWarning": "Gagana pa rin ang mga lokal na modelo, ngunit magiging kapansin-pansing mas mabagal ang transcription at pagsasalin.",
-    "gpuWaylandRemedy": "Sa isang Wayland session, hindi magagamit ng Chromium ang GPU para dito. Ang pagbukas ng Sokuji gamit ang --ozone-platform=x11 ay nagbabalik ng acceleration.",
+    "gpuWaylandRemedy": "Sa isang Wayland session, hindi magagamit ng Chromium ang GPU para dito. Ang pagbukas ng TNet Live Translator gamit ang --ozone-platform=x11 ay nagbabalik ng acceleration.",
     "othersGroup": "Iba pang mga modelo",
     "requiresGpu": "Nangangailangan ng GPU",
     "licenseConsent": {
@@ -1028,7 +1028,7 @@
       "viewLicense": "Tingnan ang buong teksto ng lisensya",
       "nonCommercial": "Pinapayagan lamang ng lisensyang ito ang hindi pangkomersyong paggamit — huwag gamitin ang modelong ito sa anumang komersyal na produkto o serbisyo.",
       "restrictedTerms": "Hindi ito open-source na lisensya. Naglalagay ito ng mga kondisyon sa kung paano magagamit ang modelo at ang output nito — basahin ang buong teksto bago ka umasa rito.",
-      "disclaimer": "Ang Sokuji ay walang kaugnayan sa mga may-akda ng modelo. Hindi opisyal ang integrasyong ito at ibinibigay ito nang walang anumang garantiya.",
+      "disclaimer": "Ang TNet Live Translator ay walang kaugnayan sa mga may-akda ng modelo. Hindi opisyal ang integrasyong ito at ibinibigay ito nang walang anumang garantiya.",
       "attribution": "Pagkilala: {{attribution}}",
       "cancel": "Kanselahin",
       "accept": "Nauunawaan ko — hindi pangkomersyo lamang",
@@ -1174,30 +1174,30 @@
     "linuxMigrateTitle": "Bagong bersyon v{{version}} ay magagamit na"
   },
   "audioSystem": {
-    "pactlMissingBody": "Hindi nahanap ang pactl (mga command-line tool ng PulseAudio), kaya hindi ma-set up ng Sokuji ang virtual na mikropono/speaker nito. I-install ito, pagkatapos ay subukang muli:",
+    "pactlMissingBody": "Hindi nahanap ang pactl (mga command-line tool ng PulseAudio), kaya hindi ma-set up ng TNet Live Translator ang virtual na mikropono/speaker nito. I-install ito, pagkatapos ay subukang muli:",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Hindi ma-set up ng Sokuji ang virtual na mikropono/speaker nito. Tiyaking tumatakbo ang PulseAudio o PipeWire.",
+    "unavailableBody": "Hindi ma-set up ng TNet Live Translator ang virtual na mikropono/speaker nito. Tiyaking tumatakbo ang PulseAudio o PipeWire.",
     "retry": "Subukang muli",
     "retrying": "Sinusubukang muli...",
-    "macDriverNotLoadedBody": "Naka-install ang virtual na mikropono ng Sokuji, pero hindi ito na-load ng macOS, kaya hindi marinig ng mga meeting app ang iyong pagsasalin. Ayusin ito; hihingin ng macOS ang iyong administrator password.",
-    "macRepairFailedBody": "Hindi naibalik ng pag-aayos ang virtual na mikropono. I-restart ang iyong Mac, o i-install muli ang Sokuji mula sa .pkg installer.",
+    "macDriverNotLoadedBody": "Naka-install ang virtual na mikropono ng TNet Live Translator, pero hindi ito na-load ng macOS, kaya hindi marinig ng mga meeting app ang iyong pagsasalin. Ayusin ito; hihingin ng macOS ang iyong administrator password.",
+    "macRepairFailedBody": "Hindi naibalik ng pag-aayos ang virtual na mikropono. I-restart ang iyong Mac, o i-install muli ang TNet Live Translator mula sa .pkg installer.",
     "repair": "Ayusin",
     "repairing": "Inaayos...",
-    "macRepairPrompt": "Gustong ayusin ng Sokuji ang virtual na mikropono nito.",
-    "macDriverUpdateBody": "May bagong bersyon ng virtual microphone ng Sokuji. Dahil dito, magagamit din ito ng mga app tulad ng WhatsApp sa mga tawag. Isara muna ang mga meeting app mo, saka i-update; hihingin ng macOS ang password ng administrator mo.",
-    "macDriverUpdateFailedBody": "Hindi natapos ang pag-update ng virtual microphone. Subukang muli, o i-install muli ang Sokuji gamit ang .pkg installer.",
+    "macRepairPrompt": "Gustong ayusin ng TNet Live Translator ang virtual na mikropono nito.",
+    "macDriverUpdateBody": "May bagong bersyon ng virtual microphone ng TNet Live Translator. Dahil dito, magagamit din ito ng mga app tulad ng WhatsApp sa mga tawag. Isara muna ang mga meeting app mo, saka i-update; hihingin ng macOS ang password ng administrator mo.",
+    "macDriverUpdateFailedBody": "Hindi natapos ang pag-update ng virtual microphone. Subukang muli, o i-install muli ang TNet Live Translator gamit ang .pkg installer.",
     "updateDriver": "I-update",
     "updatingDriver": "Nag-a-update...",
-    "macDriverUpdatePrompt": "Gustong i-update ng Sokuji ang virtual microphone nito."
+    "macDriverUpdatePrompt": "Gustong i-update ng TNet Live Translator ang virtual microphone nito."
   },
   "vbCable": {
     "title": "Ipadinig sa kabilang panig ang salin",
-    "body": "Tinatanggap ng mga meeting app ang binibigkas na salin sa pamamagitan ng virtual na mikropono. Sa Windows, iyon ay ang VB-CABLE, isang libreng driver mula sa VB-Audio. Gumagana ang lahat ng iba pa sa Sokuji kahit wala ito.",
+    "body": "Tinatanggap ng mga meeting app ang binibigkas na salin sa pamamagitan ng virtual na mikropono. Sa Windows, iyon ay ang VB-CABLE, isang libreng driver mula sa VB-Audio. Gumagana ang lahat ng iba pa sa TNet Live Translator kahit wala ito.",
     "install": "I-install ang VB-CABLE",
     "about": "Tungkol sa VB-CABLE",
     "adminOnce": "Hihingi ang Windows ng pahintulot ng administrator nang isang beses.",
     "installingTitle": "Ini-install ang VB-CABLE…",
-    "installingBody": "Aprubahan ang prompt ng Windows, pagkatapos ay i-click ang \"Install Driver\" sa window ng VB-CABLE. Makikilala ito ng Sokuji sa sandaling ma-install.",
+    "installingBody": "Aprubahan ang prompt ng Windows, pagkatapos ay i-click ang \"Install Driver\" sa window ng VB-CABLE. Makikilala ito ng TNet Live Translator sa sandaling ma-install.",
     "installingBusy": "Ini-install…",
     "failedTitle": "Hindi na-install ang VB-CABLE",
     "failedBody": "Kinansela o hindi natapos ang pag-install. Subukang muli, o i-install ito mismo mula sa website ng VB-Audio.",
@@ -1210,7 +1210,7 @@
     "storeStep3": "I-click ang \"Install Driver\", pagkatapos ay i-restart ang iyong PC.",
     "openWebsite": "Buksan ang website ng VB-Audio",
     "checkAgain": "Suriin muli",
-    "picksUp": "Awtomatiko itong makikilala ng Sokuji kapag na-install na.",
+    "picksUp": "Awtomatiko itong makikilala ng TNet Live Translator kapag na-install na.",
     "notNow": "Hindi ngayon"
   },
   "subtitle": {
@@ -1307,7 +1307,7 @@
     "previewChargedToBalance": "Ang pag-preview ay gumagawa ng maikling sample at sinisingil sa balanse ng iyong account.",
     "previewFailed": "Hindi ma-synthesize ang preview para sa boses na ito.",
     "renameFailed": "Hindi mapalitan ang pangalan ng boses na ito.",
-    "recordStartFailed": "Hindi masimulan ang pag-record. Tiyaking may nakakonektang mikropono at pinapayagan ang Sokuji na gamitin ito.",
+    "recordStartFailed": "Hindi masimulan ang pag-record. Tiyaking may nakakonektang mikropono at pinapayagan ang TNet Live Translator na gamitin ito.",
     "previewLanguageUnsupported": "Ang modelong ito ay walang sample na pangungusap sa wikang kaya nitong sabihin.",
     "previewNeedsBalance": "Mag-top up ng iyong balanse para i-preview ang boses na ito.",
     "previewNeedsSessionStopped": "Tapusin ang session para i-preview ang boses na ito.",
@@ -1417,10 +1417,10 @@
     "defaultVoice": "Default na boses"
   },
   "echoNotice": {
-    "ttsEcho": "Ibinabalik ng iyong speaker ang isinaling boses ng Sokuji sa mikropono.",
+    "ttsEcho": "Ibinabalik ng iyong speaker ang isinaling boses ng TNet Live Translator sa mikropono.",
     "meetingEcho": "Umaabot sa mikropono ang audio ng meeting mula sa iyong speaker.",
     "farEndEcho": "Ini-echo ng device ng isang kalahok ang iyong salin pabalik sa meeting.",
-    "selfCapture": "Kinukuha ng pinagmulan ng audio ng kausap ang sariling audio ng Sokuji.",
+    "selfCapture": "Kinukuha ng pinagmulan ng audio ng kausap ang sariling audio ng TNet Live Translator.",
     "routingLoop": "Direktang kinukuha ng napiling input device ang playback ng computer na ito.",
     "actionHeadphones": "Mapuputol ang loop kapag gumamit ng headphones.",
     "actionAskRemote": "Pakiusapan ang kalahok na iyon na gumamit ng headphones.",
@@ -1442,7 +1442,7 @@
     "clearAllKeepsPicks": "Naaalala ang mga napili mo at babalik ang mga ito kapag na-download muli ang mga modelo."
   },
   "setup": {
-    "title": "Pag-setup ng Sokuji",
+    "title": "Pag-setup ng TNet Live Translator",
     "stepOf": "Hakbang {{current}} sa {{total}}",
     "back": "Bumalik",
     "next": "Susunod",
@@ -1452,7 +1452,7 @@
     "rerun": "Patakbuhin muli ang setup",
     "steps": {
       "language": {
-        "title": "Anong wika ang gagamitin ng Sokuji sa pakikipag-usap sa inyo?",
+        "title": "Anong wika ang gagamitin ng TNet Live Translator sa pakikipag-usap sa inyo?",
         "desc": "Ito ang wika ng mga menu at button. Pipiliin ninyo ang mga wikang isasalin sa isa't isa mamaya.",
         "label": "Wika ng Interface"
       },
@@ -1534,7 +1534,7 @@
       },
       "offline": {
         "title": "Walang key na kailangan",
-        "desc": "Libre. Tumatakbo ang pagkilala sa computer na ito; Bing ang gamit sa salin at Edge sa pagsasalita, mga online na serbisyo ng Microsoft.",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "Kailangan munang i-download sa disk ang isang model para sa pagkilala. Maayos ito kapag may GPU; kapansin-pansing mas mabagal kung CPU lang.",
         "native": "Native na engine — mas mabilis, ginagamit ang GPU ninyo kung available.",
         "wasm": "In-app na engine — gumagana kahit saan, mas mabagal."
@@ -1562,14 +1562,14 @@
       "createAccount": "Gumawa ng Account",
       "signedIn": "Naka-sign in na. Maaari na kayong magpatuloy.",
       "managedDesc": "Mag-sign up gamit ang inyong email address at i-verify ito mula sa inyong inbox; makakakuha ng trial credit ang mga na-verify na account. Pagkatapos, mag-top up ng inyong balanse at magbayad lamang para sa ginamit ninyo.",
-      "offlineNotice": "Dina-download ang model ng pagkilala pagkatapos ng setup, mula sa Mga Setting → Mga lokal na model at storage. Bing ang gamit sa salin at Edge sa pagsasalita: walang ida-download at walang account; ipinapadala sa Microsoft ang tekstong isasalin at ang salin na babasahin.",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "Maidadagdag mo ang key sa ibang pagkakataon sa Mga Setting → Mga account at key. Naka-lock ang Simulan hanggang ma-validate ito.",
       "pendingSignIn": "Maaari kayong mag-sign in mamaya mula sa account button. Mananatiling naka-lock ang Start hanggang doon.",
       "ownKeyDesc": "Naka-imbak ang key na ito sa device na ito lamang, at direktang tumatawag ang app sa provider mula rito — hindi ito umaabot sa Kizuna AI. Nagbabayad kayo sa provider para sa ginamit ninyo.",
       "guide": "Paano makuha ang key na ito",
       "verifyEmail": "Naka-sign in na. Buksan ang link na ipinadala namin sa inyong email para i-verify ang inyong address — makukuha ang trial credit kapag nagawa na ninyo ito.",
       "onFile": "Mayroon nang naka-save na key — iwanan itong blangko para mapanatili ito.",
-      "offlineHardware": "Maayos ang Sokuji kapag may GPU at sapat na VRAM; kapansin-pansing mas mabagal kung CPU lang.",
+      "offlineHardware": "Maayos ang TNet Live Translator kapag may GPU at sapat na VRAM; kapansin-pansing mas mabagal kung CPU lang.",
       "openaiOneKey": "Itong iisang key ang gamit ng OpenAI Realtime, Translate at Live.",
       "baseUrl": "Address",
       "baseUrlPlaceholder": "Address, gaya ng https://openrouter.ai/api/v1",
@@ -1600,7 +1600,7 @@
     "steps": {
       "welcome": {
         "title": "Naka-set up na kayo",
-        "content": "Naka-configure na ang Sokuji para sa inyong scenario. Narito ang maikling paligid-ligid — aabutin ito ng wala pang isang minuto."
+        "content": "Naka-configure na ang TNet Live Translator para sa inyong scenario. Narito ang maikling paligid-ligid — aabutin ito ng wala pang isang minuto."
       },
       "mode-picker": {
         "title": "Mode ng pagsasalin",
@@ -1611,7 +1611,7 @@
       },
       "microphone": {
         "title": "Ang inyong mikropono",
-        "content": "Dito pumapasok ang inyong pagsasalita. Ang default ng system ay napili na. Huwag piliin ang virtual na mikropono ng Sokuji — iyon ay para sa inyong meeting app."
+        "content": "Dito pumapasok ang inyong pagsasalita. Ang default ng system ay napili na. Huwag piliin ang virtual na mikropono ng TNet Live Translator — iyon ay para sa inyong meeting app."
       },
       "monitor": {
         "title": "Marinig ang sarili ninyong isinalin",
@@ -1620,15 +1620,15 @@
       "output-routing": {
         "title": "Paano kayo naririnig ng kabilang panig",
         "content": "Napupunta ang inyong isinaling boses sa isang virtual na mikropono; piliin ito bilang mic sa inyong meeting app.",
-        "content_extension": "Sa Google Meet, Zoom, o Teams, piliin ang \"Sokuji Virtual Microphone\" bilang inyong mikropono. Awtomatikong idinaragdag ito ng Sokuji sa mga suportadong meeting site.",
-        "content_electronLinux": "Gumawa ang Sokuji ng virtual na mikropono sa system na ito: Sokuji_Virtual_Mic. Sa inyong meeting app, gaya ng Teams, Zoom o Google Meet, piliin ito bilang mikropono.",
-        "content_electronOther": "Ipinapasa ng Sokuji ang salin ninyo sa virtual na mikropono nito: CABLE Output (VB-Audio Virtual Cable) sa Windows, SokujiVirtualAudio sa macOS. Sa inyong meeting app, gaya ng Teams, Zoom o Google Meet, piliin ito bilang mikropono."
+        "content_extension": "Sa Google Meet, Zoom, o Teams, piliin ang \"TNet Live Translator Virtual Microphone\" bilang inyong mikropono. Awtomatikong idinaragdag ito ng TNet Live Translator sa mga suportadong meeting site.",
+        "content_electronLinux": "Gumawa ang TNet Live Translator ng virtual na mikropono sa system na ito: TNet Live Translator_Virtual_Mic. Sa inyong meeting app, gaya ng Teams, Zoom o Google Meet, piliin ito bilang mikropono.",
+        "content_electronOther": "Ipinapasa ng TNet Live Translator ang salin ninyo sa virtual na mikropono nito: CABLE Output (VB-Audio Virtual Cable) sa Windows, TNet Live TranslatorVirtualAudio sa macOS. Sa inyong meeting app, gaya ng Teams, Zoom o Google Meet, piliin ito bilang mikropono."
       },
       "participant-source": {
         "title": "Ang boses ng kabilang panig",
-        "content": "Dito nakikinig ang Sokuji sa kabilang panig.",
+        "content": "Dito nakikinig ang TNet Live Translator sa kabilang panig.",
         "content_electron": "Piliin ang app na isasalin, o ang lahat ng system audio. Patuloy na tumutugtog ang kanilang orihinal na boses gaya ng dati.",
-        "content_extension": "Isinasalin ng Sokuji ang audio ng kasalukuyang tab. Patuloy na tumutugtog ang kanilang orihinal na boses gaya ng dati."
+        "content_extension": "Isinasalin ng TNet Live Translator ang audio ng kasalukuyang tab. Patuloy na tumutugtog ang kanilang orihinal na boses gaya ng dati."
       },
       "subtitle": {
         "title": "Subtitle mode",
@@ -1692,7 +1692,7 @@
     "lineup_face_to_face_apart": "Kailangan ng “Magkaharap” ng iisang serbisyo para sa transkripsyon at pagsasalin. Piliin din ang {{provider}} para sa pagsasalin, o itakda ang “Nasaan ang kausap” sa “Nasa meeting”.",
     "lineup_not_transcribing_alone": "Naka-off ang “Isalin” (transkripsyon lang), at hindi kayang mag-transcribe nang mag-isa ng {{provider}}. Pumili ng ibang serbisyo para sa transkripsyon, o i-on muli ang “Isalin”.",
     "lineup_face_to_face_transcribing_only": "Hindi available ang transkripsyon lang nang magkaharap. I-on muli ang “Isalin”, o ipasali ang kausap mula sa isang meeting.",
-    "session_in_use": "May ibang window o device na gumagamit ng account na ito. Ihinto roon ang session, o kung biglang nagsara ang Sokuji, subukang muli pagkalipas ng isang minuto.",
+    "session_in_use": "May ibang window o device na gumagamit ng account na ito. Ihinto roon ang session, o kung biglang nagsara ang TNet Live Translator, subukang muli pagkalipas ng isang minuto.",
     "previous_session_ending": "Tinatapos pa ang iyong nakaraang session. Pakisubukang muli pagkalipas ng isang minuto.",
     "app_capture_lost_using_system_audio": "Huminto ang capture ng app, kaya isinasalin na ngayon ang buong system audio.",
     "app_capture_monitor_missing": "Hindi nagsimula ang capture ng app, kaya isinasalin na ngayon ang buong system audio.",
@@ -1717,14 +1717,14 @@
     "turn_detection_unavailable": "Hindi masimulan ang pagtukoy ng turn: {{detail}}",
     "local_models_missing": "Mangyaring i-download ang mga kinakailangang modelo sa Mga Setting para makapagsimula.",
     "no_microphone": "I-configure ang mga device para sa mode na ito upang magsimula.",
-    "silent_no_permission": "Wala pang audio na dumarating mula sa napiling source. Kung tumutugtog ito at walang naisasalin, payagan ang Sokuji sa System Settings > Privacy & Security > System Audio Recording Only (macOS), pagkatapos ay simulan muli ang session.",
+    "silent_no_permission": "Wala pang audio na dumarating mula sa napiling source. Kung tumutugtog ito at walang naisasalin, payagan ang TNet Live Translator sa System Settings > Privacy & Security > System Audio Recording Only (macOS), pagkatapos ay simulan muli ang session.",
     "loopback_denied": "Kailangan ng Audio ng kausap ang pahintulot sa Screen Recording para makuha ang system audio.",
     "mic_lost_using_other": "Nadiskonekta ang mikroponong “{{lost}}”, kaya “{{device}}” na ang ginagamit.",
     "mic_lost_waiting": "Nadiskonekta ang mikropono. Magpapatuloy ang pagsasalin ng iyong pananalita kapag may nakakonektang mikropono.",
     "mic_now_using": "Ginagamit na ngayon ang mikroponong “{{device}}”.",
     "mic_in_use": "Ginagamit ng {{apps}} ang mikroponong “{{device}}”. Isara ang {{apps}} at magsimula ulit, o pumili ng ibang mikropono.",
     "mic_unreadable": "Hindi mabuksan ng Windows ang mikroponong “{{device}}”. Maaaring ginagamit ito ng ibang app, o hindi na tumutugon ang driver nito. Isara ang mga app na gumagamit nito o ikonekta itong muli, pagkatapos ay magsimula ulit.",
-    "mic_blocked": "Hindi pinapayagan ng Windows ang Sokuji na gamitin ang mikropono. I-on ang access sa mikropono para sa mga desktop app sa Settings › Privacy & security › Microphone, pagkatapos ay magsimula ulit.",
+    "mic_blocked": "Hindi pinapayagan ng Windows ang TNet Live Translator na gamitin ang mikropono. I-on ang access sa mikropono para sa mga desktop app sa Settings › Privacy & security › Microphone, pagkatapos ay magsimula ulit.",
     "speaker_tts_missing": "Teksto lang ang salin na naririnig ng kabilang panig: walang modelo ng pananalita na nagsasalita ng {{target}}.",
     "participant_tts_missing": "Teksto lang ang salin na naririnig ko: walang modelo ng pananalita na nagsasalita ng {{target}}.",
     "participant_tts_over_budget": "Teksto lang ang salin na naririnig ko: kulang ang memory para i-load din ang modelo ng pananalita ng kabilang panig.",
@@ -1740,8 +1740,8 @@
     "not_org_member_unnamed": "Wala ka na sa iyong organisasyon.",
     "org_wallet_frozen": "Naka-pause ang account ng {{organization}}. Makipag-ugnayan sa may-ari nito, o gamitin ang sarili mong balanse.",
     "org_wallet_frozen_unnamed": "Naka-pause ang account ng organisasyon. Makipag-ugnayan sa may-ari nito, o gamitin ang sarili mong balanse.",
-    "org_wallet_frozen_owner": "Naka-pause ang account ng {{organization}}. Makipag-ugnayan sa suporta ng Sokuji, o gamitin ang sarili mong balanse.",
-    "org_wallet_frozen_owner_unnamed": "Naka-pause ang account ng organisasyon. Makipag-ugnayan sa suporta ng Sokuji, o gamitin ang sarili mong balanse.",
+    "org_wallet_frozen_owner": "Naka-pause ang account ng {{organization}}. Makipag-ugnayan sa suporta ng TNet Live Translator, o gamitin ang sarili mong balanse.",
+    "org_wallet_frozen_owner_unnamed": "Naka-pause ang account ng organisasyon. Makipag-ugnayan sa suporta ng TNet Live Translator, o gamitin ang sarili mong balanse.",
     "model_missing": "Hindi iniaalok ng serbisyo ang modelong ito: {{detail}}",
     "quota": "Wala nang credit ang account sa serbisyo: {{detail}}",
     "text_model_unset": "Pumili ng modelo para sa pagsasalin, o i-type ang pangalan nito, sa “Session at audio”.",
@@ -1751,7 +1751,7 @@
     "saved_to_history_audio": "Na-save sa Kasaysayan: puwede mo itong i-play muli, tingnan ang transcript at magsulat ng mga tala."
   },
   "viewer": {
-    "title": "Mga subtitle ng Sokuji",
+    "title": "Mga subtitle ng TNet Live Translator",
     "connecting": "Kumokonekta…",
     "original": "Orihinal",
     "enter": {
@@ -1809,7 +1809,7 @@
     },
     "shortcuts": "+ − laki ng teksto · B parehong wika · F fullscreen · End bumalik sa live",
     "transcript": {
-      "header": "Mga subtitle ng Sokuji, na-save noong {{time}}"
+      "header": "Mga subtitle ng TNet Live Translator, na-save noong {{time}}"
     },
     "present": {
       "title": "Basahin ang mga subtitle sa phone o computer mo",
@@ -1822,7 +1822,7 @@
       "androidChrome": "Hindi mabuksan sa Chrome sa Android? Payagan ito sa Settings → Apps → Chrome → Permissions → Nearby devices.",
       "watching": "Nanonood: {{count}}",
       "fullscreen": "Fullscreen",
-      "windowTitle": "Projector page ng Sokuji",
+      "windowTitle": "Projector page ng TNet Live Translator",
       "ended": "Tapos na ang pagbabahagi"
     }
   },
@@ -1831,7 +1831,7 @@
     "buttonActive": "Ibinabahagi ang subtitle: {{count}} ang nanonood",
     "intro": "Hayaang mabasa ng mga tao sa parehong network ang mga subtitle at salin dito sa kanilang phone o computer.",
     "enable": "Ibahagi ang subtitle",
-    "firewallNote": "Maaaring itanong ng Windows kung puwedeng gamitin ng Sokuji ang network. Piliin ang Private networks.",
+    "firewallNote": "Maaaring itanong ng Windows kung puwedeng gamitin ng TNet Live Translator ang network. Piliin ang Private networks.",
     "address": "Address",
     "copy": "Kopyahin",
     "copied": "Nakopya",
@@ -1854,7 +1854,7 @@
     "openPresent": "Buksan ang projector page",
     "stop": "Itigil ang pagbabahagi",
     "stopNote": "Makikita sa page ng mga nanonood na tapos na ang pagbabahagi.",
-    "warnNoViewers": "Dalawang minuto na pero wala pang device na nakakonekta. Maaaring hinaharangan ng network na ito ang pag-uugnayan ng mga device (ganito ang guest Wi‑Fi at ilang network ng kumpanya), o may firewall na humaharang sa Sokuji. Tiyaking nasa parehong network ang lahat at ang computer na ito, payagan ang Sokuji sa private networks sa Windows, o gumamit ng hotspot ng phone o sarili mong router.",
+    "warnNoViewers": "Dalawang minuto na pero wala pang device na nakakonekta. Maaaring hinaharangan ng network na ito ang pag-uugnayan ng mga device (ganito ang guest Wi‑Fi at ilang network ng kumpanya), o may firewall na humaharang sa TNet Live Translator. Tiyaking nasa parehong network ang lahat at ang computer na ito, payagan ang TNet Live Translator sa private networks sa Windows, o gumamit ng hotspot ng phone o sarili mong router.",
     "warnAddressChanged": "Nagbago ang network. {{address}} na ang address: ipadala muli ang link o buksan muli ang projector page.",
     "errorPortsBusy": "Hindi masimulan ang pagbabahagi: ginagamit na ang lahat ng port 7788–7797.",
     "errorListen": "Hindi masimulan ang pagbabahagi: {{reason}}"
@@ -1882,11 +1882,11 @@
       "none": "Walang nakitang window o screen na puwedeng i-share.",
       "minimizedHint": "Hindi maibabahagi ang naka-minimize na window: ibalik ang window, saka i-refresh.",
       "deniedTitle": "Kailangan ang pahintulot sa Screen Recording",
-      "deniedText": "Hindi pinapayagan ng macOS na makita ng Sokuji ang screen. Nangyayari rin ito kapag naka-on ang Sokuji sa System Settings, kung ang pahintulot na iyon ay ibinigay sa mas lumang bersyon.",
+      "deniedText": "Hindi pinapayagan ng macOS na makita ng TNet Live Translator ang screen. Nangyayari rin ito kapag naka-on ang TNet Live Translator sa System Settings, kung ang pahintulot na iyon ay ibinigay sa mas lumang bersyon.",
       "openSettings": "Buksan ang System Settings",
       "reask": "Tanungin muli ang macOS",
-      "askedText": "Payagan ang Sokuji kapag nagtanong ang macOS, o i-on ito sa System Settings. Ilalapat lang ng macOS ang pahintulot pagkatapos i-restart ang Sokuji.",
-      "restart": "I-restart ang Sokuji",
+      "askedText": "Payagan ang TNet Live Translator kapag nagtanong ang macOS, o i-on ito sa System Settings. Ilalapat lang ng macOS ang pahintulot pagkatapos i-restart ang TNet Live Translator.",
+      "restart": "I-restart ang TNet Live Translator",
       "refresh": "I-refresh",
       "cancel": "Magsimula nang walang konteksto ng screen",
       "nothingVisible": "Walang ipinapakita ngayon ang lugar na pinili mo. Pumili ng iba, o magsimula nang walang konteksto ng screen.",
@@ -2042,8 +2042,8 @@
         "key": "Key",
         "held": "Kapag pinipindot",
         "notHeld": "Kapag hindi pinipindot",
-        "talkHeld": "Nakikinig ang Sokuji; pagbitaw mo, isinasalin ang bahaging iyon at naririnig ng kabilang panig ang salin. Kapag naka-on ang Passthrough, naririnig din ng kabilang panig ang sarili mong boses, nang mahina.",
-        "talkNotHeld": "Hindi nakikinig ang Sokuji; walang anuman sa sinasabi mo ang naisasalin o nakararating sa kabilang panig.",
+        "talkHeld": "Nakikinig ang TNet Live Translator; pagbitaw mo, isinasalin ang bahaging iyon at naririnig ng kabilang panig ang salin. Kapag naka-on ang Passthrough, naririnig din ng kabilang panig ang sarili mong boses, nang mahina.",
+        "talkNotHeld": "Hindi nakikinig ang TNet Live Translator; walang anuman sa sinasabi mo ang naisasalin o nakararating sa kabilang panig.",
         "translateHeld": "Isinasalin ang sinasabi mo; ang salin lang ang naririnig ng kabilang panig, hindi ang sarili mong boses.",
         "translateNotHeld": "Diretsong napupunta sa kabilang panig ang sarili mong boses, walang salin.",
         "change": "Palitan",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "Nakita sa mga tala",
     "foundInTitle": "Nakita sa pamagat",
     "unavailable": "Hindi mabuksan ang Kasaysayan.",
-    "unavailableNewer": "Isinulat ang Kasaysayang ito ng mas bagong bersyon ng Sokuji. I-update ang Sokuji para mabuksan ito.",
+    "unavailableNewer": "Isinulat ang Kasaysayang ito ng mas bagong bersyon ng TNet Live Translator. I-update ang TNet Live Translator para mabuksan ito.",
     "failed": "Hindi iyon gumana. Subukan ulit.",
     "me": "Ako",
     "other": "Kausap",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "Naka-freeze ang wallet mo sa Kizuna AI.",
       "not-member": "Hindi ka na miyembro ng organisasyong nagbabayad para sa Kizuna AI.",
       "too-large": "Masyadong mahaba ang record na ito para makasulat ang Kizuna AI ng mga tala mula rito.",
-      "update-required": "I-update ang Sokuji para makasulat ng mga tala gamit ang Kizuna AI.",
+      "update-required": "I-update ang TNet Live Translator para makasulat ng mga tala gamit ang Kizuna AI.",
       "other": "Tinanggihan ng serbisyo ng tala ang kahilingan."
     },
     "notesLatestFailed": "Hindi naisulat ang huling pagtatangka: {{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "Subukan ang mga feature na ito",
-      "subtitle": "Mabubuksan muli anumang oras sa Mga Setting → Pangkalahatan · Sokuji {{version}}",
+      "subtitle": "Mabubuksan muli anumang oras sa Mga Setting → Pangkalahatan · TNet Live Translator {{version}}",
       "liveNotes": "Live na tala. Habang nagmi-meeting ka, itinatala ng kanang bahagi ang mahahalagang punto, mga desisyon at mga gagawin.",
       "setUpLiveNotes": "I-set up ang live na tala",
       "import": "Mag-import ng recording. Gawing teksto ang recording o video na mayroon ka na, saka magsulat ng mga tala.",
       "seeAll": "Tingnan ang lahat ng update",
-      "beta": "Sokuji sa iyong telepono (beta). Bukas para sa {{platforms}}. Para lang sa hosted na serbisyo ng Kizuna AI."
+      "beta": "TNet Live Translator sa iyong telepono (beta). Bukas para sa {{platforms}}. Para lang sa hosted na serbisyo ng Kizuna AI."
     },
     "reopen": {
       "name": "Mga pagpapakilala sa feature",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "Paano sumali",
-      "title": "Sokuji sa iyong telepono (beta)",
+      "title": "TNet Live Translator sa iyong telepono (beta)",
       "line": "I-scan gamit ang iyong telepono para buksan ang pahina ng pagsali. Para lang sa hosted na serbisyo ng Kizuna AI; mag-sign in gamit ang parehong account.",
       "qr": "QR code ng pahina ng pagsali",
       "iosSteps": "1. I-install ang TestFlight mula sa App Store. 2. Buksan ang link ng imbitasyon at sundin ang mga tagubilin.",
@@ -2582,7 +2582,7 @@
       "copy": "Kopyahin ang link",
       "copied": "Nakopya"
     },
-    "betaHint": "Bukas na para sa pagsubok ang Sokuji para sa {{platforms}} (para lang sa hosted na serbisyo ng Kizuna AI).",
+    "betaHint": "Bukas na para sa pagsubok ang TNet Live Translator para sa {{platforms}} (para lang sa hosted na serbisyo ng Kizuna AI).",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

@@ -127,9 +127,9 @@ function staleInstallers(entries, { now, maxAgeMs }) {
     .map((e) => e.name);
 }
 
-/** Whether a file name is one of our Setup executables (CI names them `Sokuji-<version>.Setup.exe`). */
+/** Whether a file name is one of our Setup executables (CI names them `TNetLiveTranslator-<version>.Setup.exe`). */
 function isInstallerName(name) {
-  return /^Sokuji-.*\.Setup\.exe$/i.test(name);
+  return /^TNetLiveTranslator-.*[ .]Setup\.exe$/i.test(name);
 }
 
 module.exports = { verifyDownloadedInstaller, installerLaunchCommand, staleInstallers, isInstallerName, describesInstaller, HELPER_MAX_WAIT_MS };

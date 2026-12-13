@@ -61,12 +61,12 @@
     },
     "echoCancellation": "Yankı Giderme",
     "echoCancellationTooltip": {
-      "app": "Yalnızca Sokuji — Mikrofon Sokuji'nin çevrilmiş konuşmasını alırsa onu kaldırır. Mikrofon BlackHole gibi sanal bir kablo ise bunu seçin.",
+      "app": "Yalnızca TNet Live Translator — Mikrofon TNet Live Translator'nin çevrilmiş konuşmasını alırsa onu kaldırır. Mikrofon BlackHole gibi sanal bir kablo ise bunu seçin.",
       "browser": "Yalnızca tarayıcı — Mikrofon bu tarayıcının çaldığı sesleri (toplantı sekmeleri dahil) alırsa onları kaldırır. Mikrofon, başka bir uygulamanın sesini taşıyan BlackHole gibi sanal bir kablo ise bunu seçin.",
       "all": "Tüm sesler — Toplantı uygulaması gibi diğer uygulamaların hoparlörden çaldığı sesleri de kaldırır. Mikrofon olarak kullanılan sanal kablo tam olarak bu sesi taşıdığından sessiz kalır."
     },
     "echoCancellationMode": {
-      "app": "Yalnızca Sokuji",
+      "app": "Yalnızca TNet Live Translator",
       "browser": "Yalnızca tarayıcı",
       "all": "Tüm sesler"
     },
@@ -114,7 +114,7 @@
     "diagnosticLogs": "Tanılama günlükleri",
     "diagnosticLogsTooltip": "Uygulamanın ne yaptığını kaydeder, böylece bir hata raporuna ekleyebilirsiniz. Varsayılan olarak kapalıdır. Açıkken başlık çubuğunda “Günlükler” düğmesi görünür ve ayar yeniden başlatmadan sonra da açık kalır.",
     "shareUsageData": "Kullanım verilerini paylaş",
-    "shareUsageDataLine": "Sokuji’yi geliştirmemize yardım edin: Hangi sayfaları ve özellikleri kullandığınızı kaydeder, mesajları veya diğer içerikleri asla kaydetmez.",
+    "shareUsageDataLine": "TNet Live Translator’yi geliştirmemize yardım edin: Hangi sayfaları ve özellikleri kullandığınızı kaydeder, mesajları veya diğer içerikleri asla kaydetmez.",
     "appearance": "Görünüm",
     "appearanceTooltip": "Uygulamanın görünümü. “Sistem” işletim sisteminin açık veya koyu ayarını kullanır.",
     "appearanceMode": {
@@ -368,9 +368,9 @@
     "virtualMicrophone": "Sanal mikrofon",
     "virtualMicrophoneNotice": "Sanal Mikrofon Uyarısı",
     "iUnderstand": "Anladım",
-    "virtualMicWarningTitle": "Bu, Sokuji tarafından oluşturulan bir sanal mikrofondur.",
+    "virtualMicWarningTitle": "Bu, TNet Live Translator tarafından oluşturulan bir sanal mikrofondur.",
     "virtualMicWarningText1": "Lütfen burada bu cihazı seçmeyin. Bunun yerine, canlı konuşma çevirisi çıktısını almak için bu sanal mikrofonu video konferans uygulamalarınızda (Google Meet, Zoom, Microsoft Teams vb.) kullanın.",
-    "virtualMicWarningText2": "Sokuji'nin düzgün çalışması için lütfen listeden gerçek fiziksel mikrofonunuzu seçin.",
+    "virtualMicWarningText2": "TNet Live Translator'nin düzgün çalışması için lütfen listeden gerçek fiziksel mikrofonunuzu seçin.",
     "realVoicePassthrough": "Doğrudan geçiş",
     "passthroughManagedByPushToTranslate": "Bas-Çevir modunda ses geçişi otomatik yönetilir: tuşu basılı tutmadığınızda %100 ses düzeyinde geçer, tuşu basılı tuttuğunuzda ise kayıt ve çeviri yapılır (geçiş olmaz).",
     "speechTitle": "Konuşma",
@@ -413,7 +413,7 @@
     "screenRecordingDeniedNotice": "İzin Gerekli",
     "screenRecordingDeniedTitle": "Ekran Kaydı İzni Reddedildi",
     "screenRecordingDeniedText1": "Karşı tarafın sesi, sistem sesini yakalamak için Ekran Kaydı izni gerektirir.",
-    "screenRecordingDeniedText2": "Lütfen Sistem Tercihleri > Gizlilik ve Güvenlik > Ekran Kaydı bölümüne gidip Sokuji'yi etkinleştirin.",
+    "screenRecordingDeniedText2": "Lütfen Sistem Tercihleri > Gizlilik ve Güvenlik > Ekran Kaydı bölümüne gidip TNet Live Translator'yi etkinleştirin.",
     "screenRecordingDeniedText3": "İzni etkinleştirdikten sonra lütfen uygulamayı yeniden başlatın.",
     "turnOnMicrophone": "Mikrofonu aç",
     "turnOffMicrophone": "Mikrofonu kapat",
@@ -430,9 +430,9 @@
     "participantFellBackToSystemAudio": "Seçili uygulamanın yakalaması durdu, bu yüzden artık tüm sistem sesi çevriliyor. Kapsamı yeniden daraltmak için uygulamayı tekrar seçin.",
     "loopbackMicNotice": "Loopback Girişi Bildirimi",
     "loopbackMicWarningTitle": "Bu giriş, bilgisayarın çaldığı sesi yeniden yakalar.",
-    "loopbackMicWarningText1": "\"Stereo Mix\" veya \"Monitor of ...\" gibi loopback girişleri sistemin kendi ses çıkışını kaydeder. Sokuji'nin çevrilmiş sesini içeren bir oturumda Sokuji kendini duyar ve döngü hâlinde çevirir.",
+    "loopbackMicWarningText1": "\"Stereo Mix\" veya \"Monitor of ...\" gibi loopback girişleri sistemin kendi ses çıkışını kaydeder. TNet Live Translator'nin çevrilmiş sesini içeren bir oturumda TNet Live Translator kendini duyar ve döngü hâlinde çevirir.",
     "loopbackMicWarningText2": "Bu yönlendirme kasıtlıysa aygıt seçili kalır, ancak normal kullanım için lütfen fiziksel bir mikrofon seçin.",
-    "participantNoAudioYet": "Seçilen kaynaktan henüz ses gelmedi. Kaynak oynatılıyor ve hiçbir şey çevrilmiyorsa Sistem Ayarları > Gizlilik ve Güvenlik > Yalnızca Sistem Sesi Kaydı (macOS) altında Sokuji'ye izin verin, ardından oturumu yeniden başlatın.",
+    "participantNoAudioYet": "Seçilen kaynaktan henüz ses gelmedi. Kaynak oynatılıyor ve hiçbir şey çevrilmiyorsa Sistem Ayarları > Gizlilik ve Güvenlik > Yalnızca Sistem Sesi Kaydı (macOS) altında TNet Live Translator'ye izin verin, ardından oturumu yeniden başlatın.",
     "audioCaptureUnprovenNotice": "Henüz hiçbir şey yakalanmadı",
     "audioCaptureUnprovenTitle": "Seçilen kaynaktan henüz ses gelmedi",
     "audioCaptureUnprovenText1": "Kaynak oynatılıyor ve hiçbir şey çevrilmiyorsa macOS büyük olasılıkla sessizlik iletiyordur: bir uygulamayı yakalamak \"Yalnızca Sistem Sesi Kaydı\" iznini gerektirir ve bu izin olmadan hata oluşmaz, yalnızca sessizlik olur.",
@@ -487,7 +487,7 @@
     "verificationEmailFailed": "Doğrulama e-postası gönderilemedi. Lütfen tekrar deneyin",
     "alreadyVerified": "E-postanız zaten doğrulandı!",
     "cooldownMessage": "Lütfen {{seconds}} saniye bekleyin",
-    "checkYourEmail": "Doğrulama e-postası gönderildi. Gelen kutunuzdan doğrulamayı tamamlayıp geri dönün — Sokuji bunu otomatik olarak algılar.",
+    "checkYourEmail": "Doğrulama e-postası gönderildi. Gelen kutunuzdan doğrulamayı tamamlayıp geri dönün — TNet Live Translator bunu otomatik olarak algılar.",
     "emailVerifiedToast": "E-posta doğrulandı",
     "sessionExpired": "Oturumunuzun süresi doldu. Lütfen tekrar oturum açın.",
     "forgotPassword": "Şifrenizi mi unuttunuz?",
@@ -511,16 +511,16 @@
   },
   "simpleConfig": {
     "interfaceLanguage": "Arayüz Dili",
-    "interfaceLanguageDesc": "Bu, Sokuji'nin menülerinin ve düğmelerinin dilini değiştirir. Çeviri yapabileceğiniz dilleri ETKİLEMEZ.",
+    "interfaceLanguageDesc": "Bu, TNet Live Translator'nin menülerinin ve düğmelerinin dilini değiştirir. Çeviri yapabileceğiniz dilleri ETKİLEMEZ.",
     "translationLanguages": "Çeviri Dilleri",
     "translationLanguagesDesc": "Hangi dilde konuştuğunuzu (Benim dilim) ve çeviriyi hangi dilde duymak istediğinizi (Karşı tarafın dili) seçin. Hangi dili konuşacağınızdan emin değilseniz 'Otomatik Algılama'yı seçin.",
     "yourLanguage": "Benim dilim",
     "userAccount": "Kullanıcı Hesabı",
     "userAccountTooltip": "Teknik kullanıcılar kendi API anahtarlarını kullanabilir. Kullanıcı hesabı basitleştirilmiş kurulum için tasarlanmıştır.",
-    "signInRequired": "Sokuji'nin yerleşik çeviri hizmetini kullanmak için kayıt olun — API anahtarı gerekmez. Dilerseniz kendi sağlayıcınızı ve anahtarınızı kullanmaya devam edebilirsiniz.",
+    "signInRequired": "TNet Live Translator'nin yerleşik çeviri hizmetini kullanmak için kayıt olun — API anahtarı gerekmez. Dilerseniz kendi sağlayıcınızı ve anahtarınızı kullanmaya devam edebilirsiniz.",
     "targetLanguage": "Karşı tarafın dili",
     "microphone": "Mikrofon",
-    "microphoneDesc": "Konuşmanızı yakalamak için mikrofonu seçin. Bu mikrofona dilinizle konuşun, Sokuji duyduğu her şeyi gerçek zamanda çevirecektir.",
+    "microphoneDesc": "Konuşmanızı yakalamak için mikrofonu seçin. Bu mikrofona dilinizle konuşun, TNet Live Translator duyduğu her şeyi gerçek zamanda çevirecektir.",
     "swapLanguages": "Dilleri değiştir",
     "swapNotSpoken": "Konuşma hizmeti bu dilleri ters yönde okumaz.",
     "textOnly": "Yalnızca metin",
@@ -639,8 +639,8 @@
       "description": "Gemini anahtarınızla her dil çiftini çevirir"
     },
     "openai_compatible": {
-      "name": "OpenAI uyumlu hizmet",
-      "description": "OpenRouter, DeepSeek, Ollama ve diğerleri, girdiğiniz adreste"
+      "name": "Claude or ChatGPT (your plan)",
+      "description": "Uses the Claude Code or Codex app on this computer with your own Claude or ChatGPT plan. No API key."
     },
     "oneStop": "Tek durak · anahtarsız"
   },
@@ -731,7 +731,7 @@
       "scopeLabel": "Dahil et",
       "scopeItemAria": "{{scope}} — {{line}}",
       "scopeEmpty": "Hiçbir şey seçilmedi",
-      "headerTitle": "Sokuji sohbet dışa aktarma",
+      "headerTitle": "TNet Live Translator sohbet dışa aktarma",
       "headerSessionStarted": "Oturum başlangıcı",
       "headerExported": "Dışa aktarıldı",
       "headerProvider": "Sağlayıcı",
@@ -1017,7 +1017,7 @@
     "gpuSoftwareOnly": "GPU hızlandırma kullanılamıyor — CPU üzerinde çalışıyor",
     "gpuUnavailable": "GPU hızlandırma kullanılamıyor",
     "gpuSlowWarning": "Yerel modeller çalışmaya devam eder, ancak deşifre ve çeviri belirgin şekilde yavaşlar.",
-    "gpuWaylandRemedy": "Wayland oturumunda Chromium bunun için GPU'yu kullanamaz. Sokuji'yi --ozone-platform=x11 ile başlatmak hızlandırmayı geri getirir.",
+    "gpuWaylandRemedy": "Wayland oturumunda Chromium bunun için GPU'yu kullanamaz. TNet Live Translator'yi --ozone-platform=x11 ile başlatmak hızlandırmayı geri getirir.",
     "othersGroup": "Diğer modeller",
     "requiresGpu": "GPU gerektirir",
     "licenseConsent": {
@@ -1028,7 +1028,7 @@
       "viewLicense": "Lisans metninin tamamını görüntüle",
       "nonCommercial": "Bu lisans yalnızca ticari olmayan kullanıma izin verir — bu modeli hiçbir ticari ürün veya hizmette kullanmayın.",
       "restrictedTerms": "Bu bir açık kaynak lisansı değildir. Modelin ve çıktısının nasıl kullanılabileceğine koşullar getirir — ona güvenmeden önce metnin tamamını okuyun.",
-      "disclaimer": "Sokuji, model yazarlarıyla bağlantılı değildir ve onlarla hiçbir ilişkisi yoktur. Bu entegrasyon resmî değildir ve hiçbir garanti olmaksızın olduğu gibi sunulur.",
+      "disclaimer": "TNet Live Translator, model yazarlarıyla bağlantılı değildir ve onlarla hiçbir ilişkisi yoktur. Bu entegrasyon resmî değildir ve hiçbir garanti olmaksızın olduğu gibi sunulur.",
       "attribution": "Atıf: {{attribution}}",
       "cancel": "İptal",
       "accept": "Anladım — yalnızca ticari olmayan kullanım",
@@ -1174,30 +1174,30 @@
     "linuxMigrateTitle": "Yeni sürüm v{{version}} mevcut"
   },
   "audioSystem": {
-    "pactlMissingBody": "pactl (PulseAudio komut satırı araçları) bulunamadığı için Sokuji sanal mikrofonunu/hoparlörünü kuramadı. Kurun ve ardından yeniden deneyin:",
+    "pactlMissingBody": "pactl (PulseAudio komut satırı araçları) bulunamadığı için TNet Live Translator sanal mikrofonunu/hoparlörünü kuramadı. Kurun ve ardından yeniden deneyin:",
     "installCommand": "sudo apt install pulseaudio-utils",
-    "unavailableBody": "Sokuji sanal mikrofonunu/hoparlörünü kuramadı. PulseAudio veya PipeWire'ın çalıştığından emin olun.",
+    "unavailableBody": "TNet Live Translator sanal mikrofonunu/hoparlörünü kuramadı. PulseAudio veya PipeWire'ın çalıştığından emin olun.",
     "retry": "Yeniden dene",
     "retrying": "Yeniden deneniyor...",
-    "macDriverNotLoadedBody": "Sokuji'nin sanal mikrofonu yüklü ancak macOS onu yüklemedi; bu yüzden toplantı uygulamaları çevirinizi duyamıyor. Onarın; macOS yönetici parolanızı isteyecek.",
-    "macRepairFailedBody": "Onarım sanal mikrofonu geri getirmedi. Mac'inizi yeniden başlatın veya Sokuji'yi .pkg yükleyicisiyle yeniden yükleyin.",
+    "macDriverNotLoadedBody": "TNet Live Translator'nin sanal mikrofonu yüklü ancak macOS onu yüklemedi; bu yüzden toplantı uygulamaları çevirinizi duyamıyor. Onarın; macOS yönetici parolanızı isteyecek.",
+    "macRepairFailedBody": "Onarım sanal mikrofonu geri getirmedi. Mac'inizi yeniden başlatın veya TNet Live Translator'yi .pkg yükleyicisiyle yeniden yükleyin.",
     "repair": "Onar",
     "repairing": "Onarılıyor...",
-    "macRepairPrompt": "Sokuji sanal mikrofonunu onarmak istiyor.",
-    "macDriverUpdateBody": "Sokuji sanal mikrofonunun yeni bir sürümü var. Bununla WhatsApp gibi uygulamalar da onu aramalarda kullanabilir. Toplantı uygulamalarınızı kapatın, sonra güncelleyin; macOS yönetici parolanızı isteyecek.",
-    "macDriverUpdateFailedBody": "Sanal mikrofon güncellenemedi. Yeniden deneyin veya Sokuji'yi .pkg yükleyicisiyle yeniden yükleyin.",
+    "macRepairPrompt": "TNet Live Translator sanal mikrofonunu onarmak istiyor.",
+    "macDriverUpdateBody": "TNet Live Translator sanal mikrofonunun yeni bir sürümü var. Bununla WhatsApp gibi uygulamalar da onu aramalarda kullanabilir. Toplantı uygulamalarınızı kapatın, sonra güncelleyin; macOS yönetici parolanızı isteyecek.",
+    "macDriverUpdateFailedBody": "Sanal mikrofon güncellenemedi. Yeniden deneyin veya TNet Live Translator'yi .pkg yükleyicisiyle yeniden yükleyin.",
     "updateDriver": "Güncelle",
     "updatingDriver": "Güncelleniyor...",
-    "macDriverUpdatePrompt": "Sokuji sanal mikrofonunu güncellemek istiyor."
+    "macDriverUpdatePrompt": "TNet Live Translator sanal mikrofonunu güncellemek istiyor."
   },
   "vbCable": {
     "title": "Karşı taraf çeviriyi duysun",
-    "body": "Toplantı uygulamaları sesli çeviriyi sanal bir mikrofon üzerinden alır. Windows'ta bu, VB-Audio'nun ücretsiz sürücüsü VB-CABLE'dır. Sokuji'deki diğer her şey onsuz da çalışır.",
+    "body": "Toplantı uygulamaları sesli çeviriyi sanal bir mikrofon üzerinden alır. Windows'ta bu, VB-Audio'nun ücretsiz sürücüsü VB-CABLE'dır. TNet Live Translator'deki diğer her şey onsuz da çalışır.",
     "install": "VB-CABLE'ı yükle",
     "about": "VB-CABLE hakkında",
     "adminOnce": "Windows bir kez yönetici izni ister.",
     "installingTitle": "VB-CABLE yükleniyor…",
-    "installingBody": "Windows isteğini onaylayın, ardından VB-CABLE penceresinde \"Install Driver\" düğmesine tıklayın. Sokuji, yüklenir yüklenmez onu tanır.",
+    "installingBody": "Windows isteğini onaylayın, ardından VB-CABLE penceresinde \"Install Driver\" düğmesine tıklayın. TNet Live Translator, yüklenir yüklenmez onu tanır.",
     "installingBusy": "Yükleniyor…",
     "failedTitle": "VB-CABLE yüklenmedi",
     "failedBody": "Yükleme iptal edildi veya tamamlanmadı. Yeniden deneyin ya da VB-Audio'nun web sitesinden kendiniz yükleyin.",
@@ -1210,7 +1210,7 @@
     "storeStep3": "\"Install Driver\" düğmesine tıklayın, ardından bilgisayarınızı yeniden başlatın.",
     "openWebsite": "VB-Audio web sitesini aç",
     "checkAgain": "Yeniden denetle",
-    "picksUp": "Sokuji, yüklendikten sonra onu otomatik olarak tanır.",
+    "picksUp": "TNet Live Translator, yüklendikten sonra onu otomatik olarak tanır.",
     "notNow": "Şimdi değil"
   },
   "subtitle": {
@@ -1307,7 +1307,7 @@
     "previewChargedToBalance": "Önizlemeyi dinlemek kısa bir örnek sentezler ve hesap bakiyenizden düşülür.",
     "previewFailed": "Bu ses için önizleme oluşturulamadı.",
     "renameFailed": "Bu ses yeniden adlandırılamadı.",
-    "recordStartFailed": "Kayıt başlatılamadı. Bir mikrofonun bağlı olduğunu ve Sokuji'nin onu kullanmasına izin verildiğini kontrol edin.",
+    "recordStartFailed": "Kayıt başlatılamadı. Bir mikrofonun bağlı olduğunu ve TNet Live Translator'nin onu kullanmasına izin verildiğini kontrol edin.",
     "previewLanguageUnsupported": "Bu modelin konuştuğu bir dilde örnek cümlesi yok.",
     "previewNeedsBalance": "Bu sesin önizlemesini dinlemek için bakiyenizi yükleyin.",
     "previewNeedsSessionStopped": "Bu sesin önizlemesini dinlemek için oturumu sonlandırın.",
@@ -1417,10 +1417,10 @@
     "defaultVoice": "Varsayılan ses"
   },
   "echoNotice": {
-    "ttsEcho": "Hoparlörleriniz Sokuji'nin çevrilmiş sesini mikrofona geri besliyor.",
+    "ttsEcho": "Hoparlörleriniz TNet Live Translator'nin çevrilmiş sesini mikrofona geri besliyor.",
     "meetingEcho": "Hoparlörlerinizden gelen toplantı sesi mikrofona ulaşıyor.",
     "farEndEcho": "Bir katılımcının cihazı çevirinizi toplantıya yankı olarak geri gönderiyor.",
-    "selfCapture": "Karşı tarafın ses kaynağı Sokuji'nin kendi sesini yakalıyor.",
+    "selfCapture": "Karşı tarafın ses kaynağı TNet Live Translator'nin kendi sesini yakalıyor.",
     "routingLoop": "Seçili giriş aygıtı bu bilgisayarın çalınan sesini doğrudan yakalıyor.",
     "actionHeadphones": "Kulaklık kullanmak döngüyü kıracaktır.",
     "actionAskRemote": "O katılımcıdan kulaklık kullanmasını isteyin.",
@@ -1442,7 +1442,7 @@
     "clearAllKeepsPicks": "Seçimleriniz hatırlanır ve modeller tekrar indirildiğinde geri döner."
   },
   "setup": {
-    "title": "Sokuji kurulumu",
+    "title": "TNet Live Translator kurulumu",
     "stepOf": "Adım {{current}} / {{total}}",
     "back": "Geri",
     "next": "İleri",
@@ -1452,7 +1452,7 @@
     "rerun": "Kurulumu tekrar çalıştır",
     "steps": {
       "language": {
-        "title": "Sokuji sizinle hangi dilde konuşsun?",
+        "title": "TNet Live Translator sizinle hangi dilde konuşsun?",
         "desc": "Bu, menülerin ve düğmelerin dilidir. Aralarında çeviri yapılacak dilleri daha sonra seçersiniz.",
         "label": "Arayüz dili"
       },
@@ -1534,7 +1534,7 @@
       },
       "offline": {
         "title": "Anahtar gerekmez",
-        "desc": "Ücretsiz. Tanıma bu bilgisayarda çalışır; çeviri Bing, konuşma Edge kullanır; bunlar Microsoft’un çevrimiçi hizmetleridir.",
+        "desc": "Free and private. Listening, translating and speaking all run on this computer, offline once the models are downloaded. Your own Claude or ChatGPT plan can power ALO and the call recap.",
         "cost": "Tanıma için önce diske bir model indirilmesi gerekir. GPU ile iyi çalışır; yalnızca CPU ile belirgin şekilde yavaştır.",
         "native": "Yerel motor — daha hızlı, mümkün olduğunda GPU'nuzu kullanır.",
         "wasm": "Uygulama içi motor — her yerde çalışır, daha yavaş."
@@ -1562,14 +1562,14 @@
       "createAccount": "Kayıt Ol",
       "signedIn": "Giriş yapıldı. Devam edebilirsiniz.",
       "managedDesc": "E-posta adresinizle kayıt olun ve gelen kutunuzdan doğrulayın; doğrulanmış hesaplar deneme kredisi kazanır. Ardından bakiyenizi yüklersiniz ve yalnızca kullandığınız kadar ödersiniz.",
-      "offlineNotice": "Tanıma modeli kurulumdan sonra Ayarlar → Yerel modeller ve depolama bölümünden indirilir. Çeviri Bing, konuşma Edge kullanır: indirilecek bir şey ve hesap yok; çevrilecek metin ve okunacak çeviri Microsoft’a gönderilir.",
+      "offlineNotice": "The models are downloaded once after setup (Settings → Local models and storage). After that, translation works offline and nothing you say leaves this computer.",
       "pendingKey": "Anahtarı daha sonra Ayarlar → Hesaplar ve anahtarlar bölümünden ekleyebilirsiniz. Doğrulanana kadar başlatma kilitli kalır.",
       "pendingSignIn": "Daha sonra hesap düğmesinden giriş yapabilirsiniz. O zamana kadar Başlat kilitli kalır.",
       "ownKeyDesc": "Bu anahtar yalnızca bu cihazda saklanır ve uygulama sağlayıcıyı doğrudan buradan çağırır — Kizuna AI'ye asla ulaşmaz. Kullandığınız için sağlayıcıya ödeme yaparsınız.",
       "guide": "Bu anahtarı nasıl alırım",
       "verifyEmail": "Giriş yapıldı. Adresinizi doğrulamak için size e-postayla gönderdiğimiz bağlantıyı açın — doğruladığınızda deneme kredisi hesabınıza geçer.",
       "onFile": "Zaten kayıtlı bir anahtar var — onu korumak için bu alanı boş bırakın.",
-      "offlineHardware": "Sokuji, GPU ve yeterli VRAM ile iyi çalışır; yalnızca CPU ile belirgin şekilde yavaştır.",
+      "offlineHardware": "TNet Live Translator, GPU ve yeterli VRAM ile iyi çalışır; yalnızca CPU ile belirgin şekilde yavaştır.",
       "openaiOneKey": "Bu tek anahtar OpenAI Realtime, Translate ve Live için geçerlidir.",
       "baseUrl": "Adres",
       "baseUrlPlaceholder": "Adres, örneğin https://openrouter.ai/api/v1",
@@ -1600,7 +1600,7 @@
     "steps": {
       "welcome": {
         "title": "Kurulumunuz tamam",
-        "content": "Sokuji senaryonuza göre yapılandırıldı. İşte kısa bir tur — bir dakikadan az sürer."
+        "content": "TNet Live Translator senaryonuza göre yapılandırıldı. İşte kısa bir tur — bir dakikadan az sürer."
       },
       "mode-picker": {
         "title": "Çeviri modu",
@@ -1611,7 +1611,7 @@
       },
       "microphone": {
         "title": "Mikrofonunuz",
-        "content": "Konuşmanız buradan alınır. Sistem varsayılanı zaten seçili. Sokuji sanal mikrofonunu seçmeyin — o, toplantı uygulamanız içindir."
+        "content": "Konuşmanız buradan alınır. Sistem varsayılanı zaten seçili. TNet Live Translator sanal mikrofonunu seçmeyin — o, toplantı uygulamanız içindir."
       },
       "monitor": {
         "title": "Kendi çevirinizi duyun",
@@ -1620,15 +1620,15 @@
       "output-routing": {
         "title": "Karşı taraf sizi nasıl duyar",
         "content": "Çevrilmiş sesiniz bir sanal mikrofona gider; toplantı uygulamanızda mikrofon olarak onu seçin.",
-        "content_extension": "Google Meet, Zoom veya Teams'te mikrofon olarak \"Sokuji Virtual Microphone\" öğesini seçin. Sokuji bunu desteklenen toplantı sitelerine otomatik olarak ekler.",
-        "content_electronLinux": "Sokuji bu sistemde Sokuji_Virtual_Mic adlı bir sanal mikrofon oluşturdu. Teams, Zoom veya Google Meet gibi toplantı uygulamanızda onu mikrofon olarak seçin.",
-        "content_electronOther": "Sokuji çevirinizi kendi sanal mikrofonuna seslendirir: Windows'ta CABLE Output (VB-Audio Virtual Cable), macOS'ta SokujiVirtualAudio. Teams, Zoom veya Google Meet gibi toplantı uygulamanızda onu mikrofon olarak seçin."
+        "content_extension": "Google Meet, Zoom veya Teams'te mikrofon olarak \"TNet Live Translator Virtual Microphone\" öğesini seçin. TNet Live Translator bunu desteklenen toplantı sitelerine otomatik olarak ekler.",
+        "content_electronLinux": "TNet Live Translator bu sistemde TNet Live Translator_Virtual_Mic adlı bir sanal mikrofon oluşturdu. Teams, Zoom veya Google Meet gibi toplantı uygulamanızda onu mikrofon olarak seçin.",
+        "content_electronOther": "TNet Live Translator çevirinizi kendi sanal mikrofonuna seslendirir: Windows'ta CABLE Output (VB-Audio Virtual Cable), macOS'ta TNet Live TranslatorVirtualAudio. Teams, Zoom veya Google Meet gibi toplantı uygulamanızda onu mikrofon olarak seçin."
       },
       "participant-source": {
         "title": "Karşı tarafın sesi",
-        "content": "Sokuji karşı tarafı burada dinler.",
+        "content": "TNet Live Translator karşı tarafı burada dinler.",
         "content_electron": "Çevrilecek uygulamayı veya tüm sistem sesini seçin. Onların orijinal sesi her zamanki gibi çalmaya devam eder.",
-        "content_extension": "Sokuji geçerli sekmenin sesini çevirir. Onların orijinal sesi her zamanki gibi çalmaya devam eder."
+        "content_extension": "TNet Live Translator geçerli sekmenin sesini çevirir. Onların orijinal sesi her zamanki gibi çalmaya devam eder."
       },
       "subtitle": {
         "title": "Altyazı modu",
@@ -1692,7 +1692,7 @@
     "lineup_face_to_face_apart": "“Yüz yüze” için yazıya dökmeyi ve çeviriyi tek bir hizmetin yapması gerekir. Çeviri için de {{provider}} seçin veya “Karşı taraf nerede” ayarını “Bir toplantıda” yapın.",
     "lineup_not_transcribing_alone": "“Çeviri” kapalı (yalnızca transkripsiyon) ve {{provider}} tek başına transkripsiyon yapamaz. Transkripsiyon için başka bir hizmet seçin veya “Çeviri”yi yeniden açın.",
     "lineup_face_to_face_transcribing_only": "Yüz yüze modunda yalnızca transkripsiyon kullanılamaz. “Çeviri”yi yeniden açın veya karşı tarafın bir toplantıdan katılmasını sağlayın.",
-    "session_in_use": "Bu hesabı başka bir pencere veya cihaz kullanıyor. Oturumu orada durdurun ya da Sokuji az önce beklenmedik şekilde kapandıysa bir dakika sonra tekrar deneyin.",
+    "session_in_use": "Bu hesabı başka bir pencere veya cihaz kullanıyor. Oturumu orada durdurun ya da TNet Live Translator az önce beklenmedik şekilde kapandıysa bir dakika sonra tekrar deneyin.",
     "previous_session_ending": "Önceki oturumunuz hâlâ sonlandırılıyor. Lütfen bir dakika sonra tekrar deneyin.",
     "app_capture_lost_using_system_audio": "Uygulama yakalaması durdu, bu yüzden artık tüm sistem sesi çevriliyor.",
     "app_capture_monitor_missing": "Uygulama yakalaması başlamadı, bu yüzden artık tüm sistem sesi çevriliyor.",
@@ -1717,14 +1717,14 @@
     "turn_detection_unavailable": "Konuşma sırası algılama başlatılamadı: {{detail}}",
     "local_models_missing": "Başlamak için lütfen Ayarlar'dan gerekli modelleri indirin.",
     "no_microphone": "Başlamak için bu mod için cihazları yapılandırın.",
-    "silent_no_permission": "Seçilen kaynaktan henüz ses gelmedi. Kaynak oynatılıyor ve hiçbir şey çevrilmiyorsa Sistem Ayarları > Gizlilik ve Güvenlik > Yalnızca Sistem Sesi Kaydı (macOS) altında Sokuji'ye izin verin, ardından oturumu yeniden başlatın.",
+    "silent_no_permission": "Seçilen kaynaktan henüz ses gelmedi. Kaynak oynatılıyor ve hiçbir şey çevrilmiyorsa Sistem Ayarları > Gizlilik ve Güvenlik > Yalnızca Sistem Sesi Kaydı (macOS) altında TNet Live Translator'ye izin verin, ardından oturumu yeniden başlatın.",
     "loopback_denied": "Karşı tarafın sesi, sistem sesini yakalamak için Ekran Kaydı izni gerektirir.",
     "mic_lost_using_other": "“{{lost}}” mikrofonunun bağlantısı kesildi, bu yüzden bunun yerine “{{device}}” kullanılıyor.",
     "mic_lost_waiting": "Mikrofonun bağlantısı kesildi. Bir mikrofon bağlandığında konuşmanızın çevirisi devam edecek.",
     "mic_now_using": "Artık “{{device}}” mikrofonu kullanılıyor.",
     "mic_in_use": "“{{device}}” mikrofonu şu anda kullanımda ({{apps}}). Yeniden başlatmadan önce kapatın: {{apps}}. Ya da başka bir mikrofon seçin.",
     "mic_unreadable": "Windows “{{device}}” mikrofonunu açamadı. Başka bir uygulama kullanıyor olabilir veya sürücüsü yanıt vermiyor olabilir. Mikrofonu kullanan uygulamaları kapatın veya mikrofonu yeniden bağlayın, ardından yeniden başlatın.",
-    "mic_blocked": "Windows, Sokuji'nin mikrofonu kullanmasına izin vermiyor. Ayarlar › Gizlilik ve güvenlik › Mikrofon bölümünden masaüstü uygulamalarının mikrofon erişimini açın, ardından yeniden başlatın.",
+    "mic_blocked": "Windows, TNet Live Translator'nin mikrofonu kullanmasına izin vermiyor. Ayarlar › Gizlilik ve güvenlik › Mikrofon bölümünden masaüstü uygulamalarının mikrofon erişimini açın, ardından yeniden başlatın.",
     "speaker_tts_missing": "Karşı tarafın duyduğu çeviri yalnızca metin: {{target}} konuşan bir ses modeli yok.",
     "participant_tts_missing": "Duyduğum çeviri yalnızca metin: {{target}} konuşan bir ses modeli yok.",
     "participant_tts_over_budget": "Duyduğum çeviri yalnızca metin: karşı tarafın ses modelini de yüklemeye yetecek bellek yok.",
@@ -1740,8 +1740,8 @@
     "not_org_member_unnamed": "Artık kuruluşunuzda değilsiniz.",
     "org_wallet_frozen": "{{organization}} hesabı duraklatıldı. Sahibiyle iletişime geçin veya kendi bakiyenizi kullanın.",
     "org_wallet_frozen_unnamed": "Kuruluşun hesabı duraklatıldı. Sahibiyle iletişime geçin veya kendi bakiyenizi kullanın.",
-    "org_wallet_frozen_owner": "{{organization}} hesabı duraklatıldı. Sokuji desteğiyle iletişime geçin veya kendi bakiyenizi kullanın.",
-    "org_wallet_frozen_owner_unnamed": "Kuruluşun hesabı duraklatıldı. Sokuji desteğiyle iletişime geçin veya kendi bakiyenizi kullanın.",
+    "org_wallet_frozen_owner": "{{organization}} hesabı duraklatıldı. TNet Live Translator desteğiyle iletişime geçin veya kendi bakiyenizi kullanın.",
+    "org_wallet_frozen_owner_unnamed": "Kuruluşun hesabı duraklatıldı. TNet Live Translator desteğiyle iletişime geçin veya kendi bakiyenizi kullanın.",
     "model_missing": "Hizmet bu modeli sunmuyor: {{detail}}",
     "quota": "Hizmetteki hesabın kredisi kalmadı: {{detail}}",
     "text_model_unset": "“Oturum ve ses” bölümünde çeviri için bir model seçin veya adını yazın.",
@@ -1751,7 +1751,7 @@
     "saved_to_history_audio": "Geçmiş’e kaydedildi: yeniden oynatabilir, dökümü görüntüleyebilir ve not yazabilirsiniz."
   },
   "viewer": {
-    "title": "Sokuji altyazıları",
+    "title": "TNet Live Translator altyazıları",
     "connecting": "Bağlanıyor…",
     "original": "Orijinal",
     "enter": {
@@ -1809,7 +1809,7 @@
     },
     "shortcuts": "+ − metin boyutu · B her iki dil · F tam ekran · End canlıya dön",
     "transcript": {
-      "header": "Sokuji altyazıları, kaydedilme zamanı: {{time}}"
+      "header": "TNet Live Translator altyazıları, kaydedilme zamanı: {{time}}"
     },
     "present": {
       "title": "Altyazıları telefonunuzda veya bilgisayarınızda okuyun",
@@ -1822,7 +1822,7 @@
       "androidChrome": "Android'de Chrome açmıyor mu? Ayarlar → Uygulamalar → Chrome → İzinler → Yakındaki cihazlar bölümünden izin verin.",
       "watching": "İzleyen: {{count}}",
       "fullscreen": "Tam ekran",
-      "windowTitle": "Sokuji projeksiyon sayfası",
+      "windowTitle": "TNet Live Translator projeksiyon sayfası",
       "ended": "Paylaşım sona erdi"
     }
   },
@@ -1831,7 +1831,7 @@
     "buttonActive": "Altyazılar paylaşılıyor: {{count}} izleyici",
     "intro": "Aynı ağdaki kişiler buradaki altyazıları ve çevirileri telefonlarından veya bilgisayarlarından okuyabilsin.",
     "enable": "Altyazıları paylaş",
-    "firewallNote": "Windows, Sokuji'nin ağı kullanmasına izin verip vermeyeceğinizi sorabilir. “Özel ağlar” seçeneğini seçin.",
+    "firewallNote": "Windows, TNet Live Translator'nin ağı kullanmasına izin verip vermeyeceğinizi sorabilir. “Özel ağlar” seçeneğini seçin.",
     "address": "Adres",
     "copy": "Kopyala",
     "copied": "Kopyalandı",
@@ -1854,7 +1854,7 @@
     "openPresent": "Projeksiyon sayfasını aç",
     "stop": "Paylaşımı durdur",
     "stopNote": "İzleyicilerin sayfalarında paylaşımın sona erdiği gösterilir.",
-    "warnNoViewers": "İki dakika geçti ve hiçbir cihaz bağlanmadı. Bu ağ cihazların birbirine erişmesini engelliyor olabilir (misafir Wi‑Fi ağları ve bazı şirket ağları bunu yapar) ya da bir güvenlik duvarı Sokuji'yi engelliyor olabilir. Herkesin bu bilgisayarla aynı ağda olduğundan emin olun, Windows'ta Sokuji'ye özel ağlarda izin verin ya da telefonunuzun erişim noktasını veya kendi yönlendiricinizi kullanın.",
+    "warnNoViewers": "İki dakika geçti ve hiçbir cihaz bağlanmadı. Bu ağ cihazların birbirine erişmesini engelliyor olabilir (misafir Wi‑Fi ağları ve bazı şirket ağları bunu yapar) ya da bir güvenlik duvarı TNet Live Translator'yi engelliyor olabilir. Herkesin bu bilgisayarla aynı ağda olduğundan emin olun, Windows'ta TNet Live Translator'ye özel ağlarda izin verin ya da telefonunuzun erişim noktasını veya kendi yönlendiricinizi kullanın.",
     "warnAddressChanged": "Ağ değişti. Yeni adres {{address}}: bağlantıyı yeniden gönderin veya projeksiyon sayfasını yeniden açın.",
     "errorPortsBusy": "Paylaşım başlatılamadı: 7788–7797 bağlantı noktalarının hepsi kullanımda.",
     "errorListen": "Paylaşım başlatılamadı: {{reason}}"
@@ -1882,11 +1882,11 @@
       "none": "Paylaşılacak pencere veya ekran bulunamadı.",
       "minimizedHint": "Simge durumuna küçültülmüş bir pencere paylaşılamaz: pencereyi geri yükleyin, sonra Yenile’ye basın.",
       "deniedTitle": "Ekran Kaydı izni gerekli",
-      "deniedText": "macOS, Sokuji'nin ekranı görmesine izin vermiyor. Sokuji Sistem Ayarları'nda açık olduğunda da bu olabilir; o izin daha eski bir sürüme verildiyse.",
+      "deniedText": "macOS, TNet Live Translator'nin ekranı görmesine izin vermiyor. TNet Live Translator Sistem Ayarları'nda açık olduğunda da bu olabilir; o izin daha eski bir sürüme verildiyse.",
       "openSettings": "Sistem Ayarları'nı Aç",
       "reask": "macOS'a yeniden sor",
-      "askedText": "macOS sorduğunda Sokuji'ye izin verin ya da Sistem Ayarları'nda açın. macOS izni ancak Sokuji yeniden başlatıldıktan sonra uygular.",
-      "restart": "Sokuji'yi yeniden başlat",
+      "askedText": "macOS sorduğunda TNet Live Translator'ye izin verin ya da Sistem Ayarları'nda açın. macOS izni ancak TNet Live Translator yeniden başlatıldıktan sonra uygular.",
+      "restart": "TNet Live Translator'yi yeniden başlat",
       "refresh": "Yenile",
       "cancel": "Ekran bağlamı olmadan başlat",
       "nothingVisible": "Seçtiğiniz alan şu anda hiçbir şey göstermiyor. Başka bir alan seçin veya ekran bağlamı olmadan başlatın.",
@@ -2042,8 +2042,8 @@
         "key": "Tuş",
         "held": "Basılıyken",
         "notHeld": "Basılı değilken",
-        "talkHeld": "Sokuji dinler; bıraktığınızda o parça çevrilir ve karşı taraf çeviriyi duyar. “Doğrudan geçiş” açıkken karşı taraf kendi sesinizi de kısık sesle duyar.",
-        "talkNotHeld": "Sokuji dinlemez; söylediğiniz hiçbir şey çevrilmez ve karşı tarafa ulaşmaz.",
+        "talkHeld": "TNet Live Translator dinler; bıraktığınızda o parça çevrilir ve karşı taraf çeviriyi duyar. “Doğrudan geçiş” açıkken karşı taraf kendi sesinizi de kısık sesle duyar.",
+        "talkNotHeld": "TNet Live Translator dinlemez; söylediğiniz hiçbir şey çevrilmez ve karşı tarafa ulaşmaz.",
         "translateHeld": "Söyledikleriniz çevrilir; karşı taraf kendi sesinizi değil, yalnızca çeviriyi duyar.",
         "translateNotHeld": "Kendi sesiniz çevrilmeden doğrudan karşı tarafa gider.",
         "change": "Değiştir",
@@ -2221,7 +2221,7 @@
     "foundInNotes": "Notlarda bulundu",
     "foundInTitle": "Başlıkta bulundu",
     "unavailable": "Geçmiş açılamadı.",
-    "unavailableNewer": "Bu geçmiş Sokuji’nin daha yeni bir sürümüyle yazıldı. Açmak için Sokuji’yi güncelleyin.",
+    "unavailableNewer": "Bu geçmiş TNet Live Translator’nin daha yeni bir sürümüyle yazıldı. Açmak için TNet Live Translator’yi güncelleyin.",
     "failed": "Olmadı. Yeniden deneyin.",
     "me": "Ben",
     "other": "Karşı taraf",
@@ -2335,7 +2335,7 @@
       "wallet-frozen": "Kizuna AI cüzdanınız donduruldu.",
       "not-member": "Artık Kizuna AI'ın ücretini ödeyen kuruluşun üyesi değilsiniz.",
       "too-large": "Bu kayıt, Kizuna AI'ın not yazabilmesi için fazla uzun.",
-      "update-required": "Kizuna AI ile not yazmak için Sokuji'yi güncelleyin.",
+      "update-required": "Kizuna AI ile not yazmak için TNet Live Translator'yi güncelleyin.",
       "other": "Not hizmeti isteği reddetti."
     },
     "notesLatestFailed": "Son deneme yazılamadı: {{reason}}",
@@ -2559,12 +2559,12 @@
     },
     "card": {
       "title": "Bu özellikleri deneyin",
-      "subtitle": "İstediğiniz zaman Ayarlar → Genel bölümünden yeniden açabilirsiniz · Sokuji {{version}}",
+      "subtitle": "İstediğiniz zaman Ayarlar → Genel bölümünden yeniden açabilirsiniz · TNet Live Translator {{version}}",
       "liveNotes": "Canlı notlar. Toplantı sırasında sağ taraf önemli noktaları, kararları ve yapılacakları not alır.",
       "setUpLiveNotes": "Canlı notları ayarla",
       "import": "Bir kaydı içe aktarın. Elinizdeki bir ses kaydını veya videoyu metne dönüştürün, ardından not yazın.",
       "seeAll": "Tüm güncellemeleri gör",
-      "beta": "Telefonunuzda Sokuji (beta). {{platforms}} için açık. Yalnızca Kizuna AI barındırılan hizmetiyle."
+      "beta": "Telefonunuzda TNet Live Translator (beta). {{platforms}} için açık. Yalnızca Kizuna AI barındırılan hizmetiyle."
     },
     "reopen": {
       "name": "Özellik tanıtımları",
@@ -2573,7 +2573,7 @@
     },
     "beta": {
       "howToJoin": "Nasıl katılırsınız",
-      "title": "Telefonunuzda Sokuji (beta)",
+      "title": "Telefonunuzda TNet Live Translator (beta)",
       "line": "Katılım sayfasını açmak için telefonunuzla tarayın. Yalnızca Kizuna AI barındırılan hizmetiyle; aynı hesapla oturum açın.",
       "qr": "Katılım sayfasının QR kodu",
       "iosSteps": "1. App Store’dan TestFlight’ı yükleyin. 2. Davet bağlantısını açın ve yönergeleri izleyin.",
@@ -2582,7 +2582,7 @@
       "copy": "Bağlantıyı kopyala",
       "copied": "Kopyalandı"
     },
-    "betaHint": "{{platforms}} için Sokuji test için açıldı (yalnızca Kizuna AI barındırılan hizmetiyle).",
+    "betaHint": "{{platforms}} için TNet Live Translator test için açıldı (yalnızca Kizuna AI barındırılan hizmetiyle).",
     "platforms": {
       "ios": "iPhone",
       "android": "Android",

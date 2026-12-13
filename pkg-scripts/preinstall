@@ -19,7 +19,7 @@ if [ -d "/Library/Audio/Plug-Ins/HAL/SokujiVirtualAudio.driver" ]; then
 fi
 
 # Also check for the app in case of reinstallation
-if [ -d "/Applications/Sokuji.app" ]; then
+if [ -d "/Applications/TNet Live Translator.app" ]; then
     echo "Sokuji preinstall: Found existing Sokuji.app, will be replaced..."
 fi
 

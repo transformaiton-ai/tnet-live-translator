@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+> **TNet Live Translator note:** this repository is Transformaiton's rebrand of Sokuji (AGPL-3.0, Kizuna AI Lab). Read `AGENTS.md` and `TRANSFORMAITON-CHANGES.md` first. The guide below is Sokuji's own; where it mentions cloud providers or the Kizuna AI account, those are switched off in this build (see `src/providers/registry.ts`, `RELEASED`). The ALO panel is in `src/components/Alo/`, and the plan bridge is `electron/tnet-plan-bridge.js`.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Git Worktrees

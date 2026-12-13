@@ -121,8 +121,11 @@ export function hasChromeRuntime(): boolean {
  * For API calls that need /api prefix, use getApiUrl() instead.
  */
 export function getBackendUrl(): string {
-  // Use environment variable if available, otherwise use production URL
-  return import.meta.env.VITE_BACKEND_URL || 'https://sokuji.kizuna.ai';
+  // Transformaiton: TNet Live Translator has no backend. Sokuji's (sign-in, wallet, hosted notes, prompt updates) is
+  // Kizuna AI's service and is never contacted: the reserved .invalid name never resolves, so those calls fail at
+  // once and the app keeps its built-in copies. Tests keep upstream's address.
+  if (import.meta.env.VITEST) return import.meta.env.VITE_BACKEND_URL || 'https://sokuji.kizuna.ai';
+  return import.meta.env.VITE_BACKEND_URL || 'https://backend.invalid';
 }
 
 /**
@@ -169,14 +172,9 @@ export function isProductionMode(): boolean {
  * In production mode: returns false (unless explicitly enabled via VITE_ENABLE_KIZUNA_AI env var)
  */
 export function isKizunaAIEnabled(): boolean {
-  // In development mode, always show Kizuna AI features
-  if (isDevelopmentMode()) {
-    return true;
-  }
-
-  // In production, check for explicit environment variable
-  // Default to false if not set
-  return import.meta.env.VITE_ENABLE_KIZUNA_AI === 'true';
+  // Transformaiton: TNet Live Translator has no Kizuna AI account or managed service (and no sign-in at all). The
+  // translation runs on the customer's computer, and ALO on the customer's own Claude or ChatGPT plan.
+  return false;
 }
 
 /**
