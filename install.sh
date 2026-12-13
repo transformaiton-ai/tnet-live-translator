@@ -65,7 +65,7 @@ fi
 say "Looking up the newest $NAME release..."
 JSON="$TMP/$ID-release.json"
 fetch "https://api.github.com/repos/$REPO/releases/latest" "$JSON" || die "Could not reach GitHub. Check your internet connection and try again."
-asset() { grep -o '"browser_download_url": *"[^"]*"' "$JSON" | sed 's/.*"\(https[^"]*\)"/\1/' | grep -E "$1" | head -n 1; }
+asset() { grep -o '"browser_download_url": *"[^"]*"' "$JSON" | sed 's/.*"\(https[^"]*\)"/\1/' | grep -E -e "$1" | head -n 1; }
 VERSION="$(grep -o '"tag_name": *"[^"]*"' "$JSON" | head -n 1 | sed 's/.*"v\{0,1\}\([^"]*\)"/\1/')"
 [ -n "$VERSION" ] || die "GitHub did not list a release yet. See $HELP"
 
